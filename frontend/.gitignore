@@ -1,0 +1,2 @@
+node_modules/
+# dist/ is committed on purpose: the API serves the built app, so Node.js is only needed to change the UI.

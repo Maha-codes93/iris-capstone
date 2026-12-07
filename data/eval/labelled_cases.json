@@ -1,0 +1,33 @@
+{
+  "note": "Analyst labels assigned by the project author using the severity rubric in docs/architecture.md. The keyword rules were developed with these reports in view, so treat these scores as optimistic; the reworded set in data/eval/reworded is the held-out robustness check.",
+  "cases": [
+    {"case_id": "IR-2024-031", "file": "data/reports/IR-2024-031.md", "incident_type": "phishing", "severity": "Medium", "techniques": ["T1566.002"]},
+    {"case_id": "IR-2025-007", "file": "data/reports/IR-2025-007.md", "incident_type": "ransomware", "severity": "Critical", "techniques": ["T1021.001", "T1078", "T1133", "T1486"]},
+    {"case_id": "IR-2025-019", "file": "data/reports/IR-2025-019.md", "incident_type": "malware", "severity": "Medium", "techniques": ["T1059.001", "T1204.002", "T1566.001"]},
+    {"case_id": "IR-2025-033", "file": "data/reports/IR-2025-033.txt", "incident_type": "credential_stuffing", "severity": "High", "techniques": ["T1110.004"]},
+    {"case_id": "IR-2025-041", "file": "data/reports/IR-2025-041.md", "incident_type": "data_leak", "severity": "High", "techniques": []},
+    {"case_id": "IR-2026-004", "file": "data/reports/IR-2026-004.txt", "incident_type": "ddos", "severity": "Medium", "techniques": ["T1498"]},
+    {"case_id": "IR-2026-012", "file": "data/reports/IR-2026-012.md", "incident_type": "unauthorized_access", "severity": "High", "techniques": ["T1133", "T1190"]},
+    {"case_id": "IR-2026-018", "file": "data/reports/IR-2026-018.md", "incident_type": "phishing", "severity": "High", "techniques": ["T1078", "T1114.003", "T1566.002"]},
+    {"case_id": "IR-2026-025", "file": "data/reports/IR-2026-025.txt", "incident_type": "policy_violation", "severity": "Low", "techniques": ["T1219"]},
+    {"case_id": "IR-2026-029", "file": "data/reports/IR-2026-029.md", "incident_type": "unauthorized_access", "severity": "Medium", "techniques": ["T1078"]},
+    {"case_id": "IR-2026-034", "file": "data/reports/IR-2026-034.md", "incident_type": "unauthorized_access", "severity": "High", "techniques": ["T1078", "T1110", "T1133"]},
+    {"case_id": "IR-2026-038", "file": "data/reports/IR-2026-038.md", "incident_type": "malware", "severity": "Medium", "techniques": ["T1091"]},
+    {"case_id": "IR-2026-041", "file": "samples/new_reports/IR-2026-041.md", "incident_type": "ransomware", "severity": "Critical", "techniques": ["T1021.001", "T1078", "T1133", "T1486"]},
+    {"case_id": "IR-2026-042", "file": "samples/new_reports/IR-2026-042.md", "incident_type": "phishing", "severity": "Low", "techniques": ["T1566.001"]},
+    {"case_id": "IR-2026-043", "file": "samples/new_reports/IR-2026-043.md", "incident_type": "malware", "severity": "Medium", "techniques": ["T1053.005", "T1204.002"]}
+  ],
+  "reworded": [
+    {"case_id": "RW-2025-007", "file": "data/eval/reworded/RW-2025-007.md", "original": "IR-2025-007", "incident_type": "ransomware", "severity": "Critical", "techniques": ["T1021.001", "T1078", "T1133", "T1486"]},
+    {"case_id": "RW-2025-019", "file": "data/eval/reworded/RW-2025-019.md", "original": "IR-2025-019", "incident_type": "malware", "severity": "Medium", "techniques": ["T1059.001", "T1204.002", "T1566.001"]},
+    {"case_id": "RW-2026-012", "file": "data/eval/reworded/RW-2026-012.md", "original": "IR-2026-012", "incident_type": "unauthorized_access", "severity": "High", "techniques": ["T1133", "T1190"]},
+    {"case_id": "RW-2026-038", "file": "data/eval/reworded/RW-2026-038.md", "original": "IR-2026-038", "incident_type": "malware", "severity": "Medium", "techniques": ["T1091"]}
+  ],
+  "explanations": {
+    "note": "Ground truth for the November 2026 changes, built into the synthetic ticket data by scripts/generate_sample_data.py.",
+    "phishing": "reporting_change",
+    "spam": "reporting_change",
+    "malware": "single_source",
+    "unauthorized_access": "real_increase"
+  }
+}

@@ -1,0 +1,22 @@
+INCIDENT NOTE - IR-2026-025
+Date: 2026-07-08
+Business unit: Engineering
+Reported via: EDR alert
+
+Summary:
+An engineer installed an unapproved remote access software tool (AnyDesk) on a workstation so a vendor could help with a configuration issue. No malicious activity was found, but the tool was outside policy.
+
+Timeline:
+14:10 EDR flags installation of remote access software; 14:40 SOC contacts the engineer; 15:00 software removed.
+
+Affected assets:
+One engineering workstation (WS-ENG-033).
+
+Root cause:
+The engineer was unaware of the approved remote support process.
+
+Actions taken:
+Software removed, engineer briefed, application allow-listing extended to engineering.
+
+Lessons learned:
+Publish the approved remote support process and block unapproved remote access tools.

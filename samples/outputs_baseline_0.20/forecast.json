@@ -1,0 +1,1193 @@
+[
+  {
+    "incident_type": "credential_stuffing",
+    "window": "2026-12-01 to 2026-12-31",
+    "last_month_count": 2,
+    "baseline_count": 2.0,
+    "change_pct": 0.0,
+    "expected_count": 2.0,
+    "p_increase": 0.323,
+    "escalation_risk": "Medium",
+    "decision": "stable",
+    "explanation_key": null,
+    "explanation": "No noticeable change; forecast uses the recent average.",
+    "confidence": 0.8,
+    "p_true": 0.8,
+    "branches": [],
+    "claims": [
+      {
+        "text": "credential_stuffing: 2 tickets last month against a 3-month average of 2.0.",
+        "citations": [
+          "tool:count(credential_stuffing,2026-11)"
+        ],
+        "value": 2,
+        "tool": "count",
+        "tool_args": {
+          "incident_type": "credential_stuffing",
+          "month": "2026-11"
+        },
+        "must_contain": [],
+        "status": "pending",
+        "reason": ""
+      }
+    ],
+    "calls_used": 0,
+    "notes": []
+  },
+  {
+    "incident_type": "data_leak",
+    "window": "2026-12-01 to 2026-12-31",
+    "last_month_count": 1,
+    "baseline_count": 1.0,
+    "change_pct": 0.0,
+    "expected_count": 1.0,
+    "p_increase": 0.264,
+    "escalation_risk": "Medium",
+    "decision": "stable",
+    "explanation_key": null,
+    "explanation": "No noticeable change; forecast uses the recent average.",
+    "confidence": 0.8,
+    "p_true": 0.8,
+    "branches": [],
+    "claims": [
+      {
+        "text": "data_leak: 1 tickets last month against a 3-month average of 1.0.",
+        "citations": [
+          "tool:count(data_leak,2026-11)"
+        ],
+        "value": 1,
+        "tool": "count",
+        "tool_args": {
+          "incident_type": "data_leak",
+          "month": "2026-11"
+        },
+        "must_contain": [],
+        "status": "pending",
+        "reason": ""
+      }
+    ],
+    "calls_used": 0,
+    "notes": []
+  },
+  {
+    "incident_type": "ddos",
+    "window": "2026-12-01 to 2026-12-31",
+    "last_month_count": 1,
+    "baseline_count": 1.0,
+    "change_pct": 0.0,
+    "expected_count": 1.0,
+    "p_increase": 0.264,
+    "escalation_risk": "Low",
+    "decision": "stable",
+    "explanation_key": null,
+    "explanation": "No noticeable change; forecast uses the recent average.",
+    "confidence": 0.8,
+    "p_true": 0.8,
+    "branches": [],
+    "claims": [
+      {
+        "text": "ddos: 1 tickets last month against a 3-month average of 1.0.",
+        "citations": [
+          "tool:count(ddos,2026-11)"
+        ],
+        "value": 1,
+        "tool": "count",
+        "tool_args": {
+          "incident_type": "ddos",
+          "month": "2026-11"
+        },
+        "must_contain": [],
+        "status": "pending",
+        "reason": ""
+      }
+    ],
+    "calls_used": 0,
+    "notes": []
+  },
+  {
+    "incident_type": "malware",
+    "window": "2026-12-01 to 2026-12-31",
+    "last_month_count": 15,
+    "baseline_count": 5.33,
+    "change_pct": 181.4,
+    "expected_count": 7.0,
+    "p_increase": 0.699,
+    "escalation_risk": "Low",
+    "decision": "committed",
+    "explanation_key": "single_source",
+    "explanation": "One device or account is creating duplicate tickets",
+    "confidence": 1.0,
+    "p_true": 0.808,
+    "branches": [
+      {
+        "key": "real_increase",
+        "explanation": "A real increase in attacks of this type",
+        "how_to_check": "Check that the type's share of all tickets rose, that high-severity volume rose, and whether a fresh advisory or recent past incidents confirm it.",
+        "prior": 1.0,
+        "scores": {
+          "numbers": 1.0,
+          "evidence": 0.5,
+          "external": 0.0,
+          "severity": 1.0
+        },
+        "score": 0.625,
+        "evidence": [],
+        "claims": [
+          {
+            "text": "malware share of all tickets moved from 4.6% to 8.2% (+3.6 points).",
+            "citations": [
+              "tool:change_stats(malware,2026-11,share_change_pts)"
+            ],
+            "value": 3.6,
+            "tool": "change_stats",
+            "tool_args": {
+              "incident_type": "malware",
+              "month": "2026-11",
+              "key": "share_change_pts"
+            },
+            "must_contain": [],
+            "status": "verified",
+            "reason": "supported by cited source"
+          },
+          {
+            "text": "Severity-weighted volume is 27.0 against a baseline of 11.3.",
+            "citations": [
+              "tool:severity_profile(malware,2026-11,weighted_volume)"
+            ],
+            "value": 27.0,
+            "tool": "severity_profile",
+            "tool_args": {
+              "incident_type": "malware",
+              "month": "2026-11",
+              "key": "weighted_volume"
+            },
+            "must_contain": [],
+            "status": "verified",
+            "reason": "supported by cited source"
+          },
+          {
+            "text": "Recent past incident IR-2026-038 (2026-11-12) was the same type.",
+            "citations": [
+              "IR-2026-038#case"
+            ],
+            "value": null,
+            "tool": null,
+            "tool_args": {},
+            "must_contain": [
+              "IR-2026-038"
+            ],
+            "status": "verified",
+            "reason": "supported by cited source"
+          }
+        ],
+        "level_reached": 3,
+        "pruned_at": 3,
+        "pruned_reason": "lost to the selected explanation at level 3"
+      },
+      {
+        "key": "single_source",
+        "explanation": "One device or account is creating duplicate tickets",
+        "how_to_check": "Check how many of this month's tickets came from the busiest device.",
+        "prior": 0.8,
+        "scores": {
+          "numbers": 1.0,
+          "evidence": 1.0,
+          "external": 1.0,
+          "severity": 1.0
+        },
+        "score": 1.0,
+        "evidence": [],
+        "claims": [
+          {
+            "text": "9 of 15 malware tickets (60.0%) came from LAPTOP-0420.",
+            "citations": [
+              "tool:device_concentration(malware,2026-11,top_count)"
+            ],
+            "value": 9,
+            "tool": "device_concentration",
+            "tool_args": {
+              "incident_type": "malware",
+              "month": "2026-11",
+              "key": "top_count"
+            },
+            "must_contain": [],
+            "status": "verified",
+            "reason": "supported by cited source"
+          },
+          {
+            "text": "Incident IR-2026-038 documents the repeated detections on LAPTOP-0420.",
+            "citations": [
+              "IR-2026-038#case"
+            ],
+            "value": null,
+            "tool": null,
+            "tool_args": {},
+            "must_contain": [
+              "LAPTOP-0420"
+            ],
+            "status": "verified",
+            "reason": "supported by cited source"
+          }
+        ],
+        "level_reached": 3,
+        "pruned_at": null,
+        "pruned_reason": ""
+      },
+      {
+        "key": "reporting_change",
+        "explanation": "More reporting, not more attacks (new reporting channel or awareness campaign)",
+        "how_to_check": "Check whether total tickets rose as much as this type, whether a new channel carries many of the tickets, and look for a campaign or channel launch.",
+        "prior": 0.2,
+        "scores": {},
+        "score": 0.2,
+        "evidence": [],
+        "claims": [],
+        "level_reached": 1,
+        "pruned_at": 1,
+        "pruned_reason": "prior 0.2 below the beam (width 2)"
+      },
+      {
+        "key": "detection_change",
+        "explanation": "A new security tool is detecting more than the old one",
+        "how_to_check": "Look for a tool rollout in the 60 days before the rise and compare the dates.",
+        "prior": 0.0,
+        "scores": {},
+        "score": 0.0,
+        "evidence": [],
+        "claims": [],
+        "level_reached": 1,
+        "pruned_at": 1,
+        "pruned_reason": "prior 0.0 below the beam (width 2)"
+      }
+    ],
+    "claims": [
+      {
+        "text": "malware: 15 tickets in 2026-11 against a 3-month average of 5.33 (+181.4%).",
+        "citations": [
+          "tool:count(malware,2026-11)"
+        ],
+        "value": 15,
+        "tool": "count",
+        "tool_args": {
+          "incident_type": "malware",
+          "month": "2026-11"
+        },
+        "must_contain": [],
+        "status": "pending",
+        "reason": ""
+      },
+      {
+        "text": "9 of 15 malware tickets (60.0%) came from LAPTOP-0420.",
+        "citations": [
+          "tool:device_concentration(malware,2026-11,top_count)"
+        ],
+        "value": 9,
+        "tool": "device_concentration",
+        "tool_args": {
+          "incident_type": "malware",
+          "month": "2026-11",
+          "key": "top_count"
+        },
+        "must_contain": [],
+        "status": "verified",
+        "reason": "supported by cited source"
+      },
+      {
+        "text": "Incident IR-2026-038 documents the repeated detections on LAPTOP-0420.",
+        "citations": [
+          "IR-2026-038#case"
+        ],
+        "value": null,
+        "tool": null,
+        "tool_args": {},
+        "must_contain": [
+          "LAPTOP-0420"
+        ],
+        "status": "verified",
+        "reason": "supported by cited source"
+      }
+    ],
+    "calls_used": 8,
+    "notes": []
+  },
+  {
+    "incident_type": "phishing",
+    "window": "2026-12-01 to 2026-12-31",
+    "last_month_count": 32,
+    "baseline_count": 21.0,
+    "change_pct": 52.4,
+    "expected_count": 32.0,
+    "p_increase": 0.974,
+    "escalation_risk": "Low",
+    "decision": "committed",
+    "explanation_key": "reporting_change",
+    "explanation": "More reporting, not more attacks (new reporting channel or awareness campaign)",
+    "confidence": 1.0,
+    "p_true": 0.892,
+    "branches": [
+      {
+        "key": "reporting_change",
+        "explanation": "More reporting, not more attacks (new reporting channel or awareness campaign)",
+        "how_to_check": "Check whether total tickets rose as much as this type, whether a new channel carries many of the tickets, and look for a campaign or channel launch.",
+        "prior": 0.9,
+        "scores": {
+          "numbers": 1.0,
+          "evidence": 1.0,
+          "external": 1.0,
+          "severity": 1.0
+        },
+        "score": 1.0,
+        "evidence": [],
+        "claims": [
+          {
+            "text": "Total tickets changed by 58.7% while phishing changed by 52.4%.",
+            "citations": [
+              "tool:change_stats(phishing,2026-11,total_change_pct)"
+            ],
+            "value": 58.7,
+            "tool": "change_stats",
+            "tool_args": {
+              "incident_type": "phishing",
+              "month": "2026-11",
+              "key": "total_change_pct"
+            },
+            "must_contain": [],
+            "status": "verified",
+            "reason": "supported by cited source"
+          },
+          {
+            "text": "43.8% of phishing tickets came through new channels (report_phish_button).",
+            "citations": [
+              "tool:new_channel_share(phishing,2026-11,new_channel_share_pct)"
+            ],
+            "value": 43.8,
+            "tool": "new_channel_share",
+            "tool_args": {
+              "incident_type": "phishing",
+              "month": "2026-11",
+              "key": "new_channel_share_pct"
+            },
+            "must_contain": [],
+            "status": "verified",
+            "reason": "supported by cited source"
+          },
+          {
+            "text": "On 2026-11-01: Report Phish button launched in Outlook for all staff.",
+            "citations": [
+              "EVENT:2026-11-01:channel_launch"
+            ],
+            "value": null,
+            "tool": null,
+            "tool_args": {},
+            "must_contain": [
+              "2026-11-01"
+            ],
+            "status": "verified",
+            "reason": "supported by cited source"
+          },
+          {
+            "text": "On 2026-11-01: Cybersecurity awareness month started (November).",
+            "citations": [
+              "EVENT:2026-11-01:awareness_campaign"
+            ],
+            "value": null,
+            "tool": null,
+            "tool_args": {},
+            "must_contain": [
+              "2026-11-01"
+            ],
+            "status": "verified",
+            "reason": "supported by cited source"
+          }
+        ],
+        "level_reached": 3,
+        "pruned_at": null,
+        "pruned_reason": ""
+      },
+      {
+        "key": "real_increase",
+        "explanation": "A real increase in attacks of this type",
+        "how_to_check": "Check that the type's share of all tickets rose, that high-severity volume rose, and whether a fresh advisory or recent past incidents confirm it.",
+        "prior": 0.3,
+        "scores": {
+          "numbers": 0.0,
+          "evidence": 0.5,
+          "external": 0.0,
+          "severity": 1.0
+        },
+        "score": 0.275,
+        "evidence": [],
+        "claims": [
+          {
+            "text": "phishing share of all tickets moved from 18.2% to 17.5% (-0.7 points).",
+            "citations": [
+              "tool:change_stats(phishing,2026-11,share_change_pts)"
+            ],
+            "value": -0.7,
+            "tool": "change_stats",
+            "tool_args": {
+              "incident_type": "phishing",
+              "month": "2026-11",
+              "key": "share_change_pts"
+            },
+            "must_contain": [],
+            "status": "verified",
+            "reason": "supported by cited source"
+          },
+          {
+            "text": "Severity-weighted volume is 43.0 against a baseline of 30.7.",
+            "citations": [
+              "tool:severity_profile(phishing,2026-11,weighted_volume)"
+            ],
+            "value": 43.0,
+            "tool": "severity_profile",
+            "tool_args": {
+              "incident_type": "phishing",
+              "month": "2026-11",
+              "key": "weighted_volume"
+            },
+            "must_contain": [],
+            "status": "verified",
+            "reason": "supported by cited source"
+          },
+          {
+            "text": "Recent past incident IR-2026-042 (2026-11-28) was the same type.",
+            "citations": [
+              "IR-2026-042#case"
+            ],
+            "value": null,
+            "tool": null,
+            "tool_args": {},
+            "must_contain": [
+              "IR-2026-042"
+            ],
+            "status": "verified",
+            "reason": "supported by cited source"
+          }
+        ],
+        "level_reached": 3,
+        "pruned_at": 3,
+        "pruned_reason": "lost to the selected explanation at level 3"
+      },
+      {
+        "key": "single_source",
+        "explanation": "One device or account is creating duplicate tickets",
+        "how_to_check": "Check how many of this month's tickets came from the busiest device.",
+        "prior": 0.099,
+        "scores": {},
+        "score": 0.099,
+        "evidence": [],
+        "claims": [],
+        "level_reached": 1,
+        "pruned_at": 1,
+        "pruned_reason": "prior 0.099 below the beam (width 2)"
+      },
+      {
+        "key": "detection_change",
+        "explanation": "A new security tool is detecting more than the old one",
+        "how_to_check": "Look for a tool rollout in the 60 days before the rise and compare the dates.",
+        "prior": 0.0,
+        "scores": {},
+        "score": 0.0,
+        "evidence": [],
+        "claims": [],
+        "level_reached": 1,
+        "pruned_at": 1,
+        "pruned_reason": "prior 0.0 below the beam (width 2)"
+      }
+    ],
+    "claims": [
+      {
+        "text": "phishing: 32 tickets in 2026-11 against a 3-month average of 21.0 (+52.4%).",
+        "citations": [
+          "tool:count(phishing,2026-11)"
+        ],
+        "value": 32,
+        "tool": "count",
+        "tool_args": {
+          "incident_type": "phishing",
+          "month": "2026-11"
+        },
+        "must_contain": [],
+        "status": "pending",
+        "reason": ""
+      },
+      {
+        "text": "Total tickets changed by 58.7% while phishing changed by 52.4%.",
+        "citations": [
+          "tool:change_stats(phishing,2026-11,total_change_pct)"
+        ],
+        "value": 58.7,
+        "tool": "change_stats",
+        "tool_args": {
+          "incident_type": "phishing",
+          "month": "2026-11",
+          "key": "total_change_pct"
+        },
+        "must_contain": [],
+        "status": "verified",
+        "reason": "supported by cited source"
+      },
+      {
+        "text": "43.8% of phishing tickets came through new channels (report_phish_button).",
+        "citations": [
+          "tool:new_channel_share(phishing,2026-11,new_channel_share_pct)"
+        ],
+        "value": 43.8,
+        "tool": "new_channel_share",
+        "tool_args": {
+          "incident_type": "phishing",
+          "month": "2026-11",
+          "key": "new_channel_share_pct"
+        },
+        "must_contain": [],
+        "status": "verified",
+        "reason": "supported by cited source"
+      },
+      {
+        "text": "On 2026-11-01: Report Phish button launched in Outlook for all staff.",
+        "citations": [
+          "EVENT:2026-11-01:channel_launch"
+        ],
+        "value": null,
+        "tool": null,
+        "tool_args": {},
+        "must_contain": [
+          "2026-11-01"
+        ],
+        "status": "verified",
+        "reason": "supported by cited source"
+      },
+      {
+        "text": "On 2026-11-01: Cybersecurity awareness month started (November).",
+        "citations": [
+          "EVENT:2026-11-01:awareness_campaign"
+        ],
+        "value": null,
+        "tool": null,
+        "tool_args": {},
+        "must_contain": [
+          "2026-11-01"
+        ],
+        "status": "verified",
+        "reason": "supported by cited source"
+      }
+    ],
+    "calls_used": 8,
+    "notes": []
+  },
+  {
+    "incident_type": "policy_violation",
+    "window": "2026-12-01 to 2026-12-31",
+    "last_month_count": 10,
+    "baseline_count": 10.0,
+    "change_pct": 0.0,
+    "expected_count": 10.0,
+    "p_increase": 0.417,
+    "escalation_risk": "Low",
+    "decision": "stable",
+    "explanation_key": null,
+    "explanation": "No noticeable change; forecast uses the recent average.",
+    "confidence": 0.8,
+    "p_true": 0.8,
+    "branches": [],
+    "claims": [
+      {
+        "text": "policy_violation: 10 tickets last month against a 3-month average of 10.0.",
+        "citations": [
+          "tool:count(policy_violation,2026-11)"
+        ],
+        "value": 10,
+        "tool": "count",
+        "tool_args": {
+          "incident_type": "policy_violation",
+          "month": "2026-11"
+        },
+        "must_contain": [],
+        "status": "pending",
+        "reason": ""
+      }
+    ],
+    "calls_used": 0,
+    "notes": []
+  },
+  {
+    "incident_type": "ransomware",
+    "window": "2026-12-01 to 2026-12-31",
+    "last_month_count": 1,
+    "baseline_count": 0.0,
+    "change_pct": 100.0,
+    "expected_count": 0.3,
+    "p_increase": 0.259,
+    "escalation_risk": "Medium",
+    "decision": "stable",
+    "explanation_key": null,
+    "explanation": "No noticeable change; forecast uses the recent average.",
+    "confidence": 0.8,
+    "p_true": 0.8,
+    "branches": [],
+    "claims": [
+      {
+        "text": "ransomware: 1 tickets last month against a 3-month average of 0.0.",
+        "citations": [
+          "tool:count(ransomware,2026-11)"
+        ],
+        "value": 1,
+        "tool": "count",
+        "tool_args": {
+          "incident_type": "ransomware",
+          "month": "2026-11"
+        },
+        "must_contain": [],
+        "status": "pending",
+        "reason": ""
+      }
+    ],
+    "calls_used": 0,
+    "notes": []
+  },
+  {
+    "incident_type": "spam",
+    "window": "2026-12-01 to 2026-12-31",
+    "last_month_count": 112,
+    "baseline_count": 70.67,
+    "change_pct": 58.5,
+    "expected_count": 112.0,
+    "p_increase": 1.0,
+    "escalation_risk": "Low",
+    "decision": "committed",
+    "explanation_key": "reporting_change",
+    "explanation": "More reporting, not more attacks (new reporting channel or awareness campaign)",
+    "confidence": 1.0,
+    "p_true": 0.935,
+    "branches": [
+      {
+        "key": "reporting_change",
+        "explanation": "More reporting, not more attacks (new reporting channel or awareness campaign)",
+        "how_to_check": "Check whether total tickets rose as much as this type, whether a new channel carries many of the tickets, and look for a campaign or channel launch.",
+        "prior": 0.9,
+        "scores": {
+          "numbers": 1.0,
+          "evidence": 1.0,
+          "external": 1.0,
+          "severity": 1.0
+        },
+        "score": 1.0,
+        "evidence": [],
+        "claims": [
+          {
+            "text": "Total tickets changed by 58.7% while spam changed by 58.5%.",
+            "citations": [
+              "tool:change_stats(spam,2026-11,total_change_pct)"
+            ],
+            "value": 58.7,
+            "tool": "change_stats",
+            "tool_args": {
+              "incident_type": "spam",
+              "month": "2026-11",
+              "key": "total_change_pct"
+            },
+            "must_contain": [],
+            "status": "verified",
+            "reason": "supported by cited source"
+          },
+          {
+            "text": "35.7% of spam tickets came through new channels (report_phish_button).",
+            "citations": [
+              "tool:new_channel_share(spam,2026-11,new_channel_share_pct)"
+            ],
+            "value": 35.7,
+            "tool": "new_channel_share",
+            "tool_args": {
+              "incident_type": "spam",
+              "month": "2026-11",
+              "key": "new_channel_share_pct"
+            },
+            "must_contain": [],
+            "status": "verified",
+            "reason": "supported by cited source"
+          },
+          {
+            "text": "On 2026-11-01: Report Phish button launched in Outlook for all staff.",
+            "citations": [
+              "EVENT:2026-11-01:channel_launch"
+            ],
+            "value": null,
+            "tool": null,
+            "tool_args": {},
+            "must_contain": [
+              "2026-11-01"
+            ],
+            "status": "verified",
+            "reason": "supported by cited source"
+          },
+          {
+            "text": "On 2026-11-01: Cybersecurity awareness month started (November).",
+            "citations": [
+              "EVENT:2026-11-01:awareness_campaign"
+            ],
+            "value": null,
+            "tool": null,
+            "tool_args": {},
+            "must_contain": [
+              "2026-11-01"
+            ],
+            "status": "verified",
+            "reason": "supported by cited source"
+          }
+        ],
+        "level_reached": 3,
+        "pruned_at": null,
+        "pruned_reason": ""
+      },
+      {
+        "key": "real_increase",
+        "explanation": "A real increase in attacks of this type",
+        "how_to_check": "Check that the type's share of all tickets rose, that high-severity volume rose, and whether a fresh advisory or recent past incidents confirm it.",
+        "prior": 0.3,
+        "scores": {
+          "numbers": 0.0,
+          "evidence": 0.0,
+          "external": 0.0,
+          "severity": 1.0
+        },
+        "score": 0.15,
+        "evidence": [],
+        "claims": [
+          {
+            "text": "spam share of all tickets moved from 61.3% to 61.2% (-0.1 points).",
+            "citations": [
+              "tool:change_stats(spam,2026-11,share_change_pts)"
+            ],
+            "value": -0.1,
+            "tool": "change_stats",
+            "tool_args": {
+              "incident_type": "spam",
+              "month": "2026-11",
+              "key": "share_change_pts"
+            },
+            "must_contain": [],
+            "status": "verified",
+            "reason": "supported by cited source"
+          },
+          {
+            "text": "Severity-weighted volume is 112.0 against a baseline of 70.7.",
+            "citations": [
+              "tool:severity_profile(spam,2026-11,weighted_volume)"
+            ],
+            "value": 112.0,
+            "tool": "severity_profile",
+            "tool_args": {
+              "incident_type": "spam",
+              "month": "2026-11",
+              "key": "weighted_volume"
+            },
+            "must_contain": [],
+            "status": "verified",
+            "reason": "supported by cited source"
+          }
+        ],
+        "level_reached": 3,
+        "pruned_at": 3,
+        "pruned_reason": "lost to the selected explanation at level 3"
+      },
+      {
+        "key": "single_source",
+        "explanation": "One device or account is creating duplicate tickets",
+        "how_to_check": "Check how many of this month's tickets came from the busiest device.",
+        "prior": 0.029,
+        "scores": {},
+        "score": 0.029,
+        "evidence": [],
+        "claims": [],
+        "level_reached": 1,
+        "pruned_at": 1,
+        "pruned_reason": "prior 0.029 below the beam (width 2)"
+      },
+      {
+        "key": "detection_change",
+        "explanation": "A new security tool is detecting more than the old one",
+        "how_to_check": "Look for a tool rollout in the 60 days before the rise and compare the dates.",
+        "prior": 0.0,
+        "scores": {},
+        "score": 0.0,
+        "evidence": [],
+        "claims": [],
+        "level_reached": 1,
+        "pruned_at": 1,
+        "pruned_reason": "prior 0.0 below the beam (width 2)"
+      }
+    ],
+    "claims": [
+      {
+        "text": "spam: 112 tickets in 2026-11 against a 3-month average of 70.67 (+58.5%).",
+        "citations": [
+          "tool:count(spam,2026-11)"
+        ],
+        "value": 112,
+        "tool": "count",
+        "tool_args": {
+          "incident_type": "spam",
+          "month": "2026-11"
+        },
+        "must_contain": [],
+        "status": "pending",
+        "reason": ""
+      },
+      {
+        "text": "Total tickets changed by 58.7% while spam changed by 58.5%.",
+        "citations": [
+          "tool:change_stats(spam,2026-11,total_change_pct)"
+        ],
+        "value": 58.7,
+        "tool": "change_stats",
+        "tool_args": {
+          "incident_type": "spam",
+          "month": "2026-11",
+          "key": "total_change_pct"
+        },
+        "must_contain": [],
+        "status": "verified",
+        "reason": "supported by cited source"
+      },
+      {
+        "text": "35.7% of spam tickets came through new channels (report_phish_button).",
+        "citations": [
+          "tool:new_channel_share(spam,2026-11,new_channel_share_pct)"
+        ],
+        "value": 35.7,
+        "tool": "new_channel_share",
+        "tool_args": {
+          "incident_type": "spam",
+          "month": "2026-11",
+          "key": "new_channel_share_pct"
+        },
+        "must_contain": [],
+        "status": "verified",
+        "reason": "supported by cited source"
+      },
+      {
+        "text": "On 2026-11-01: Report Phish button launched in Outlook for all staff.",
+        "citations": [
+          "EVENT:2026-11-01:channel_launch"
+        ],
+        "value": null,
+        "tool": null,
+        "tool_args": {},
+        "must_contain": [
+          "2026-11-01"
+        ],
+        "status": "verified",
+        "reason": "supported by cited source"
+      },
+      {
+        "text": "On 2026-11-01: Cybersecurity awareness month started (November).",
+        "citations": [
+          "EVENT:2026-11-01:awareness_campaign"
+        ],
+        "value": null,
+        "tool": null,
+        "tool_args": {},
+        "must_contain": [
+          "2026-11-01"
+        ],
+        "status": "verified",
+        "reason": "supported by cited source"
+      }
+    ],
+    "calls_used": 8,
+    "notes": []
+  },
+  {
+    "incident_type": "unauthorized_access",
+    "window": "2026-12-01 to 2026-12-31",
+    "last_month_count": 9,
+    "baseline_count": 4.33,
+    "change_pct": 107.9,
+    "expected_count": 11.0,
+    "p_increase": 0.985,
+    "escalation_risk": "High",
+    "decision": "committed",
+    "explanation_key": "real_increase",
+    "explanation": "A real increase in attacks of this type",
+    "confidence": 1.0,
+    "p_true": 0.935,
+    "branches": [
+      {
+        "key": "real_increase",
+        "explanation": "A real increase in attacks of this type",
+        "how_to_check": "Check that the type's share of all tickets rose, that high-severity volume rose, and whether a fresh advisory or recent past incidents confirm it.",
+        "prior": 0.879,
+        "scores": {
+          "numbers": 1.0,
+          "evidence": 1.0,
+          "external": 1.0,
+          "severity": 1.0
+        },
+        "score": 1.0,
+        "evidence": [],
+        "claims": [
+          {
+            "text": "unauthorized_access share of all tickets moved from 3.8% to 4.9% (+1.1 points).",
+            "citations": [
+              "tool:change_stats(unauthorized_access,2026-11,share_change_pts)"
+            ],
+            "value": 1.1,
+            "tool": "change_stats",
+            "tool_args": {
+              "incident_type": "unauthorized_access",
+              "month": "2026-11",
+              "key": "share_change_pts"
+            },
+            "must_contain": [],
+            "status": "verified",
+            "reason": "supported by cited source"
+          },
+          {
+            "text": "Severity-weighted volume is 24.0 against a baseline of 14.7.",
+            "citations": [
+              "tool:severity_profile(unauthorized_access,2026-11,weighted_volume)"
+            ],
+            "value": 24.0,
+            "tool": "severity_profile",
+            "tool_args": {
+              "incident_type": "unauthorized_access",
+              "month": "2026-11",
+              "key": "weighted_volume"
+            },
+            "must_contain": [],
+            "status": "verified",
+            "reason": "supported by cited source"
+          },
+          {
+            "text": "Advisory SAMPLE-ADV-2026-11-01 (2026-11-05) describes the same activity: Active exploitation of VPN appliances and password attacks on remote access.",
+            "citations": [
+              "ADV:SAMPLE-ADV-2026-11-01"
+            ],
+            "value": null,
+            "tool": null,
+            "tool_args": {},
+            "must_contain": [
+              "unauthorized_access"
+            ],
+            "status": "verified",
+            "reason": "supported by cited source"
+          },
+          {
+            "text": "Advisory SAMPLE-ADV-2026-10-03 (2026-10-20) describes the same activity: Ransomware operators using stolen credentials for remote access.",
+            "citations": [
+              "ADV:SAMPLE-ADV-2026-10-03"
+            ],
+            "value": null,
+            "tool": null,
+            "tool_args": {},
+            "must_contain": [
+              "unauthorized_access"
+            ],
+            "status": "verified",
+            "reason": "supported by cited source"
+          },
+          {
+            "text": "Recent past incident IR-2026-029 (2026-08-27) was the same type.",
+            "citations": [
+              "IR-2026-029#case"
+            ],
+            "value": null,
+            "tool": null,
+            "tool_args": {},
+            "must_contain": [
+              "IR-2026-029"
+            ],
+            "status": "verified",
+            "reason": "supported by cited source"
+          },
+          {
+            "text": "Recent past incident IR-2026-034 (2026-10-15) was the same type.",
+            "citations": [
+              "IR-2026-034#case"
+            ],
+            "value": null,
+            "tool": null,
+            "tool_args": {},
+            "must_contain": [
+              "IR-2026-034"
+            ],
+            "status": "verified",
+            "reason": "supported by cited source"
+          }
+        ],
+        "level_reached": 3,
+        "pruned_at": null,
+        "pruned_reason": ""
+      },
+      {
+        "key": "single_source",
+        "explanation": "One device or account is creating duplicate tickets",
+        "how_to_check": "Check how many of this month's tickets came from the busiest device.",
+        "prior": 0.355,
+        "scores": {
+          "numbers": 0.0,
+          "evidence": 0.0,
+          "external": 0.0,
+          "severity": 1.0
+        },
+        "score": 0.15,
+        "evidence": [],
+        "claims": [
+          {
+            "text": "2 of 9 unauthorized_access tickets (22.2%) came from LAPTOP-0184.",
+            "citations": [
+              "tool:device_concentration(unauthorized_access,2026-11,top_count)"
+            ],
+            "value": 2,
+            "tool": "device_concentration",
+            "tool_args": {
+              "incident_type": "unauthorized_access",
+              "month": "2026-11",
+              "key": "top_count"
+            },
+            "must_contain": [],
+            "status": "verified",
+            "reason": "supported by cited source"
+          }
+        ],
+        "level_reached": 3,
+        "pruned_at": 3,
+        "pruned_reason": "lost to the selected explanation at level 3"
+      },
+      {
+        "key": "reporting_change",
+        "explanation": "More reporting, not more attacks (new reporting channel or awareness campaign)",
+        "how_to_check": "Check whether total tickets rose as much as this type, whether a new channel carries many of the tickets, and look for a campaign or channel launch.",
+        "prior": 0.2,
+        "scores": {},
+        "score": 0.2,
+        "evidence": [],
+        "claims": [],
+        "level_reached": 1,
+        "pruned_at": 1,
+        "pruned_reason": "prior 0.2 below the beam (width 2)"
+      },
+      {
+        "key": "detection_change",
+        "explanation": "A new security tool is detecting more than the old one",
+        "how_to_check": "Look for a tool rollout in the 60 days before the rise and compare the dates.",
+        "prior": 0.0,
+        "scores": {},
+        "score": 0.0,
+        "evidence": [],
+        "claims": [],
+        "level_reached": 1,
+        "pruned_at": 1,
+        "pruned_reason": "prior 0.0 below the beam (width 2)"
+      }
+    ],
+    "claims": [
+      {
+        "text": "unauthorized_access: 9 tickets in 2026-11 against a 3-month average of 4.33 (+107.9%).",
+        "citations": [
+          "tool:count(unauthorized_access,2026-11)"
+        ],
+        "value": 9,
+        "tool": "count",
+        "tool_args": {
+          "incident_type": "unauthorized_access",
+          "month": "2026-11"
+        },
+        "must_contain": [],
+        "status": "pending",
+        "reason": ""
+      },
+      {
+        "text": "unauthorized_access share of all tickets moved from 3.8% to 4.9% (+1.1 points).",
+        "citations": [
+          "tool:change_stats(unauthorized_access,2026-11,share_change_pts)"
+        ],
+        "value": 1.1,
+        "tool": "change_stats",
+        "tool_args": {
+          "incident_type": "unauthorized_access",
+          "month": "2026-11",
+          "key": "share_change_pts"
+        },
+        "must_contain": [],
+        "status": "verified",
+        "reason": "supported by cited source"
+      },
+      {
+        "text": "Severity-weighted volume is 24.0 against a baseline of 14.7.",
+        "citations": [
+          "tool:severity_profile(unauthorized_access,2026-11,weighted_volume)"
+        ],
+        "value": 24.0,
+        "tool": "severity_profile",
+        "tool_args": {
+          "incident_type": "unauthorized_access",
+          "month": "2026-11",
+          "key": "weighted_volume"
+        },
+        "must_contain": [],
+        "status": "verified",
+        "reason": "supported by cited source"
+      },
+      {
+        "text": "Advisory SAMPLE-ADV-2026-11-01 (2026-11-05) describes the same activity: Active exploitation of VPN appliances and password attacks on remote access.",
+        "citations": [
+          "ADV:SAMPLE-ADV-2026-11-01"
+        ],
+        "value": null,
+        "tool": null,
+        "tool_args": {},
+        "must_contain": [
+          "unauthorized_access"
+        ],
+        "status": "verified",
+        "reason": "supported by cited source"
+      },
+      {
+        "text": "Advisory SAMPLE-ADV-2026-10-03 (2026-10-20) describes the same activity: Ransomware operators using stolen credentials for remote access.",
+        "citations": [
+          "ADV:SAMPLE-ADV-2026-10-03"
+        ],
+        "value": null,
+        "tool": null,
+        "tool_args": {},
+        "must_contain": [
+          "unauthorized_access"
+        ],
+        "status": "verified",
+        "reason": "supported by cited source"
+      },
+      {
+        "text": "Recent past incident IR-2026-029 (2026-08-27) was the same type.",
+        "citations": [
+          "IR-2026-029#case"
+        ],
+        "value": null,
+        "tool": null,
+        "tool_args": {},
+        "must_contain": [
+          "IR-2026-029"
+        ],
+        "status": "verified",
+        "reason": "supported by cited source"
+      },
+      {
+        "text": "Recent past incident IR-2026-034 (2026-10-15) was the same type.",
+        "citations": [
+          "IR-2026-034#case"
+        ],
+        "value": null,
+        "tool": null,
+        "tool_args": {},
+        "must_contain": [
+          "IR-2026-034"
+        ],
+        "status": "verified",
+        "reason": "supported by cited source"
+      }
+    ],
+    "calls_used": 8,
+    "notes": []
+  }
+]

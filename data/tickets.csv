@@ -1,0 +1,1319 @@
+ticket_id,opened_at,category,severity,channel,device_id,business_unit,state,resolution_hours,short_description
+INC0000005,2026-01-01,spam,Low,service_portal,LAPTOP-0229,Field Services,Closed,3.9,Unsolicited bulk email reported
+INC0000016,2026-01-01,spam,Low,service_portal,LAPTOP-0210,Procurement,Closed,3.5,Unsolicited bulk email reported
+INC0000042,2026-01-01,spam,Low,email_to_soc,LAPTOP-0156,IT Infrastructure,Closed,0.7,Unsolicited bulk email reported
+INC0000048,2026-01-01,spam,Low,email_to_soc,LAPTOP-0112,Human Resources,Closed,3.2,Unsolicited bulk email reported
+INC0000064,2026-01-01,spam,Low,service_portal,LAPTOP-0110,IT Infrastructure,Closed,2.6,Unsolicited bulk email reported
+INC0000110,2026-01-01,policy_violation,Low,service_portal,LAPTOP-0138,Logistics,Closed,4.5,Unapproved software or acceptable use breach
+INC0000043,2026-01-02,spam,Low,service_portal,LAPTOP-0223,Operations,Closed,1.1,Unsolicited bulk email reported
+INC0000075,2026-01-02,phishing,Low,phone,LAPTOP-0493,Finance,Closed,3.2,Suspicious email with link or attachment reported
+INC0000080,2026-01-02,phishing,Low,phone,LAPTOP-0474,Field Services,Closed,4.4,Suspicious email with link or attachment reported
+INC0000015,2026-01-03,spam,Low,service_portal,LAPTOP-0333,IT Infrastructure,Closed,1.1,Unsolicited bulk email reported
+INC0000034,2026-01-03,spam,Low,email_to_soc,LAPTOP-0456,Sales,Closed,0.8,Unsolicited bulk email reported
+INC0000103,2026-01-03,policy_violation,Low,service_portal,LAPTOP-0491,Finance,Closed,4.8,Unapproved software or acceptable use breach
+INC0000059,2026-01-04,spam,Low,email_to_soc,LAPTOP-0353,Finance,Closed,5.5,Unsolicited bulk email reported
+INC0000088,2026-01-04,phishing,Medium,service_portal,LAPTOP-0447,Logistics,Closed,1.2,Suspicious email with link or attachment reported
+INC0000102,2026-01-04,policy_violation,Medium,service_portal,LAPTOP-0457,Sales,Closed,36.0,Unapproved software or acceptable use breach
+INC0000036,2026-01-05,spam,Low,service_portal,LAPTOP-0436,Procurement,Closed,5.6,Unsolicited bulk email reported
+INC0000095,2026-01-05,malware,Low,edr_alert,LAPTOP-0148,Sales,Closed,3.3,EDR malware detection on endpoint
+INC0000108,2026-01-05,policy_violation,Low,edr_alert,LAPTOP-0322,Engineering,Closed,5.5,Unapproved software or acceptable use breach
+INC0000109,2026-01-06,policy_violation,Medium,service_portal,LAPTOP-0350,Sales,Closed,1.0,Unapproved software or acceptable use breach
+INC0000083,2026-01-07,phishing,Low,email_to_soc,LAPTOP-0293,Procurement,Closed,0.8,Suspicious email with link or attachment reported
+INC0000006,2026-01-08,spam,Low,email_to_soc,LAPTOP-0150,Human Resources,Closed,5.5,Unsolicited bulk email reported
+INC0000030,2026-01-08,spam,Low,service_portal,LAPTOP-0376,IT Infrastructure,Closed,3.8,Unsolicited bulk email reported
+INC0000065,2026-01-08,spam,Low,service_portal,LAPTOP-0381,IT Infrastructure,Closed,2.0,Unsolicited bulk email reported
+INC0000073,2026-01-08,phishing,Low,service_portal,LAPTOP-0174,Operations,Closed,4.4,Suspicious email with link or attachment reported
+INC0000079,2026-01-08,phishing,High,service_portal,LAPTOP-0109,Logistics,Closed,10.8,Suspicious email with link or attachment reported
+INC0000086,2026-01-08,phishing,Low,service_portal,LAPTOP-0277,Procurement,Closed,2.9,Suspicious email with link or attachment reported
+INC0000106,2026-01-08,policy_violation,Medium,service_portal,LAPTOP-0227,Engineering,Closed,45.9,Unapproved software or acceptable use breach
+INC0000069,2026-01-09,spam,Low,email_to_soc,LAPTOP-0256,IT Infrastructure,Closed,2.8,Unsolicited bulk email reported
+INC0000071,2026-01-09,spam,Low,email_to_soc,LAPTOP-0455,Operations,Closed,5.1,Unsolicited bulk email reported
+INC0000018,2026-01-10,spam,Low,email_to_soc,LAPTOP-0116,Logistics,Closed,4.6,Unsolicited bulk email reported
+INC0000041,2026-01-10,spam,Low,email_to_soc,LAPTOP-0491,Human Resources,Closed,2.8,Unsolicited bulk email reported
+INC0000050,2026-01-10,spam,Low,email_to_soc,LAPTOP-0163,Sales,Closed,1.5,Unsolicited bulk email reported
+INC0000089,2026-01-10,phishing,High,phone,LAPTOP-0487,Engineering,Closed,15.8,Suspicious email with link or attachment reported
+INC0000096,2026-01-10,malware,Low,edr_alert,LAPTOP-0274,Operations,Closed,0.6,EDR malware detection on endpoint
+INC0000111,2026-01-10,policy_violation,Medium,edr_alert,LAPTOP-0256,Human Resources,Closed,12.7,Unapproved software or acceptable use breach
+INC0000002,2026-01-11,spam,Low,service_portal,LAPTOP-0290,Logistics,Closed,1.5,Unsolicited bulk email reported
+INC0000026,2026-01-11,spam,Low,email_to_soc,LAPTOP-0216,Operations,Closed,1.8,Unsolicited bulk email reported
+INC0000027,2026-01-11,spam,Low,service_portal,LAPTOP-0122,Logistics,Closed,5.4,Unsolicited bulk email reported
+INC0000038,2026-01-11,spam,Low,email_to_soc,LAPTOP-0355,Procurement,Closed,5.7,Unsolicited bulk email reported
+INC0000012,2026-01-12,spam,Low,email_to_soc,LAPTOP-0364,Engineering,Closed,4.7,Unsolicited bulk email reported
+INC0000028,2026-01-12,spam,Low,email_to_soc,LAPTOP-0184,Finance,Closed,1.5,Unsolicited bulk email reported
+INC0000072,2026-01-12,spam,Low,service_portal,LAPTOP-0309,Procurement,Closed,5.6,Unsolicited bulk email reported
+INC0000063,2026-01-13,spam,Low,service_portal,LAPTOP-0267,Finance,Closed,4.5,Unsolicited bulk email reported
+INC0000112,2026-01-13,policy_violation,Medium,service_portal,LAPTOP-0407,Engineering,Closed,30.0,Unapproved software or acceptable use breach
+INC0000115,2026-01-13,unauthorized_access,Medium,soc_monitoring,LAPTOP-0108,Finance,Closed,28.3,Suspicious remote access sign-in (VPN)
+INC0000004,2026-01-14,spam,Low,service_portal,LAPTOP-0478,Procurement,Closed,6.0,Unsolicited bulk email reported
+INC0000025,2026-01-14,spam,Low,service_portal,LAPTOP-0443,Sales,Closed,4.5,Unsolicited bulk email reported
+INC0000056,2026-01-14,spam,Low,service_portal,LAPTOP-0182,Operations,Closed,1.3,Unsolicited bulk email reported
+INC0000078,2026-01-14,phishing,Low,phone,LAPTOP-0411,Operations,Closed,3.0,Suspicious email with link or attachment reported
+INC0000011,2026-01-15,spam,Low,service_portal,LAPTOP-0106,Human Resources,Closed,1.5,Unsolicited bulk email reported
+INC0000029,2026-01-15,spam,Low,email_to_soc,LAPTOP-0397,Procurement,Closed,3.8,Unsolicited bulk email reported
+INC0000101,2026-01-15,ddos,Medium,soc_monitoring,LAPTOP-0223,Sales,Closed,9.2,Traffic spike affecting public service
+INC0000013,2026-01-16,spam,Low,email_to_soc,LAPTOP-0271,Finance,Closed,2.7,Unsolicited bulk email reported
+INC0000023,2026-01-16,spam,Low,email_to_soc,LAPTOP-0219,Human Resources,Closed,0.7,Unsolicited bulk email reported
+INC0000024,2026-01-16,spam,Low,email_to_soc,LAPTOP-0259,Engineering,Closed,5.1,Unsolicited bulk email reported
+INC0000058,2026-01-16,spam,Low,service_portal,LAPTOP-0269,Human Resources,Closed,2.3,Unsolicited bulk email reported
+INC0000070,2026-01-16,spam,Low,service_portal,LAPTOP-0326,Engineering,Closed,1.0,Unsolicited bulk email reported
+INC0000077,2026-01-16,phishing,Low,phone,LAPTOP-0407,Procurement,Closed,4.3,Suspicious email with link or attachment reported
+INC0000099,2026-01-16,credential_stuffing,Medium,phone,LAPTOP-0314,Logistics,Closed,30.2,High volume of failed logins on customer portal
+INC0000105,2026-01-17,policy_violation,Low,service_portal,LAPTOP-0222,IT Infrastructure,Closed,4.2,Unapproved software or acceptable use breach
+INC0000107,2026-01-17,policy_violation,Low,edr_alert,LAPTOP-0470,Procurement,Closed,1.4,Unapproved software or acceptable use breach
+INC0000047,2026-01-18,spam,Low,service_portal,LAPTOP-0450,Operations,Closed,4.5,Unsolicited bulk email reported
+INC0000051,2026-01-18,spam,Low,service_portal,LAPTOP-0349,Finance,Closed,2.5,Unsolicited bulk email reported
+INC0000060,2026-01-18,spam,Low,email_to_soc,LAPTOP-0105,Sales,Closed,1.9,Unsolicited bulk email reported
+INC0000090,2026-01-18,phishing,Low,service_portal,LAPTOP-0475,Operations,Closed,1.1,Suspicious email with link or attachment reported
+INC0000010,2026-01-19,spam,Low,service_portal,LAPTOP-0133,Procurement,Closed,5.3,Unsolicited bulk email reported
+INC0000052,2026-01-19,spam,Low,email_to_soc,LAPTOP-0352,Field Services,Closed,3.1,Unsolicited bulk email reported
+INC0000020,2026-01-20,spam,Low,email_to_soc,LAPTOP-0216,Field Services,Closed,5.1,Unsolicited bulk email reported
+INC0000035,2026-01-20,spam,Low,service_portal,LAPTOP-0378,Operations,Closed,4.1,Unsolicited bulk email reported
+INC0000066,2026-01-20,spam,Low,email_to_soc,LAPTOP-0166,Procurement,Closed,1.6,Unsolicited bulk email reported
+INC0000068,2026-01-20,spam,Low,service_portal,LAPTOP-0181,Procurement,Closed,4.5,Unsolicited bulk email reported
+INC0000093,2026-01-20,malware,Low,edr_alert,LAPTOP-0492,IT Infrastructure,Closed,3.9,EDR malware detection on endpoint
+INC0000014,2026-01-21,spam,Low,email_to_soc,LAPTOP-0254,IT Infrastructure,Closed,4.3,Unsolicited bulk email reported
+INC0000055,2026-01-21,spam,Low,service_portal,LAPTOP-0300,Logistics,Closed,5.9,Unsolicited bulk email reported
+INC0000074,2026-01-21,phishing,Medium,service_portal,LAPTOP-0323,Finance,Closed,41.1,Suspicious email with link or attachment reported
+INC0000087,2026-01-21,phishing,Low,phone,LAPTOP-0443,IT Infrastructure,Closed,2.7,Suspicious email with link or attachment reported
+INC0000094,2026-01-21,malware,Medium,edr_alert,LAPTOP-0198,Operations,Closed,3.6,EDR malware detection on endpoint
+INC0000114,2026-01-21,unauthorized_access,High,soc_monitoring,LAPTOP-0100,Sales,Closed,23.4,Suspicious remote access sign-in (VPN)
+INC0000057,2026-01-22,spam,Low,service_portal,LAPTOP-0499,Sales,Closed,5.4,Unsolicited bulk email reported
+INC0000092,2026-01-22,phishing,Low,phone,LAPTOP-0385,Engineering,Closed,0.5,Suspicious email with link or attachment reported
+INC0000113,2026-01-22,policy_violation,Low,service_portal,LAPTOP-0149,Sales,Closed,2.6,Unapproved software or acceptable use breach
+INC0000008,2026-01-23,spam,Low,email_to_soc,LAPTOP-0235,Finance,Closed,1.5,Unsolicited bulk email reported
+INC0000032,2026-01-23,spam,Low,email_to_soc,LAPTOP-0182,Engineering,Closed,3.4,Unsolicited bulk email reported
+INC0000037,2026-01-23,spam,Low,service_portal,LAPTOP-0467,IT Infrastructure,Closed,2.6,Unsolicited bulk email reported
+INC0000061,2026-01-23,spam,Low,service_portal,LAPTOP-0110,Procurement,Closed,5.4,Unsolicited bulk email reported
+INC0000019,2026-01-24,spam,Low,email_to_soc,LAPTOP-0192,Field Services,Closed,4.6,Unsolicited bulk email reported
+INC0000033,2026-01-24,spam,Low,service_portal,LAPTOP-0294,Operations,Closed,1.8,Unsolicited bulk email reported
+INC0000040,2026-01-24,spam,Low,email_to_soc,LAPTOP-0214,Operations,Closed,2.2,Unsolicited bulk email reported
+INC0000049,2026-01-24,spam,Low,email_to_soc,LAPTOP-0317,IT Infrastructure,Closed,0.6,Unsolicited bulk email reported
+INC0000031,2026-01-25,spam,Low,service_portal,LAPTOP-0287,IT Infrastructure,Closed,1.6,Unsolicited bulk email reported
+INC0000044,2026-01-25,spam,Low,email_to_soc,LAPTOP-0252,Logistics,Closed,6.0,Unsolicited bulk email reported
+INC0000046,2026-01-25,spam,Low,service_portal,LAPTOP-0473,Engineering,Closed,5.8,Unsolicited bulk email reported
+INC0000054,2026-01-25,spam,Low,service_portal,LAPTOP-0357,Sales,Closed,0.9,Unsolicited bulk email reported
+INC0000067,2026-01-25,spam,Low,service_portal,LAPTOP-0381,Procurement,Closed,1.6,Unsolicited bulk email reported
+INC0000076,2026-01-25,phishing,Low,phone,LAPTOP-0229,Human Resources,Closed,3.7,Suspicious email with link or attachment reported
+INC0000098,2026-01-25,credential_stuffing,High,soc_monitoring,LAPTOP-0264,Logistics,Closed,18.7,High volume of failed logins on customer portal
+INC0000007,2026-01-26,spam,Low,email_to_soc,LAPTOP-0497,Operations,Closed,1.4,Unsolicited bulk email reported
+INC0000039,2026-01-26,spam,Low,service_portal,LAPTOP-0196,Engineering,Closed,5.9,Unsolicited bulk email reported
+INC0000081,2026-01-26,phishing,Low,phone,LAPTOP-0234,Human Resources,Closed,3.8,Suspicious email with link or attachment reported
+INC0000084,2026-01-26,phishing,Low,email_to_soc,LAPTOP-0482,Finance,Closed,0.8,Suspicious email with link or attachment reported
+INC0000021,2026-01-27,spam,Low,email_to_soc,LAPTOP-0276,Finance,Closed,1.5,Unsolicited bulk email reported
+INC0000022,2026-01-28,spam,Low,email_to_soc,LAPTOP-0250,Procurement,Closed,3.8,Unsolicited bulk email reported
+INC0000062,2026-01-28,spam,Low,service_portal,LAPTOP-0380,IT Infrastructure,Closed,2.7,Unsolicited bulk email reported
+INC0000017,2026-01-29,spam,Low,email_to_soc,LAPTOP-0101,Field Services,Closed,4.9,Unsolicited bulk email reported
+INC0000097,2026-01-29,malware,Low,edr_alert,LAPTOP-0216,Finance,Closed,5.7,EDR malware detection on endpoint
+INC0000003,2026-01-30,spam,Low,email_to_soc,LAPTOP-0351,Operations,Closed,3.9,Unsolicited bulk email reported
+INC0000045,2026-01-30,spam,Low,service_portal,LAPTOP-0240,Sales,Closed,4.0,Unsolicited bulk email reported
+INC0000085,2026-01-30,phishing,Low,email_to_soc,LAPTOP-0160,Finance,Closed,4.7,Suspicious email with link or attachment reported
+INC0000001,2026-01-31,spam,Low,service_portal,LAPTOP-0200,Human Resources,Closed,5.0,Unsolicited bulk email reported
+INC0000009,2026-01-31,spam,Low,email_to_soc,LAPTOP-0331,Field Services,Closed,5.4,Unsolicited bulk email reported
+INC0000053,2026-01-31,spam,Low,service_portal,LAPTOP-0477,Field Services,Closed,1.9,Unsolicited bulk email reported
+INC0000082,2026-01-31,phishing,Medium,service_portal,LAPTOP-0224,Operations,Closed,41.1,Suspicious email with link or attachment reported
+INC0000091,2026-01-31,phishing,Low,service_portal,LAPTOP-0332,Sales,Closed,1.2,Suspicious email with link or attachment reported
+INC0000100,2026-01-31,data_leak,High,service_portal,LAPTOP-0307,Finance,Closed,39.9,Possible exposure of internal data
+INC0000104,2026-01-31,policy_violation,Low,service_portal,LAPTOP-0132,Procurement,Closed,1.6,Unapproved software or acceptable use breach
+INC0000137,2026-02-01,spam,Low,email_to_soc,LAPTOP-0394,Human Resources,Closed,4.7,Unsolicited bulk email reported
+INC0000185,2026-02-01,phishing,Low,service_portal,LAPTOP-0261,Field Services,Closed,5.2,Suspicious email with link or attachment reported
+INC0000206,2026-02-01,malware,Low,edr_alert,LAPTOP-0267,Procurement,Closed,4.6,EDR malware detection on endpoint
+INC0000133,2026-02-02,spam,Low,email_to_soc,LAPTOP-0308,IT Infrastructure,Closed,3.6,Unsolicited bulk email reported
+INC0000135,2026-02-02,spam,Low,email_to_soc,LAPTOP-0215,Engineering,Closed,3.4,Unsolicited bulk email reported
+INC0000164,2026-02-02,spam,Low,service_portal,LAPTOP-0370,IT Infrastructure,Closed,4.6,Unsolicited bulk email reported
+INC0000170,2026-02-02,spam,Low,service_portal,LAPTOP-0310,Field Services,Closed,1.3,Unsolicited bulk email reported
+INC0000174,2026-02-02,spam,Low,email_to_soc,LAPTOP-0375,IT Infrastructure,Closed,2.9,Unsolicited bulk email reported
+INC0000139,2026-02-03,spam,Low,service_portal,LAPTOP-0354,Finance,Closed,2.3,Unsolicited bulk email reported
+INC0000147,2026-02-03,spam,Low,service_portal,LAPTOP-0284,Sales,Closed,1.3,Unsolicited bulk email reported
+INC0000149,2026-02-03,spam,Low,email_to_soc,LAPTOP-0444,Operations,Closed,5.5,Unsolicited bulk email reported
+INC0000167,2026-02-03,spam,Low,email_to_soc,LAPTOP-0316,Sales,Closed,2.0,Unsolicited bulk email reported
+INC0000143,2026-02-04,spam,Low,email_to_soc,LAPTOP-0153,Sales,Closed,2.3,Unsolicited bulk email reported
+INC0000169,2026-02-04,spam,Low,service_portal,LAPTOP-0289,Sales,Closed,0.9,Unsolicited bulk email reported
+INC0000205,2026-02-04,malware,High,edr_alert,LAPTOP-0133,Human Resources,Closed,17.6,EDR malware detection on endpoint
+INC0000224,2026-02-05,unauthorized_access,High,soc_monitoring,LAPTOP-0417,Engineering,Closed,40.8,Suspicious remote access sign-in (VPN)
+INC0000128,2026-02-06,spam,Low,email_to_soc,LAPTOP-0278,IT Infrastructure,Closed,3.7,Unsolicited bulk email reported
+INC0000144,2026-02-06,spam,Low,email_to_soc,LAPTOP-0249,Sales,Closed,4.0,Unsolicited bulk email reported
+INC0000166,2026-02-06,spam,Low,service_portal,LAPTOP-0175,Engineering,Closed,5.6,Unsolicited bulk email reported
+INC0000221,2026-02-06,policy_violation,Medium,edr_alert,LAPTOP-0198,Logistics,Closed,47.1,Unapproved software or acceptable use breach
+INC0000127,2026-02-07,spam,Low,email_to_soc,LAPTOP-0224,Engineering,Closed,2.4,Unsolicited bulk email reported
+INC0000134,2026-02-07,spam,Low,email_to_soc,LAPTOP-0380,IT Infrastructure,Closed,5.0,Unsolicited bulk email reported
+INC0000186,2026-02-07,phishing,Low,email_to_soc,LAPTOP-0240,Sales,Closed,4.6,Suspicious email with link or attachment reported
+INC0000159,2026-02-08,spam,Low,service_portal,LAPTOP-0128,IT Infrastructure,Closed,2.9,Unsolicited bulk email reported
+INC0000214,2026-02-08,policy_violation,Medium,edr_alert,LAPTOP-0493,Human Resources,Closed,23.8,Unapproved software or acceptable use breach
+INC0000216,2026-02-08,policy_violation,Low,edr_alert,LAPTOP-0482,Procurement,Closed,4.0,Unapproved software or acceptable use breach
+INC0000136,2026-02-09,spam,Low,email_to_soc,LAPTOP-0217,Operations,Closed,2.8,Unsolicited bulk email reported
+INC0000156,2026-02-09,spam,Low,email_to_soc,LAPTOP-0304,Procurement,Closed,0.9,Unsolicited bulk email reported
+INC0000163,2026-02-09,spam,Low,email_to_soc,LAPTOP-0267,Sales,Closed,3.8,Unsolicited bulk email reported
+INC0000190,2026-02-09,phishing,Low,phone,LAPTOP-0449,IT Infrastructure,Closed,3.0,Suspicious email with link or attachment reported
+INC0000196,2026-02-09,phishing,Medium,phone,LAPTOP-0425,Human Resources,Closed,18.1,Suspicious email with link or attachment reported
+INC0000123,2026-02-10,spam,Low,service_portal,LAPTOP-0448,Engineering,Closed,3.1,Unsolicited bulk email reported
+INC0000157,2026-02-10,spam,Low,email_to_soc,LAPTOP-0456,Finance,Closed,0.9,Unsolicited bulk email reported
+INC0000160,2026-02-10,spam,Low,email_to_soc,LAPTOP-0431,IT Infrastructure,Closed,0.6,Unsolicited bulk email reported
+INC0000218,2026-02-10,policy_violation,Low,edr_alert,LAPTOP-0187,Sales,Closed,2.6,Unapproved software or acceptable use breach
+INC0000220,2026-02-10,policy_violation,Low,service_portal,LAPTOP-0337,Procurement,Closed,3.4,Unapproved software or acceptable use breach
+INC0000116,2026-02-11,spam,Low,email_to_soc,LAPTOP-0419,Sales,Closed,1.5,Unsolicited bulk email reported
+INC0000195,2026-02-11,phishing,Low,email_to_soc,LAPTOP-0478,Operations,Closed,2.6,Suspicious email with link or attachment reported
+INC0000209,2026-02-11,credential_stuffing,Medium,phone,LAPTOP-0402,Engineering,Closed,29.3,High volume of failed logins on customer portal
+INC0000215,2026-02-11,policy_violation,Low,service_portal,LAPTOP-0129,Logistics,Closed,3.7,Unapproved software or acceptable use breach
+INC0000176,2026-02-12,spam,Low,service_portal,LAPTOP-0141,Procurement,Closed,4.4,Unsolicited bulk email reported
+INC0000178,2026-02-12,spam,Low,email_to_soc,LAPTOP-0221,Engineering,Closed,1.3,Unsolicited bulk email reported
+INC0000212,2026-02-12,policy_violation,Low,edr_alert,LAPTOP-0382,Engineering,Closed,5.9,Unapproved software or acceptable use breach
+INC0000213,2026-02-12,policy_violation,Low,service_portal,LAPTOP-0113,Logistics,Closed,3.1,Unapproved software or acceptable use breach
+INC0000181,2026-02-13,spam,Low,service_portal,LAPTOP-0354,Field Services,Closed,3.1,Unsolicited bulk email reported
+INC0000187,2026-02-13,phishing,High,phone,LAPTOP-0361,Operations,Closed,35.4,Suspicious email with link or attachment reported
+INC0000198,2026-02-13,phishing,Low,email_to_soc,LAPTOP-0251,Procurement,Closed,5.1,Suspicious email with link or attachment reported
+INC0000191,2026-02-14,phishing,Medium,phone,LAPTOP-0116,Procurement,Closed,17.8,Suspicious email with link or attachment reported
+INC0000130,2026-02-15,spam,Low,service_portal,LAPTOP-0251,Logistics,Closed,0.5,Unsolicited bulk email reported
+INC0000210,2026-02-15,data_leak,Medium,service_portal,LAPTOP-0468,Engineering,Closed,14.5,Possible exposure of internal data
+INC0000155,2026-02-16,spam,Low,email_to_soc,LAPTOP-0312,Field Services,Closed,2.8,Unsolicited bulk email reported
+INC0000194,2026-02-16,phishing,Low,phone,LAPTOP-0335,Logistics,Closed,2.4,Suspicious email with link or attachment reported
+INC0000200,2026-02-16,phishing,High,phone,LAPTOP-0420,Logistics,Closed,46.7,Suspicious email with link or attachment reported
+INC0000211,2026-02-16,ddos,Medium,soc_monitoring,LAPTOP-0358,Sales,Closed,27.3,Traffic spike affecting public service
+INC0000120,2026-02-17,spam,Low,service_portal,LAPTOP-0308,IT Infrastructure,Closed,2.8,Unsolicited bulk email reported
+INC0000138,2026-02-17,spam,Low,email_to_soc,LAPTOP-0354,Sales,Closed,3.1,Unsolicited bulk email reported
+INC0000223,2026-02-17,unauthorized_access,Medium,soc_monitoring,LAPTOP-0263,Finance,Closed,45.3,Suspicious remote access sign-in (VPN)
+INC0000118,2026-02-18,spam,Low,email_to_soc,LAPTOP-0345,IT Infrastructure,Closed,2.1,Unsolicited bulk email reported
+INC0000140,2026-02-18,spam,Low,email_to_soc,LAPTOP-0400,Engineering,Closed,2.5,Unsolicited bulk email reported
+INC0000202,2026-02-18,phishing,Medium,service_portal,LAPTOP-0164,Procurement,Closed,0.8,Suspicious email with link or attachment reported
+INC0000219,2026-02-18,policy_violation,Low,service_portal,LAPTOP-0476,Finance,Closed,4.0,Unapproved software or acceptable use breach
+INC0000197,2026-02-19,phishing,Low,phone,LAPTOP-0426,Procurement,Closed,2.3,Suspicious email with link or attachment reported
+INC0000204,2026-02-19,malware,Medium,edr_alert,LAPTOP-0146,Field Services,Closed,42.0,EDR malware detection on endpoint
+INC0000217,2026-02-19,policy_violation,Low,edr_alert,LAPTOP-0178,Finance,Closed,5.9,Unapproved software or acceptable use breach
+INC0000150,2026-02-20,spam,Low,email_to_soc,LAPTOP-0240,Logistics,Closed,5.6,Unsolicited bulk email reported
+INC0000173,2026-02-20,spam,Low,service_portal,LAPTOP-0460,Engineering,Closed,1.2,Unsolicited bulk email reported
+INC0000180,2026-02-20,spam,Low,service_portal,LAPTOP-0311,Field Services,Closed,2.6,Unsolicited bulk email reported
+INC0000117,2026-02-21,spam,Low,email_to_soc,LAPTOP-0402,Finance,Closed,2.4,Unsolicited bulk email reported
+INC0000121,2026-02-21,spam,Low,email_to_soc,LAPTOP-0400,Sales,Closed,3.9,Unsolicited bulk email reported
+INC0000122,2026-02-21,spam,Low,email_to_soc,LAPTOP-0436,Field Services,Closed,3.9,Unsolicited bulk email reported
+INC0000131,2026-02-21,spam,Low,service_portal,LAPTOP-0277,Finance,Closed,2.5,Unsolicited bulk email reported
+INC0000151,2026-02-21,spam,Low,email_to_soc,LAPTOP-0194,Logistics,Closed,3.8,Unsolicited bulk email reported
+INC0000171,2026-02-21,spam,Low,email_to_soc,LAPTOP-0194,Engineering,Closed,1.1,Unsolicited bulk email reported
+INC0000203,2026-02-21,phishing,Medium,service_portal,LAPTOP-0429,IT Infrastructure,Closed,32.1,Suspicious email with link or attachment reported
+INC0000129,2026-02-22,spam,Low,service_portal,LAPTOP-0159,IT Infrastructure,Closed,0.8,Unsolicited bulk email reported
+INC0000146,2026-02-22,spam,Low,service_portal,LAPTOP-0386,Engineering,Closed,4.2,Unsolicited bulk email reported
+INC0000179,2026-02-22,spam,Low,email_to_soc,LAPTOP-0146,Field Services,Closed,2.8,Unsolicited bulk email reported
+INC0000201,2026-02-22,phishing,Low,email_to_soc,LAPTOP-0406,Operations,Closed,5.6,Suspicious email with link or attachment reported
+INC0000148,2026-02-23,spam,Low,email_to_soc,LAPTOP-0352,Operations,Closed,6.0,Unsolicited bulk email reported
+INC0000154,2026-02-23,spam,Low,service_portal,LAPTOP-0358,Engineering,Closed,2.9,Unsolicited bulk email reported
+INC0000168,2026-02-23,spam,Low,email_to_soc,LAPTOP-0394,Procurement,Closed,4.9,Unsolicited bulk email reported
+INC0000183,2026-02-23,spam,Low,email_to_soc,LAPTOP-0179,Engineering,Closed,0.5,Unsolicited bulk email reported
+INC0000119,2026-02-24,spam,Low,email_to_soc,LAPTOP-0176,Finance,Closed,5.7,Unsolicited bulk email reported
+INC0000125,2026-02-24,spam,Low,service_portal,LAPTOP-0392,Logistics,Closed,5.6,Unsolicited bulk email reported
+INC0000141,2026-02-24,spam,Low,service_portal,LAPTOP-0129,Field Services,Closed,1.2,Unsolicited bulk email reported
+INC0000199,2026-02-24,phishing,Low,service_portal,LAPTOP-0106,Procurement,Closed,2.8,Suspicious email with link or attachment reported
+INC0000208,2026-02-24,credential_stuffing,Medium,phone,LAPTOP-0444,Engineering,Closed,12.7,High volume of failed logins on customer portal
+INC0000145,2026-02-25,spam,Low,email_to_soc,LAPTOP-0151,Field Services,Closed,5.8,Unsolicited bulk email reported
+INC0000172,2026-02-25,spam,Low,email_to_soc,LAPTOP-0336,Logistics,Closed,5.4,Unsolicited bulk email reported
+INC0000184,2026-02-25,phishing,Low,phone,LAPTOP-0187,Procurement,Closed,1.7,Suspicious email with link or attachment reported
+INC0000192,2026-02-25,phishing,Low,service_portal,LAPTOP-0226,Finance,Closed,1.0,Suspicious email with link or attachment reported
+INC0000126,2026-02-26,spam,Low,email_to_soc,LAPTOP-0413,Logistics,Closed,3.7,Unsolicited bulk email reported
+INC0000142,2026-02-26,spam,Low,email_to_soc,LAPTOP-0256,Engineering,Closed,4.2,Unsolicited bulk email reported
+INC0000152,2026-02-26,spam,Low,service_portal,LAPTOP-0403,IT Infrastructure,Closed,0.8,Unsolicited bulk email reported
+INC0000153,2026-02-26,spam,Low,service_portal,LAPTOP-0183,Field Services,Closed,2.9,Unsolicited bulk email reported
+INC0000162,2026-02-26,spam,Low,service_portal,LAPTOP-0131,Sales,Closed,3.6,Unsolicited bulk email reported
+INC0000175,2026-02-26,spam,Low,email_to_soc,LAPTOP-0170,Finance,Closed,1.4,Unsolicited bulk email reported
+INC0000188,2026-02-26,phishing,Low,phone,LAPTOP-0254,Sales,Closed,5.8,Suspicious email with link or attachment reported
+INC0000193,2026-02-26,phishing,Low,service_portal,LAPTOP-0210,Procurement,Closed,3.1,Suspicious email with link or attachment reported
+INC0000132,2026-02-27,spam,Low,service_portal,LAPTOP-0103,Procurement,Closed,3.1,Unsolicited bulk email reported
+INC0000182,2026-02-27,spam,Low,service_portal,LAPTOP-0175,Engineering,Closed,3.5,Unsolicited bulk email reported
+INC0000189,2026-02-27,phishing,Low,service_portal,LAPTOP-0394,Human Resources,Closed,5.9,Suspicious email with link or attachment reported
+INC0000124,2026-02-28,spam,Low,email_to_soc,LAPTOP-0476,Logistics,Closed,2.2,Unsolicited bulk email reported
+INC0000158,2026-02-28,spam,Low,service_portal,LAPTOP-0290,Engineering,Closed,2.3,Unsolicited bulk email reported
+INC0000161,2026-02-28,spam,Low,email_to_soc,LAPTOP-0204,Logistics,Closed,2.2,Unsolicited bulk email reported
+INC0000165,2026-02-28,spam,Low,service_portal,LAPTOP-0334,Engineering,Closed,4.3,Unsolicited bulk email reported
+INC0000177,2026-02-28,spam,Low,service_portal,LAPTOP-0328,Operations,Closed,0.8,Unsolicited bulk email reported
+INC0000207,2026-02-28,malware,Medium,edr_alert,LAPTOP-0194,Field Services,Closed,30.3,EDR malware detection on endpoint
+INC0000222,2026-02-28,policy_violation,Low,service_portal,LAPTOP-0194,Sales,Closed,5.8,Unapproved software or acceptable use breach
+INC0000277,2026-03-01,spam,Low,service_portal,LAPTOP-0250,Finance,Closed,2.7,Unsolicited bulk email reported
+INC0000287,2026-03-01,spam,Low,email_to_soc,LAPTOP-0186,Sales,Closed,0.9,Unsolicited bulk email reported
+INC0000307,2026-03-01,phishing,Low,email_to_soc,LAPTOP-0331,Human Resources,Closed,2.9,Suspicious email with link or attachment reported
+INC0000260,2026-03-02,spam,Low,email_to_soc,LAPTOP-0155,Operations,Closed,2.3,Unsolicited bulk email reported
+INC0000247,2026-03-03,spam,Low,service_portal,LAPTOP-0294,Finance,Closed,4.5,Unsolicited bulk email reported
+INC0000276,2026-03-03,spam,Low,service_portal,LAPTOP-0287,Procurement,Closed,4.7,Unsolicited bulk email reported
+INC0000289,2026-03-03,spam,Low,service_portal,LAPTOP-0162,Sales,Closed,2.8,Unsolicited bulk email reported
+INC0000302,2026-03-03,phishing,Low,service_portal,LAPTOP-0223,Human Resources,Closed,1.0,Suspicious email with link or attachment reported
+INC0000329,2026-03-03,policy_violation,Low,service_portal,LAPTOP-0121,IT Infrastructure,Closed,2.2,Unapproved software or acceptable use breach
+INC0000332,2026-03-03,policy_violation,Low,edr_alert,LAPTOP-0492,Procurement,Closed,2.4,Unapproved software or acceptable use breach
+INC0000250,2026-03-04,spam,Low,service_portal,LAPTOP-0372,IT Infrastructure,Closed,2.0,Unsolicited bulk email reported
+INC0000317,2026-03-04,malware,Medium,edr_alert,LAPTOP-0350,Engineering,Closed,7.4,EDR malware detection on endpoint
+INC0000322,2026-03-04,malware,Low,edr_alert,LAPTOP-0192,Human Resources,Closed,2.2,EDR malware detection on endpoint
+INC0000239,2026-03-05,spam,Low,email_to_soc,LAPTOP-0409,Finance,Closed,4.0,Unsolicited bulk email reported
+INC0000294,2026-03-05,spam,Low,service_portal,LAPTOP-0463,Human Resources,Closed,4.6,Unsolicited bulk email reported
+INC0000243,2026-03-06,spam,Low,service_portal,LAPTOP-0332,Procurement,Closed,4.3,Unsolicited bulk email reported
+INC0000246,2026-03-06,spam,Low,service_portal,LAPTOP-0372,Logistics,Closed,3.9,Unsolicited bulk email reported
+INC0000252,2026-03-06,spam,Low,service_portal,LAPTOP-0495,Operations,Closed,3.3,Unsolicited bulk email reported
+INC0000257,2026-03-06,spam,Low,service_portal,LAPTOP-0103,Logistics,Closed,2.4,Unsolicited bulk email reported
+INC0000275,2026-03-07,spam,Low,service_portal,LAPTOP-0366,Finance,Closed,3.8,Unsolicited bulk email reported
+INC0000293,2026-03-07,spam,Low,email_to_soc,LAPTOP-0334,Engineering,Closed,2.9,Unsolicited bulk email reported
+INC0000314,2026-03-07,phishing,Low,email_to_soc,LAPTOP-0159,Field Services,Closed,5.7,Suspicious email with link or attachment reported
+INC0000339,2026-03-07,unauthorized_access,High,soc_monitoring,LAPTOP-0499,IT Infrastructure,Closed,47.2,Suspicious remote access sign-in (VPN)
+INC0000245,2026-03-08,spam,Low,email_to_soc,LAPTOP-0100,Logistics,Closed,1.0,Unsolicited bulk email reported
+INC0000268,2026-03-08,spam,Low,email_to_soc,LAPTOP-0123,Human Resources,Closed,0.9,Unsolicited bulk email reported
+INC0000286,2026-03-08,spam,Low,email_to_soc,LAPTOP-0125,Procurement,Closed,5.4,Unsolicited bulk email reported
+INC0000325,2026-03-08,data_leak,High,service_portal,LAPTOP-0216,Procurement,Closed,40.0,Possible exposure of internal data
+INC0000248,2026-03-09,spam,Low,service_portal,LAPTOP-0219,Finance,Closed,4.0,Unsolicited bulk email reported
+INC0000311,2026-03-09,phishing,Low,service_portal,LAPTOP-0279,Procurement,Closed,2.1,Suspicious email with link or attachment reported
+INC0000267,2026-03-10,spam,Low,service_portal,LAPTOP-0434,Logistics,Closed,1.8,Unsolicited bulk email reported
+INC0000228,2026-03-11,spam,Low,service_portal,LAPTOP-0213,Finance,Closed,3.3,Unsolicited bulk email reported
+INC0000230,2026-03-11,spam,Low,email_to_soc,LAPTOP-0239,Logistics,Closed,4.5,Unsolicited bulk email reported
+INC0000269,2026-03-11,spam,Low,email_to_soc,LAPTOP-0496,Operations,Closed,4.9,Unsolicited bulk email reported
+INC0000225,2026-03-12,spam,Low,service_portal,LAPTOP-0160,Operations,Closed,2.8,Unsolicited bulk email reported
+INC0000253,2026-03-12,spam,Low,email_to_soc,LAPTOP-0307,IT Infrastructure,Closed,2.7,Unsolicited bulk email reported
+INC0000263,2026-03-12,spam,Low,email_to_soc,LAPTOP-0211,Logistics,Closed,1.5,Unsolicited bulk email reported
+INC0000301,2026-03-12,phishing,Medium,service_portal,LAPTOP-0130,Finance,Closed,37.7,Suspicious email with link or attachment reported
+INC0000305,2026-03-12,phishing,Low,service_portal,LAPTOP-0135,Sales,Closed,2.9,Suspicious email with link or attachment reported
+INC0000281,2026-03-14,spam,Low,service_portal,LAPTOP-0344,IT Infrastructure,Closed,3.0,Unsolicited bulk email reported
+INC0000304,2026-03-14,phishing,Low,service_portal,LAPTOP-0322,Procurement,Closed,5.9,Suspicious email with link or attachment reported
+INC0000319,2026-03-14,malware,Medium,edr_alert,LAPTOP-0281,IT Infrastructure,Closed,38.6,EDR malware detection on endpoint
+INC0000328,2026-03-14,policy_violation,Medium,service_portal,LAPTOP-0423,Field Services,Closed,28.9,Unapproved software or acceptable use breach
+INC0000255,2026-03-15,spam,Low,service_portal,LAPTOP-0144,Procurement,Closed,5.0,Unsolicited bulk email reported
+INC0000259,2026-03-15,spam,Low,service_portal,LAPTOP-0231,Engineering,Closed,0.7,Unsolicited bulk email reported
+INC0000291,2026-03-15,spam,Low,email_to_soc,LAPTOP-0126,Field Services,Closed,5.5,Unsolicited bulk email reported
+INC0000306,2026-03-15,phishing,Low,email_to_soc,LAPTOP-0186,Procurement,Closed,4.0,Suspicious email with link or attachment reported
+INC0000313,2026-03-15,phishing,Low,email_to_soc,LAPTOP-0420,Sales,Closed,3.9,Suspicious email with link or attachment reported
+INC0000321,2026-03-15,malware,Low,edr_alert,LAPTOP-0159,Field Services,Closed,5.0,EDR malware detection on endpoint
+INC0000231,2026-03-16,spam,Low,service_portal,LAPTOP-0400,Procurement,Closed,5.6,Unsolicited bulk email reported
+INC0000280,2026-03-16,spam,Low,service_portal,LAPTOP-0366,Procurement,Closed,2.6,Unsolicited bulk email reported
+INC0000285,2026-03-16,spam,Low,service_portal,LAPTOP-0113,Logistics,Closed,4.9,Unsolicited bulk email reported
+INC0000296,2026-03-17,phishing,Low,phone,LAPTOP-0138,Human Resources,Closed,3.9,Suspicious email with link or attachment reported
+INC0000298,2026-03-17,phishing,Medium,service_portal,LAPTOP-0361,Logistics,Closed,4.2,Suspicious email with link or attachment reported
+INC0000326,2026-03-17,ddos,Medium,soc_monitoring,LAPTOP-0434,Finance,Closed,8.2,Traffic spike affecting public service
+INC0000297,2026-03-18,phishing,Low,phone,LAPTOP-0281,Field Services,Closed,2.4,Suspicious email with link or attachment reported
+INC0000303,2026-03-18,phishing,Medium,phone,LAPTOP-0411,Procurement,Closed,21.9,Suspicious email with link or attachment reported
+INC0000316,2026-03-18,phishing,High,email_to_soc,LAPTOP-0357,Field Services,Closed,17.3,Suspicious email with link or attachment reported
+INC0000320,2026-03-18,malware,Medium,edr_alert,LAPTOP-0341,Human Resources,Closed,3.6,EDR malware detection on endpoint
+INC0000226,2026-03-19,spam,Low,email_to_soc,LAPTOP-0450,Finance,Closed,5.0,Unsolicited bulk email reported
+INC0000240,2026-03-19,spam,Low,email_to_soc,LAPTOP-0394,Engineering,Closed,3.4,Unsolicited bulk email reported
+INC0000284,2026-03-19,spam,Low,email_to_soc,LAPTOP-0356,Sales,Closed,1.5,Unsolicited bulk email reported
+INC0000288,2026-03-19,spam,Low,email_to_soc,LAPTOP-0156,Field Services,Closed,1.5,Unsolicited bulk email reported
+INC0000331,2026-03-19,policy_violation,Low,edr_alert,LAPTOP-0155,Procurement,Closed,3.8,Unapproved software or acceptable use breach
+INC0000256,2026-03-20,spam,Low,service_portal,LAPTOP-0373,Operations,Closed,3.1,Unsolicited bulk email reported
+INC0000270,2026-03-20,spam,Low,email_to_soc,LAPTOP-0205,Human Resources,Closed,3.2,Unsolicited bulk email reported
+INC0000274,2026-03-20,spam,Low,service_portal,LAPTOP-0433,Sales,Closed,3.3,Unsolicited bulk email reported
+INC0000295,2026-03-20,phishing,Low,email_to_soc,LAPTOP-0281,Engineering,Closed,1.2,Suspicious email with link or attachment reported
+INC0000310,2026-03-20,phishing,Medium,service_portal,LAPTOP-0437,Operations,Closed,2.5,Suspicious email with link or attachment reported
+INC0000312,2026-03-20,phishing,Low,service_portal,LAPTOP-0345,Field Services,Closed,3.1,Suspicious email with link or attachment reported
+INC0000330,2026-03-20,policy_violation,Low,service_portal,LAPTOP-0133,Field Services,Closed,3.8,Unapproved software or acceptable use breach
+INC0000335,2026-03-20,policy_violation,Low,edr_alert,LAPTOP-0276,Finance,Closed,2.1,Unapproved software or acceptable use breach
+INC0000336,2026-03-20,policy_violation,Low,edr_alert,LAPTOP-0312,Engineering,Closed,4.2,Unapproved software or acceptable use breach
+INC0000238,2026-03-21,spam,Low,service_portal,LAPTOP-0274,IT Infrastructure,Closed,3.2,Unsolicited bulk email reported
+INC0000254,2026-03-21,spam,Low,service_portal,LAPTOP-0171,Engineering,Closed,2.0,Unsolicited bulk email reported
+INC0000266,2026-03-21,spam,Low,service_portal,LAPTOP-0260,Logistics,Closed,4.2,Unsolicited bulk email reported
+INC0000283,2026-03-21,spam,Low,service_portal,LAPTOP-0313,Operations,Closed,0.7,Unsolicited bulk email reported
+INC0000299,2026-03-21,phishing,Low,email_to_soc,LAPTOP-0138,Sales,Closed,3.4,Suspicious email with link or attachment reported
+INC0000308,2026-03-22,phishing,Medium,email_to_soc,LAPTOP-0172,Human Resources,Closed,3.9,Suspicious email with link or attachment reported
+INC0000327,2026-03-22,policy_violation,Low,service_portal,LAPTOP-0282,Procurement,Closed,5.2,Unapproved software or acceptable use breach
+INC0000242,2026-03-23,spam,Low,service_portal,LAPTOP-0478,Finance,Closed,5.9,Unsolicited bulk email reported
+INC0000244,2026-03-23,spam,Low,service_portal,LAPTOP-0436,Operations,Closed,3.9,Unsolicited bulk email reported
+INC0000251,2026-03-23,spam,Low,email_to_soc,LAPTOP-0441,Operations,Closed,0.9,Unsolicited bulk email reported
+INC0000265,2026-03-23,spam,Low,service_portal,LAPTOP-0458,Logistics,Closed,5.6,Unsolicited bulk email reported
+INC0000315,2026-03-23,phishing,Low,phone,LAPTOP-0425,Engineering,Closed,1.7,Suspicious email with link or attachment reported
+INC0000272,2026-03-24,spam,Low,email_to_soc,LAPTOP-0136,Sales,Closed,6.0,Unsolicited bulk email reported
+INC0000292,2026-03-24,spam,Low,service_portal,LAPTOP-0129,Finance,Closed,1.9,Unsolicited bulk email reported
+INC0000323,2026-03-24,credential_stuffing,High,phone,LAPTOP-0226,Operations,Closed,40.1,High volume of failed logins on customer portal
+INC0000337,2026-03-24,unauthorized_access,Medium,soc_monitoring,LAPTOP-0320,Procurement,Closed,4.8,Suspicious remote access sign-in (VPN)
+INC0000338,2026-03-25,unauthorized_access,High,soc_monitoring,LAPTOP-0473,Engineering,Closed,38.7,Suspicious remote access sign-in (VPN)
+INC0000235,2026-03-26,spam,Low,service_portal,LAPTOP-0424,Operations,Closed,5.9,Unsolicited bulk email reported
+INC0000237,2026-03-26,spam,Low,email_to_soc,LAPTOP-0215,Logistics,Closed,3.7,Unsolicited bulk email reported
+INC0000249,2026-03-26,spam,Low,email_to_soc,LAPTOP-0455,IT Infrastructure,Closed,1.6,Unsolicited bulk email reported
+INC0000282,2026-03-26,spam,Low,email_to_soc,LAPTOP-0408,Engineering,Closed,3.9,Unsolicited bulk email reported
+INC0000300,2026-03-26,phishing,Low,phone,LAPTOP-0335,Human Resources,Closed,2.6,Suspicious email with link or attachment reported
+INC0000333,2026-03-26,policy_violation,Low,edr_alert,LAPTOP-0397,Engineering,Closed,0.6,Unapproved software or acceptable use breach
+INC0000334,2026-03-26,policy_violation,Low,edr_alert,LAPTOP-0472,Engineering,Closed,5.9,Unapproved software or acceptable use breach
+INC0000227,2026-03-27,spam,Low,service_portal,LAPTOP-0451,Procurement,Closed,5.8,Unsolicited bulk email reported
+INC0000264,2026-03-27,spam,Low,email_to_soc,LAPTOP-0481,Human Resources,Closed,5.1,Unsolicited bulk email reported
+INC0000278,2026-03-27,spam,Low,email_to_soc,LAPTOP-0165,Procurement,Closed,1.8,Unsolicited bulk email reported
+INC0000279,2026-03-27,spam,Low,email_to_soc,LAPTOP-0202,Engineering,Closed,1.4,Unsolicited bulk email reported
+INC0000261,2026-03-28,spam,Low,service_portal,LAPTOP-0224,Sales,Closed,5.1,Unsolicited bulk email reported
+INC0000290,2026-03-28,spam,Low,service_portal,LAPTOP-0103,Engineering,Closed,4.1,Unsolicited bulk email reported
+INC0000309,2026-03-28,phishing,Medium,phone,LAPTOP-0309,Logistics,Closed,16.1,Suspicious email with link or attachment reported
+INC0000233,2026-03-29,spam,Low,service_portal,LAPTOP-0351,Engineering,Closed,4.7,Unsolicited bulk email reported
+INC0000241,2026-03-29,spam,Low,email_to_soc,LAPTOP-0446,Engineering,Closed,3.1,Unsolicited bulk email reported
+INC0000262,2026-03-29,spam,Low,email_to_soc,LAPTOP-0142,Operations,Closed,5.2,Unsolicited bulk email reported
+INC0000271,2026-03-29,spam,Low,service_portal,LAPTOP-0361,IT Infrastructure,Closed,3.0,Unsolicited bulk email reported
+INC0000273,2026-03-29,spam,Low,email_to_soc,LAPTOP-0235,Field Services,Closed,3.6,Unsolicited bulk email reported
+INC0000318,2026-03-29,malware,Medium,edr_alert,LAPTOP-0157,Engineering,Closed,34.7,EDR malware detection on endpoint
+INC0000324,2026-03-29,credential_stuffing,Medium,phone,LAPTOP-0261,Operations,Closed,1.6,High volume of failed logins on customer portal
+INC0000234,2026-03-30,spam,Low,email_to_soc,LAPTOP-0135,Operations,Closed,5.3,Unsolicited bulk email reported
+INC0000236,2026-03-30,spam,Low,email_to_soc,LAPTOP-0397,Logistics,Closed,3.2,Unsolicited bulk email reported
+INC0000258,2026-03-30,spam,Low,email_to_soc,LAPTOP-0310,Field Services,Closed,5.8,Unsolicited bulk email reported
+INC0000229,2026-03-31,spam,Low,service_portal,LAPTOP-0218,Finance,Closed,3.7,Unsolicited bulk email reported
+INC0000232,2026-03-31,spam,Low,email_to_soc,LAPTOP-0162,Operations,Closed,3.8,Unsolicited bulk email reported
+INC0000353,2026-04-01,spam,Low,email_to_soc,LAPTOP-0253,Field Services,Closed,2.9,Unsolicited bulk email reported
+INC0000360,2026-04-01,spam,Low,email_to_soc,LAPTOP-0296,IT Infrastructure,Closed,2.4,Unsolicited bulk email reported
+INC0000386,2026-04-01,spam,Low,service_portal,LAPTOP-0378,Operations,Closed,1.0,Unsolicited bulk email reported
+INC0000422,2026-04-01,phishing,Low,service_portal,LAPTOP-0479,Operations,Closed,4.8,Suspicious email with link or attachment reported
+INC0000432,2026-04-01,malware,Medium,edr_alert,LAPTOP-0180,Field Services,Closed,18.5,EDR malware detection on endpoint
+INC0000448,2026-04-01,policy_violation,Low,edr_alert,LAPTOP-0257,Logistics,Closed,2.0,Unapproved software or acceptable use breach
+INC0000370,2026-04-03,spam,Low,service_portal,LAPTOP-0151,Field Services,Closed,4.5,Unsolicited bulk email reported
+INC0000373,2026-04-03,spam,Low,service_portal,LAPTOP-0364,Logistics,Closed,2.2,Unsolicited bulk email reported
+INC0000393,2026-04-03,spam,Low,email_to_soc,LAPTOP-0101,Field Services,Closed,4.3,Unsolicited bulk email reported
+INC0000344,2026-04-04,spam,Low,email_to_soc,LAPTOP-0472,Engineering,Closed,3.6,Unsolicited bulk email reported
+INC0000411,2026-04-04,phishing,Medium,service_portal,LAPTOP-0186,Field Services,Closed,6.5,Suspicious email with link or attachment reported
+INC0000381,2026-04-05,spam,Low,email_to_soc,LAPTOP-0204,Human Resources,Closed,2.1,Unsolicited bulk email reported
+INC0000398,2026-04-05,spam,Low,email_to_soc,LAPTOP-0374,IT Infrastructure,Closed,3.5,Unsolicited bulk email reported
+INC0000426,2026-04-05,phishing,Medium,email_to_soc,LAPTOP-0137,IT Infrastructure,Closed,37.6,Suspicious email with link or attachment reported
+INC0000430,2026-04-05,malware,Medium,edr_alert,LAPTOP-0100,Human Resources,Closed,14.1,EDR malware detection on endpoint
+INC0000434,2026-04-05,malware,Low,edr_alert,LAPTOP-0441,Operations,Closed,3.0,EDR malware detection on endpoint
+INC0000435,2026-04-05,credential_stuffing,High,soc_monitoring,LAPTOP-0185,IT Infrastructure,Closed,47.7,High volume of failed logins on customer portal
+INC0000451,2026-04-05,unauthorized_access,High,soc_monitoring,LAPTOP-0473,Field Services,Closed,22.4,Suspicious remote access sign-in (VPN)
+INC0000346,2026-04-06,spam,Low,email_to_soc,LAPTOP-0300,Human Resources,Closed,3.3,Unsolicited bulk email reported
+INC0000389,2026-04-06,spam,Low,service_portal,LAPTOP-0164,Operations,Closed,1.5,Unsolicited bulk email reported
+INC0000390,2026-04-06,spam,Low,service_portal,LAPTOP-0486,Field Services,Closed,3.1,Unsolicited bulk email reported
+INC0000396,2026-04-06,spam,Low,service_portal,LAPTOP-0107,Logistics,Closed,2.3,Unsolicited bulk email reported
+INC0000421,2026-04-06,phishing,Low,email_to_soc,LAPTOP-0411,IT Infrastructure,Closed,0.8,Suspicious email with link or attachment reported
+INC0000365,2026-04-07,spam,Low,service_portal,LAPTOP-0384,IT Infrastructure,Closed,0.7,Unsolicited bulk email reported
+INC0000367,2026-04-07,spam,Low,service_portal,LAPTOP-0308,Procurement,Closed,5.1,Unsolicited bulk email reported
+INC0000394,2026-04-08,spam,Low,email_to_soc,LAPTOP-0395,Human Resources,Closed,1.4,Unsolicited bulk email reported
+INC0000412,2026-04-08,phishing,Low,service_portal,LAPTOP-0443,Procurement,Closed,4.4,Suspicious email with link or attachment reported
+INC0000441,2026-04-08,policy_violation,Low,edr_alert,LAPTOP-0145,Field Services,Closed,1.8,Unapproved software or acceptable use breach
+INC0000445,2026-04-08,policy_violation,Low,edr_alert,LAPTOP-0162,Human Resources,Closed,2.3,Unapproved software or acceptable use breach
+INC0000446,2026-04-08,policy_violation,Low,service_portal,LAPTOP-0228,Sales,Closed,3.4,Unapproved software or acceptable use breach
+INC0000413,2026-04-09,phishing,Low,service_portal,LAPTOP-0207,IT Infrastructure,Closed,5.3,Suspicious email with link or attachment reported
+INC0000429,2026-04-09,phishing,Low,service_portal,LAPTOP-0288,Operations,Closed,1.6,Suspicious email with link or attachment reported
+INC0000443,2026-04-09,policy_violation,Medium,edr_alert,LAPTOP-0446,Field Services,Closed,41.2,Unapproved software or acceptable use breach
+INC0000343,2026-04-10,spam,Low,email_to_soc,LAPTOP-0376,IT Infrastructure,Closed,1.3,Unsolicited bulk email reported
+INC0000362,2026-04-10,spam,Low,service_portal,LAPTOP-0309,Sales,Closed,3.7,Unsolicited bulk email reported
+INC0000397,2026-04-10,spam,Low,service_portal,LAPTOP-0252,Engineering,Closed,2.3,Unsolicited bulk email reported
+INC0000419,2026-04-10,phishing,Low,service_portal,LAPTOP-0464,Logistics,Closed,4.5,Suspicious email with link or attachment reported
+INC0000348,2026-04-11,spam,Low,email_to_soc,LAPTOP-0255,Sales,Closed,5.1,Unsolicited bulk email reported
+INC0000356,2026-04-11,spam,Low,email_to_soc,LAPTOP-0380,Field Services,Closed,2.3,Unsolicited bulk email reported
+INC0000372,2026-04-11,spam,Low,email_to_soc,LAPTOP-0459,Finance,Closed,3.4,Unsolicited bulk email reported
+INC0000379,2026-04-11,spam,Low,email_to_soc,LAPTOP-0472,Finance,Closed,4.3,Unsolicited bulk email reported
+INC0000407,2026-04-11,spam,Low,service_portal,LAPTOP-0175,Sales,Closed,1.3,Unsolicited bulk email reported
+INC0000404,2026-04-12,spam,Low,email_to_soc,LAPTOP-0195,Field Services,Closed,2.6,Unsolicited bulk email reported
+INC0000450,2026-04-12,policy_violation,Low,edr_alert,LAPTOP-0195,Logistics,Closed,4.0,Unapproved software or acceptable use breach
+INC0000375,2026-04-13,spam,Low,service_portal,LAPTOP-0220,Finance,Closed,3.2,Unsolicited bulk email reported
+INC0000402,2026-04-13,spam,Low,email_to_soc,LAPTOP-0350,Field Services,Closed,3.5,Unsolicited bulk email reported
+INC0000444,2026-04-13,policy_violation,Low,edr_alert,LAPTOP-0413,Finance,Closed,3.7,Unapproved software or acceptable use breach
+INC0000447,2026-04-14,policy_violation,Low,service_portal,LAPTOP-0230,IT Infrastructure,Closed,1.9,Unapproved software or acceptable use breach
+INC0000341,2026-04-15,spam,Low,service_portal,LAPTOP-0251,Logistics,Closed,3.9,Unsolicited bulk email reported
+INC0000363,2026-04-15,spam,Low,email_to_soc,LAPTOP-0320,Field Services,Closed,1.9,Unsolicited bulk email reported
+INC0000380,2026-04-15,spam,Low,service_portal,LAPTOP-0453,Operations,Closed,2.1,Unsolicited bulk email reported
+INC0000408,2026-04-15,spam,Low,email_to_soc,LAPTOP-0300,Human Resources,Closed,5.3,Unsolicited bulk email reported
+INC0000351,2026-04-16,spam,Low,email_to_soc,LAPTOP-0159,Human Resources,Closed,5.6,Unsolicited bulk email reported
+INC0000357,2026-04-16,spam,Low,email_to_soc,LAPTOP-0181,IT Infrastructure,Closed,4.9,Unsolicited bulk email reported
+INC0000358,2026-04-16,spam,Low,email_to_soc,LAPTOP-0488,IT Infrastructure,Closed,3.8,Unsolicited bulk email reported
+INC0000377,2026-04-16,spam,Low,email_to_soc,LAPTOP-0474,Sales,Closed,4.2,Unsolicited bulk email reported
+INC0000382,2026-04-16,spam,Low,email_to_soc,LAPTOP-0102,Operations,Closed,2.5,Unsolicited bulk email reported
+INC0000395,2026-04-16,spam,Low,service_portal,LAPTOP-0126,Finance,Closed,3.2,Unsolicited bulk email reported
+INC0000416,2026-04-16,phishing,Medium,email_to_soc,LAPTOP-0103,Procurement,Closed,13.7,Suspicious email with link or attachment reported
+INC0000420,2026-04-16,phishing,Low,phone,LAPTOP-0137,IT Infrastructure,Closed,4.2,Suspicious email with link or attachment reported
+INC0000436,2026-04-16,credential_stuffing,Medium,phone,LAPTOP-0220,Engineering,Closed,45.4,High volume of failed logins on customer portal
+INC0000376,2026-04-17,spam,Low,service_portal,LAPTOP-0271,Field Services,Closed,2.5,Unsolicited bulk email reported
+INC0000378,2026-04-17,spam,Low,service_portal,LAPTOP-0447,Human Resources,Closed,2.4,Unsolicited bulk email reported
+INC0000403,2026-04-17,spam,Low,email_to_soc,LAPTOP-0276,Procurement,Closed,2.3,Unsolicited bulk email reported
+INC0000342,2026-04-18,spam,Low,email_to_soc,LAPTOP-0449,Human Resources,Closed,1.8,Unsolicited bulk email reported
+INC0000383,2026-04-18,spam,Low,email_to_soc,LAPTOP-0264,Engineering,Closed,1.1,Unsolicited bulk email reported
+INC0000409,2026-04-18,spam,Low,service_portal,LAPTOP-0291,Operations,Closed,2.1,Unsolicited bulk email reported
+INC0000437,2026-04-18,data_leak,High,service_portal,LAPTOP-0339,Procurement,Closed,34.8,Possible exposure of internal data
+INC0000401,2026-04-19,spam,Low,service_portal,LAPTOP-0137,Sales,Closed,4.5,Unsolicited bulk email reported
+INC0000345,2026-04-20,spam,Low,email_to_soc,LAPTOP-0206,Operations,Closed,2.2,Unsolicited bulk email reported
+INC0000366,2026-04-20,spam,Low,service_portal,LAPTOP-0158,Sales,Closed,5.0,Unsolicited bulk email reported
+INC0000385,2026-04-20,spam,Low,service_portal,LAPTOP-0353,Finance,Closed,1.0,Unsolicited bulk email reported
+INC0000387,2026-04-20,spam,Low,email_to_soc,LAPTOP-0164,Finance,Closed,5.1,Unsolicited bulk email reported
+INC0000424,2026-04-20,phishing,Low,service_portal,LAPTOP-0366,IT Infrastructure,Closed,4.4,Suspicious email with link or attachment reported
+INC0000355,2026-04-21,spam,Low,email_to_soc,LAPTOP-0475,Human Resources,Closed,5.3,Unsolicited bulk email reported
+INC0000359,2026-04-21,spam,Low,email_to_soc,LAPTOP-0409,IT Infrastructure,Closed,5.1,Unsolicited bulk email reported
+INC0000371,2026-04-21,spam,Low,email_to_soc,LAPTOP-0375,Logistics,Closed,2.4,Unsolicited bulk email reported
+INC0000414,2026-04-21,phishing,Low,service_portal,LAPTOP-0392,Human Resources,Closed,3.1,Suspicious email with link or attachment reported
+INC0000427,2026-04-21,phishing,High,phone,LAPTOP-0324,Engineering,Closed,39.6,Suspicious email with link or attachment reported
+INC0000431,2026-04-21,malware,Low,edr_alert,LAPTOP-0358,Sales,Closed,0.8,EDR malware detection on endpoint
+INC0000433,2026-04-21,malware,Low,edr_alert,LAPTOP-0414,Finance,Closed,3.1,EDR malware detection on endpoint
+INC0000369,2026-04-23,spam,Low,service_portal,LAPTOP-0471,Sales,Closed,4.2,Unsolicited bulk email reported
+INC0000400,2026-04-23,spam,Low,email_to_soc,LAPTOP-0107,Human Resources,Closed,0.8,Unsolicited bulk email reported
+INC0000418,2026-04-23,phishing,Low,phone,LAPTOP-0326,Logistics,Closed,2.9,Suspicious email with link or attachment reported
+INC0000442,2026-04-23,policy_violation,Low,edr_alert,LAPTOP-0151,Human Resources,Closed,3.4,Unapproved software or acceptable use breach
+INC0000352,2026-04-24,spam,Low,email_to_soc,LAPTOP-0208,Sales,Closed,4.6,Unsolicited bulk email reported
+INC0000361,2026-04-24,spam,Low,service_portal,LAPTOP-0179,Field Services,Closed,3.2,Unsolicited bulk email reported
+INC0000364,2026-04-24,spam,Low,email_to_soc,LAPTOP-0433,Procurement,Closed,2.1,Unsolicited bulk email reported
+INC0000392,2026-04-24,spam,Low,email_to_soc,LAPTOP-0452,Procurement,Closed,1.4,Unsolicited bulk email reported
+INC0000417,2026-04-24,phishing,Low,phone,LAPTOP-0288,Operations,Closed,2.9,Suspicious email with link or attachment reported
+INC0000423,2026-04-24,phishing,Low,email_to_soc,LAPTOP-0209,Operations,Closed,4.2,Suspicious email with link or attachment reported
+INC0000439,2026-04-24,policy_violation,Low,edr_alert,LAPTOP-0189,Procurement,Closed,0.5,Unapproved software or acceptable use breach
+INC0000449,2026-04-24,policy_violation,Low,edr_alert,LAPTOP-0236,Engineering,Closed,1.1,Unapproved software or acceptable use breach
+INC0000368,2026-04-25,spam,Low,email_to_soc,LAPTOP-0458,Operations,Closed,5.4,Unsolicited bulk email reported
+INC0000354,2026-04-26,spam,Low,service_portal,LAPTOP-0410,Procurement,Closed,1.7,Unsolicited bulk email reported
+INC0000374,2026-04-26,spam,Low,email_to_soc,LAPTOP-0348,Field Services,Closed,3.5,Unsolicited bulk email reported
+INC0000405,2026-04-26,spam,Low,service_portal,LAPTOP-0140,Procurement,Closed,3.7,Unsolicited bulk email reported
+INC0000425,2026-04-26,phishing,Low,phone,LAPTOP-0460,Logistics,Closed,4.5,Suspicious email with link or attachment reported
+INC0000428,2026-04-26,phishing,Low,email_to_soc,LAPTOP-0236,Sales,Closed,2.1,Suspicious email with link or attachment reported
+INC0000452,2026-04-26,unauthorized_access,Medium,soc_monitoring,LAPTOP-0125,Sales,Closed,6.0,Suspicious remote access sign-in (VPN)
+INC0000384,2026-04-27,spam,Low,service_portal,LAPTOP-0449,Sales,Closed,2.0,Unsolicited bulk email reported
+INC0000410,2026-04-27,phishing,Low,email_to_soc,LAPTOP-0467,Procurement,Closed,2.5,Suspicious email with link or attachment reported
+INC0000440,2026-04-27,policy_violation,Medium,edr_alert,LAPTOP-0448,Engineering,Closed,31.9,Unapproved software or acceptable use breach
+INC0000388,2026-04-28,spam,Low,service_portal,LAPTOP-0200,Engineering,Closed,1.0,Unsolicited bulk email reported
+INC0000406,2026-04-28,spam,Low,service_portal,LAPTOP-0345,Engineering,Closed,1.3,Unsolicited bulk email reported
+INC0000347,2026-04-29,spam,Low,email_to_soc,LAPTOP-0369,Logistics,Closed,2.6,Unsolicited bulk email reported
+INC0000349,2026-04-29,spam,Low,email_to_soc,LAPTOP-0198,Logistics,Closed,5.6,Unsolicited bulk email reported
+INC0000350,2026-04-29,spam,Low,email_to_soc,LAPTOP-0273,Engineering,Closed,3.0,Unsolicited bulk email reported
+INC0000391,2026-04-29,spam,Low,email_to_soc,LAPTOP-0359,Engineering,Closed,4.7,Unsolicited bulk email reported
+INC0000399,2026-04-29,spam,Low,email_to_soc,LAPTOP-0473,Procurement,Closed,4.3,Unsolicited bulk email reported
+INC0000415,2026-04-29,phishing,Low,service_portal,LAPTOP-0459,Procurement,Closed,2.6,Suspicious email with link or attachment reported
+INC0000340,2026-04-30,spam,Low,email_to_soc,LAPTOP-0462,Finance,Closed,3.3,Unsolicited bulk email reported
+INC0000438,2026-04-30,ddos,Medium,soc_monitoring,LAPTOP-0124,Field Services,Closed,41.4,Traffic spike affecting public service
+INC0000458,2026-05-01,spam,Low,service_portal,LAPTOP-0255,Procurement,Closed,5.7,Unsolicited bulk email reported
+INC0000473,2026-05-01,spam,Low,email_to_soc,LAPTOP-0173,Logistics,Closed,0.8,Unsolicited bulk email reported
+INC0000485,2026-05-01,spam,Low,service_portal,LAPTOP-0257,Operations,Closed,0.8,Unsolicited bulk email reported
+INC0000498,2026-05-01,spam,Low,email_to_soc,LAPTOP-0275,Engineering,Closed,4.4,Unsolicited bulk email reported
+INC0000501,2026-05-01,spam,Low,email_to_soc,LAPTOP-0287,Procurement,Closed,3.6,Unsolicited bulk email reported
+INC0000553,2026-05-01,policy_violation,Medium,service_portal,LAPTOP-0180,Engineering,Closed,33.6,Unapproved software or acceptable use breach
+INC0000562,2026-05-01,unauthorized_access,Medium,soc_monitoring,LAPTOP-0171,Finance,Closed,19.1,Suspicious remote access sign-in (VPN)
+INC0000478,2026-05-02,spam,Low,service_portal,LAPTOP-0429,Procurement,Closed,2.6,Unsolicited bulk email reported
+INC0000516,2026-05-02,spam,Low,email_to_soc,LAPTOP-0133,Human Resources,Closed,2.2,Unsolicited bulk email reported
+INC0000521,2026-05-02,spam,Low,service_portal,LAPTOP-0380,IT Infrastructure,Closed,3.6,Unsolicited bulk email reported
+INC0000526,2026-05-02,phishing,Low,service_portal,LAPTOP-0486,Engineering,Closed,4.6,Suspicious email with link or attachment reported
+INC0000469,2026-05-03,spam,Low,service_portal,LAPTOP-0400,IT Infrastructure,Closed,4.7,Unsolicited bulk email reported
+INC0000558,2026-05-03,policy_violation,Low,service_portal,LAPTOP-0107,Human Resources,Closed,0.6,Unapproved software or acceptable use breach
+INC0000479,2026-05-04,spam,Low,email_to_soc,LAPTOP-0163,Engineering,Closed,1.3,Unsolicited bulk email reported
+INC0000545,2026-05-04,malware,High,edr_alert,LAPTOP-0258,Sales,Closed,29.9,EDR malware detection on endpoint
+INC0000546,2026-05-04,malware,Medium,edr_alert,LAPTOP-0148,Sales,Closed,0.8,EDR malware detection on endpoint
+INC0000499,2026-05-05,spam,Low,email_to_soc,LAPTOP-0268,Human Resources,Closed,1.4,Unsolicited bulk email reported
+INC0000522,2026-05-05,spam,Low,service_portal,LAPTOP-0422,Logistics,Closed,4.4,Unsolicited bulk email reported
+INC0000552,2026-05-05,ddos,Medium,soc_monitoring,LAPTOP-0319,Human Resources,Closed,47.3,Traffic spike affecting public service
+INC0000554,2026-05-06,policy_violation,Low,service_portal,LAPTOP-0290,Field Services,Closed,4.2,Unapproved software or acceptable use breach
+INC0000506,2026-05-07,spam,Low,email_to_soc,LAPTOP-0319,IT Infrastructure,Closed,5.4,Unsolicited bulk email reported
+INC0000509,2026-05-07,spam,Low,email_to_soc,LAPTOP-0303,Human Resources,Closed,1.1,Unsolicited bulk email reported
+INC0000528,2026-05-07,phishing,High,phone,LAPTOP-0285,Logistics,Closed,10.8,Suspicious email with link or attachment reported
+INC0000542,2026-05-07,phishing,Low,phone,LAPTOP-0320,Operations,Closed,5.6,Suspicious email with link or attachment reported
+INC0000560,2026-05-07,policy_violation,Low,service_portal,LAPTOP-0185,IT Infrastructure,Closed,1.1,Unapproved software or acceptable use breach
+INC0000461,2026-05-08,spam,Low,email_to_soc,LAPTOP-0239,Operations,Closed,3.1,Unsolicited bulk email reported
+INC0000515,2026-05-08,spam,Low,service_portal,LAPTOP-0469,Operations,Closed,2.2,Unsolicited bulk email reported
+INC0000533,2026-05-08,phishing,Low,service_portal,LAPTOP-0457,Operations,Closed,1.9,Suspicious email with link or attachment reported
+INC0000510,2026-05-09,spam,Low,email_to_soc,LAPTOP-0264,Field Services,Closed,3.7,Unsolicited bulk email reported
+INC0000556,2026-05-09,policy_violation,Low,service_portal,LAPTOP-0327,Operations,Closed,4.4,Unapproved software or acceptable use breach
+INC0000466,2026-05-10,spam,Low,email_to_soc,LAPTOP-0172,Engineering,Closed,4.1,Unsolicited bulk email reported
+INC0000475,2026-05-10,spam,Low,service_portal,LAPTOP-0366,Human Resources,Closed,1.7,Unsolicited bulk email reported
+INC0000500,2026-05-10,spam,Low,email_to_soc,LAPTOP-0396,Finance,Closed,2.3,Unsolicited bulk email reported
+INC0000512,2026-05-10,spam,Low,service_portal,LAPTOP-0498,Field Services,Closed,1.1,Unsolicited bulk email reported
+INC0000517,2026-05-10,spam,Low,service_portal,LAPTOP-0347,Human Resources,Closed,3.0,Unsolicited bulk email reported
+INC0000474,2026-05-11,spam,Low,service_portal,LAPTOP-0252,Sales,Closed,5.9,Unsolicited bulk email reported
+INC0000476,2026-05-11,spam,Low,email_to_soc,LAPTOP-0334,Logistics,Closed,4.5,Unsolicited bulk email reported
+INC0000504,2026-05-11,spam,Low,service_portal,LAPTOP-0340,IT Infrastructure,Closed,1.6,Unsolicited bulk email reported
+INC0000541,2026-05-11,phishing,Low,phone,LAPTOP-0305,Sales,Closed,0.9,Suspicious email with link or attachment reported
+INC0000557,2026-05-11,policy_violation,Low,edr_alert,LAPTOP-0496,Operations,Closed,4.7,Unapproved software or acceptable use breach
+INC0000456,2026-05-12,spam,Low,service_portal,LAPTOP-0367,Operations,Closed,5.8,Unsolicited bulk email reported
+INC0000507,2026-05-12,spam,Low,service_portal,LAPTOP-0107,Operations,Closed,5.4,Unsolicited bulk email reported
+INC0000527,2026-05-12,phishing,Medium,service_portal,LAPTOP-0143,Engineering,Closed,2.8,Suspicious email with link or attachment reported
+INC0000531,2026-05-12,phishing,Low,phone,LAPTOP-0207,IT Infrastructure,Closed,1.1,Suspicious email with link or attachment reported
+INC0000539,2026-05-12,phishing,Low,service_portal,LAPTOP-0462,Finance,Closed,3.9,Suspicious email with link or attachment reported
+INC0000547,2026-05-12,malware,Medium,edr_alert,LAPTOP-0446,Operations,Closed,4.3,EDR malware detection on endpoint
+INC0000465,2026-05-13,spam,Low,service_portal,LAPTOP-0345,Engineering,Closed,3.6,Unsolicited bulk email reported
+INC0000487,2026-05-13,spam,Low,service_portal,LAPTOP-0479,Procurement,Closed,3.6,Unsolicited bulk email reported
+INC0000536,2026-05-13,phishing,Low,email_to_soc,LAPTOP-0108,Human Resources,Closed,1.0,Suspicious email with link or attachment reported
+INC0000559,2026-05-13,policy_violation,Low,edr_alert,LAPTOP-0103,Sales,Closed,2.2,Unapproved software or acceptable use breach
+INC0000455,2026-05-14,spam,Low,service_portal,LAPTOP-0320,Finance,Closed,3.1,Unsolicited bulk email reported
+INC0000459,2026-05-14,spam,Low,email_to_soc,LAPTOP-0125,Operations,Closed,3.3,Unsolicited bulk email reported
+INC0000468,2026-05-14,spam,Low,email_to_soc,LAPTOP-0333,IT Infrastructure,Closed,4.5,Unsolicited bulk email reported
+INC0000497,2026-05-14,spam,Low,email_to_soc,LAPTOP-0103,Finance,Closed,5.9,Unsolicited bulk email reported
+INC0000511,2026-05-14,spam,Low,email_to_soc,LAPTOP-0469,Sales,Closed,1.9,Unsolicited bulk email reported
+INC0000538,2026-05-14,phishing,Medium,phone,LAPTOP-0235,Finance,Closed,44.5,Suspicious email with link or attachment reported
+INC0000453,2026-05-15,spam,Low,email_to_soc,LAPTOP-0425,Finance,Closed,5.9,Unsolicited bulk email reported
+INC0000463,2026-05-15,spam,Low,service_portal,LAPTOP-0354,Operations,Closed,0.8,Unsolicited bulk email reported
+INC0000482,2026-05-15,spam,Low,email_to_soc,LAPTOP-0378,Sales,Closed,3.1,Unsolicited bulk email reported
+INC0000489,2026-05-15,spam,Low,email_to_soc,LAPTOP-0471,Sales,Closed,0.7,Unsolicited bulk email reported
+INC0000490,2026-05-15,spam,Low,service_portal,LAPTOP-0213,Engineering,Closed,5.5,Unsolicited bulk email reported
+INC0000491,2026-05-15,spam,Low,email_to_soc,LAPTOP-0340,Operations,Closed,3.4,Unsolicited bulk email reported
+INC0000503,2026-05-15,spam,Low,email_to_soc,LAPTOP-0208,Sales,Closed,0.5,Unsolicited bulk email reported
+INC0000529,2026-05-15,phishing,Low,phone,LAPTOP-0376,Logistics,Closed,4.7,Suspicious email with link or attachment reported
+INC0000540,2026-05-15,phishing,Low,phone,LAPTOP-0485,Field Services,Closed,2.7,Suspicious email with link or attachment reported
+INC0000548,2026-05-15,malware,Medium,edr_alert,LAPTOP-0292,Finance,Closed,18.5,EDR malware detection on endpoint
+INC0000518,2026-05-16,spam,Low,service_portal,LAPTOP-0102,IT Infrastructure,Closed,2.9,Unsolicited bulk email reported
+INC0000520,2026-05-16,spam,Low,service_portal,LAPTOP-0189,Logistics,Closed,1.1,Unsolicited bulk email reported
+INC0000471,2026-05-17,spam,Low,service_portal,LAPTOP-0320,Sales,Closed,4.1,Unsolicited bulk email reported
+INC0000480,2026-05-17,spam,Low,email_to_soc,LAPTOP-0396,Procurement,Closed,1.4,Unsolicited bulk email reported
+INC0000561,2026-05-17,policy_violation,Low,service_portal,LAPTOP-0207,Operations,Closed,2.1,Unapproved software or acceptable use breach
+INC0000494,2026-05-18,spam,Low,email_to_soc,LAPTOP-0466,Logistics,Closed,5.2,Unsolicited bulk email reported
+INC0000519,2026-05-18,spam,Low,email_to_soc,LAPTOP-0179,Field Services,Closed,5.8,Unsolicited bulk email reported
+INC0000549,2026-05-18,credential_stuffing,Medium,soc_monitoring,LAPTOP-0302,Engineering,Closed,7.1,High volume of failed logins on customer portal
+INC0000477,2026-05-19,spam,Low,email_to_soc,LAPTOP-0396,Field Services,Closed,0.9,Unsolicited bulk email reported
+INC0000508,2026-05-19,spam,Low,email_to_soc,LAPTOP-0229,Finance,Closed,4.2,Unsolicited bulk email reported
+INC0000525,2026-05-19,phishing,Low,phone,LAPTOP-0461,Logistics,Closed,2.3,Suspicious email with link or attachment reported
+INC0000460,2026-05-20,spam,Low,email_to_soc,LAPTOP-0139,Procurement,Closed,5.7,Unsolicited bulk email reported
+INC0000496,2026-05-20,spam,Low,service_portal,LAPTOP-0347,Human Resources,Closed,5.8,Unsolicited bulk email reported
+INC0000563,2026-05-20,unauthorized_access,High,soc_monitoring,LAPTOP-0489,IT Infrastructure,Closed,46.9,Suspicious remote access sign-in (VPN)
+INC0000483,2026-05-21,spam,Low,email_to_soc,LAPTOP-0402,Human Resources,Closed,2.5,Unsolicited bulk email reported
+INC0000484,2026-05-21,spam,Low,email_to_soc,LAPTOP-0154,Human Resources,Closed,1.6,Unsolicited bulk email reported
+INC0000493,2026-05-21,spam,Low,email_to_soc,LAPTOP-0146,Sales,Closed,2.6,Unsolicited bulk email reported
+INC0000524,2026-05-21,phishing,Low,phone,LAPTOP-0217,Human Resources,Closed,3.3,Suspicious email with link or attachment reported
+INC0000543,2026-05-21,phishing,Low,service_portal,LAPTOP-0136,Logistics,Closed,5.5,Suspicious email with link or attachment reported
+INC0000544,2026-05-21,malware,Medium,edr_alert,LAPTOP-0366,Field Services,Closed,1.8,EDR malware detection on endpoint
+INC0000486,2026-05-22,spam,Low,email_to_soc,LAPTOP-0355,Sales,Closed,3.2,Unsolicited bulk email reported
+INC0000502,2026-05-22,spam,Low,email_to_soc,LAPTOP-0266,Human Resources,Closed,0.5,Unsolicited bulk email reported
+INC0000470,2026-05-23,spam,Low,email_to_soc,LAPTOP-0175,IT Infrastructure,Closed,2.8,Unsolicited bulk email reported
+INC0000472,2026-05-23,spam,Low,service_portal,LAPTOP-0345,IT Infrastructure,Closed,1.8,Unsolicited bulk email reported
+INC0000550,2026-05-24,credential_stuffing,Medium,phone,LAPTOP-0267,Operations,Closed,23.8,High volume of failed logins on customer portal
+INC0000462,2026-05-25,spam,Low,email_to_soc,LAPTOP-0157,Engineering,Closed,4.8,Unsolicited bulk email reported
+INC0000537,2026-05-25,phishing,Medium,email_to_soc,LAPTOP-0189,IT Infrastructure,Closed,30.0,Suspicious email with link or attachment reported
+INC0000454,2026-05-26,spam,Low,email_to_soc,LAPTOP-0119,Field Services,Closed,1.4,Unsolicited bulk email reported
+INC0000523,2026-05-26,spam,Low,service_portal,LAPTOP-0481,Finance,Closed,4.3,Unsolicited bulk email reported
+INC0000464,2026-05-27,spam,Low,email_to_soc,LAPTOP-0279,Human Resources,Closed,2.8,Unsolicited bulk email reported
+INC0000513,2026-05-27,spam,Low,service_portal,LAPTOP-0131,IT Infrastructure,Closed,6.0,Unsolicited bulk email reported
+INC0000535,2026-05-27,phishing,Medium,email_to_soc,LAPTOP-0358,IT Infrastructure,Closed,20.6,Suspicious email with link or attachment reported
+INC0000555,2026-05-27,policy_violation,Low,service_portal,LAPTOP-0152,Field Services,Closed,2.3,Unapproved software or acceptable use breach
+INC0000457,2026-05-28,spam,Low,email_to_soc,LAPTOP-0169,Operations,Closed,5.7,Unsolicited bulk email reported
+INC0000495,2026-05-28,spam,Low,email_to_soc,LAPTOP-0306,Field Services,Closed,6.0,Unsolicited bulk email reported
+INC0000551,2026-05-28,data_leak,High,service_portal,LAPTOP-0352,IT Infrastructure,Closed,37.1,Possible exposure of internal data
+INC0000505,2026-05-29,spam,Low,service_portal,LAPTOP-0485,Engineering,Closed,4.7,Unsolicited bulk email reported
+INC0000530,2026-05-29,phishing,Low,service_portal,LAPTOP-0330,Logistics,Closed,3.6,Suspicious email with link or attachment reported
+INC0000467,2026-05-30,spam,Low,email_to_soc,LAPTOP-0302,Engineering,Closed,3.9,Unsolicited bulk email reported
+INC0000481,2026-05-30,spam,Low,email_to_soc,LAPTOP-0239,Logistics,Closed,5.5,Unsolicited bulk email reported
+INC0000488,2026-05-30,spam,Low,service_portal,LAPTOP-0291,Sales,Closed,1.7,Unsolicited bulk email reported
+INC0000532,2026-05-30,phishing,Medium,email_to_soc,LAPTOP-0416,Finance,Closed,1.1,Suspicious email with link or attachment reported
+INC0000534,2026-05-30,phishing,High,email_to_soc,LAPTOP-0403,IT Infrastructure,Closed,6.1,Suspicious email with link or attachment reported
+INC0000492,2026-05-31,spam,Low,service_portal,LAPTOP-0395,Logistics,Closed,1.5,Unsolicited bulk email reported
+INC0000514,2026-05-31,spam,Low,service_portal,LAPTOP-0487,Logistics,Closed,1.6,Unsolicited bulk email reported
+INC0000578,2026-06-01,spam,Low,service_portal,LAPTOP-0447,Field Services,Closed,2.5,Unsolicited bulk email reported
+INC0000583,2026-06-01,spam,Low,service_portal,LAPTOP-0125,Logistics,Closed,2.5,Unsolicited bulk email reported
+INC0000594,2026-06-01,spam,Low,email_to_soc,LAPTOP-0132,Operations,Closed,3.0,Unsolicited bulk email reported
+INC0000610,2026-06-01,spam,Low,service_portal,LAPTOP-0323,Logistics,Closed,2.7,Unsolicited bulk email reported
+INC0000632,2026-06-01,spam,Low,service_portal,LAPTOP-0468,Procurement,Closed,4.7,Unsolicited bulk email reported
+INC0000655,2026-06-01,malware,Low,edr_alert,LAPTOP-0331,Finance,Closed,2.7,EDR malware detection on endpoint
+INC0000664,2026-06-01,policy_violation,Low,service_portal,LAPTOP-0176,Field Services,Closed,2.6,Unapproved software or acceptable use breach
+INC0000607,2026-06-02,spam,Low,service_portal,LAPTOP-0426,Sales,Closed,2.4,Unsolicited bulk email reported
+INC0000616,2026-06-02,spam,Low,service_portal,LAPTOP-0157,Field Services,Closed,5.9,Unsolicited bulk email reported
+INC0000668,2026-06-02,policy_violation,Medium,edr_alert,LAPTOP-0240,Sales,Closed,40.6,Unapproved software or acceptable use breach
+INC0000675,2026-06-02,unauthorized_access,High,soc_monitoring,LAPTOP-0340,Engineering,Closed,25.3,Suspicious remote access sign-in (VPN)
+INC0000642,2026-06-03,phishing,Medium,phone,LAPTOP-0387,Procurement,Closed,2.3,Suspicious email with link or attachment reported
+INC0000646,2026-06-03,phishing,Low,phone,LAPTOP-0326,Finance,Closed,2.0,Suspicious email with link or attachment reported
+INC0000613,2026-06-04,spam,Low,email_to_soc,LAPTOP-0383,Sales,Closed,4.1,Unsolicited bulk email reported
+INC0000657,2026-06-04,malware,Medium,edr_alert,LAPTOP-0318,Human Resources,Closed,30.2,EDR malware detection on endpoint
+INC0000637,2026-06-05,phishing,Low,phone,LAPTOP-0321,Operations,Closed,5.0,Suspicious email with link or attachment reported
+INC0000582,2026-06-06,spam,Low,email_to_soc,LAPTOP-0162,Procurement,Closed,6.0,Unsolicited bulk email reported
+INC0000587,2026-06-06,spam,Low,service_portal,LAPTOP-0474,Field Services,Closed,0.7,Unsolicited bulk email reported
+INC0000592,2026-06-06,spam,Low,email_to_soc,LAPTOP-0176,Human Resources,Closed,1.7,Unsolicited bulk email reported
+INC0000648,2026-06-06,phishing,Medium,phone,LAPTOP-0456,Procurement,Closed,43.7,Suspicious email with link or attachment reported
+INC0000579,2026-06-07,spam,Low,service_portal,LAPTOP-0184,Operations,Closed,0.8,Unsolicited bulk email reported
+INC0000590,2026-06-07,spam,Low,service_portal,LAPTOP-0202,Field Services,Closed,2.8,Unsolicited bulk email reported
+INC0000639,2026-06-07,phishing,Low,phone,LAPTOP-0140,Sales,Closed,4.6,Suspicious email with link or attachment reported
+INC0000643,2026-06-07,phishing,Low,phone,LAPTOP-0498,Operations,Closed,3.7,Suspicious email with link or attachment reported
+INC0000656,2026-06-07,malware,High,edr_alert,LAPTOP-0224,Procurement,Closed,17.8,EDR malware detection on endpoint
+INC0000585,2026-06-08,spam,Low,email_to_soc,LAPTOP-0399,Engineering,Closed,3.4,Unsolicited bulk email reported
+INC0000597,2026-06-08,spam,Low,email_to_soc,LAPTOP-0496,Procurement,Closed,5.2,Unsolicited bulk email reported
+INC0000615,2026-06-08,spam,Low,service_portal,LAPTOP-0483,Field Services,Closed,3.4,Unsolicited bulk email reported
+INC0000620,2026-06-08,spam,Low,service_portal,LAPTOP-0148,IT Infrastructure,Closed,3.6,Unsolicited bulk email reported
+INC0000576,2026-06-09,spam,Low,email_to_soc,LAPTOP-0341,Procurement,Closed,1.0,Unsolicited bulk email reported
+INC0000589,2026-06-09,spam,Low,service_portal,LAPTOP-0428,Field Services,Closed,4.4,Unsolicited bulk email reported
+INC0000634,2026-06-09,spam,Low,service_portal,LAPTOP-0162,Field Services,Closed,1.3,Unsolicited bulk email reported
+INC0000645,2026-06-09,phishing,Low,email_to_soc,LAPTOP-0274,Finance,Closed,4.7,Suspicious email with link or attachment reported
+INC0000565,2026-06-10,spam,Low,service_portal,LAPTOP-0473,Sales,Closed,5.5,Unsolicited bulk email reported
+INC0000574,2026-06-10,spam,Low,email_to_soc,LAPTOP-0210,Operations,Closed,0.7,Unsolicited bulk email reported
+INC0000599,2026-06-10,spam,Low,service_portal,LAPTOP-0451,Engineering,Closed,3.1,Unsolicited bulk email reported
+INC0000614,2026-06-10,spam,Low,service_portal,LAPTOP-0459,Human Resources,Closed,3.1,Unsolicited bulk email reported
+INC0000671,2026-06-10,policy_violation,Medium,service_portal,LAPTOP-0318,Procurement,Closed,10.5,Unapproved software or acceptable use breach
+INC0000672,2026-06-10,policy_violation,Medium,edr_alert,LAPTOP-0124,Human Resources,Closed,32.7,Unapproved software or acceptable use breach
+INC0000596,2026-06-11,spam,Low,email_to_soc,LAPTOP-0131,Field Services,Closed,4.0,Unsolicited bulk email reported
+INC0000602,2026-06-11,spam,Low,service_portal,LAPTOP-0187,Operations,Closed,3.6,Unsolicited bulk email reported
+INC0000621,2026-06-11,spam,Low,email_to_soc,LAPTOP-0351,Human Resources,Closed,2.8,Unsolicited bulk email reported
+INC0000636,2026-06-11,spam,Low,service_portal,LAPTOP-0435,Finance,Closed,5.6,Unsolicited bulk email reported
+INC0000572,2026-06-13,spam,Low,service_portal,LAPTOP-0164,Field Services,Closed,2.6,Unsolicited bulk email reported
+INC0000575,2026-06-13,spam,Low,email_to_soc,LAPTOP-0114,IT Infrastructure,Closed,5.9,Unsolicited bulk email reported
+INC0000591,2026-06-13,spam,Low,service_portal,LAPTOP-0213,Human Resources,Closed,3.9,Unsolicited bulk email reported
+INC0000627,2026-06-13,spam,Low,service_portal,LAPTOP-0163,Procurement,Closed,1.9,Unsolicited bulk email reported
+INC0000629,2026-06-14,spam,Low,service_portal,LAPTOP-0383,Field Services,Closed,0.7,Unsolicited bulk email reported
+INC0000635,2026-06-14,spam,Low,service_portal,LAPTOP-0265,Engineering,Closed,2.0,Unsolicited bulk email reported
+INC0000654,2026-06-14,malware,Medium,edr_alert,LAPTOP-0148,Engineering,Closed,5.3,EDR malware detection on endpoint
+INC0000673,2026-06-14,unauthorized_access,Critical,soc_monitoring,LAPTOP-0133,Field Services,Closed,37.8,Suspicious remote access sign-in (VPN)
+INC0000674,2026-06-14,unauthorized_access,High,soc_monitoring,LAPTOP-0158,Logistics,Closed,20.2,Suspicious remote access sign-in (VPN)
+INC0000623,2026-06-15,spam,Low,email_to_soc,LAPTOP-0248,Operations,Closed,2.7,Unsolicited bulk email reported
+INC0000588,2026-06-16,spam,Low,service_portal,LAPTOP-0366,Procurement,Closed,4.2,Unsolicited bulk email reported
+INC0000628,2026-06-16,spam,Low,email_to_soc,LAPTOP-0395,Human Resources,Closed,4.8,Unsolicited bulk email reported
+INC0000659,2026-06-16,credential_stuffing,Medium,soc_monitoring,LAPTOP-0262,Sales,Closed,17.4,High volume of failed logins on customer portal
+INC0000612,2026-06-17,spam,Low,service_portal,LAPTOP-0400,Logistics,Closed,5.1,Unsolicited bulk email reported
+INC0000601,2026-06-18,spam,Low,email_to_soc,LAPTOP-0346,Engineering,Closed,5.2,Unsolicited bulk email reported
+INC0000625,2026-06-18,spam,Low,email_to_soc,LAPTOP-0240,Operations,Closed,5.9,Unsolicited bulk email reported
+INC0000647,2026-06-18,phishing,Medium,service_portal,LAPTOP-0296,Sales,Closed,44.8,Suspicious email with link or attachment reported
+INC0000650,2026-06-18,phishing,Low,phone,LAPTOP-0195,Procurement,Closed,5.5,Suspicious email with link or attachment reported
+INC0000663,2026-06-18,policy_violation,Low,edr_alert,LAPTOP-0247,Sales,Closed,1.2,Unapproved software or acceptable use breach
+INC0000666,2026-06-18,policy_violation,Low,edr_alert,LAPTOP-0103,Human Resources,Closed,2.8,Unapproved software or acceptable use breach
+INC0000598,2026-06-19,spam,Low,service_portal,LAPTOP-0480,Logistics,Closed,2.8,Unsolicited bulk email reported
+INC0000649,2026-06-19,phishing,Medium,service_portal,LAPTOP-0243,Operations,Closed,7.3,Suspicious email with link or attachment reported
+INC0000670,2026-06-19,policy_violation,Low,edr_alert,LAPTOP-0108,Engineering,Closed,5.8,Unapproved software or acceptable use breach
+INC0000566,2026-06-20,spam,Low,service_portal,LAPTOP-0297,Engineering,Closed,5.5,Unsolicited bulk email reported
+INC0000617,2026-06-20,spam,Low,email_to_soc,LAPTOP-0203,Human Resources,Closed,3.5,Unsolicited bulk email reported
+INC0000641,2026-06-20,phishing,High,phone,LAPTOP-0452,Logistics,Closed,31.1,Suspicious email with link or attachment reported
+INC0000652,2026-06-20,phishing,Medium,phone,LAPTOP-0180,Operations,Closed,18.6,Suspicious email with link or attachment reported
+INC0000580,2026-06-21,spam,Low,email_to_soc,LAPTOP-0216,Finance,Closed,1.4,Unsolicited bulk email reported
+INC0000605,2026-06-21,spam,Low,email_to_soc,LAPTOP-0160,Human Resources,Closed,1.3,Unsolicited bulk email reported
+INC0000619,2026-06-21,spam,Low,service_portal,LAPTOP-0314,Procurement,Closed,5.0,Unsolicited bulk email reported
+INC0000624,2026-06-21,spam,Low,service_portal,LAPTOP-0392,Human Resources,Closed,5.3,Unsolicited bulk email reported
+INC0000660,2026-06-21,credential_stuffing,Medium,phone,LAPTOP-0449,Engineering,Closed,40.3,High volume of failed logins on customer portal
+INC0000569,2026-06-22,spam,Low,service_portal,LAPTOP-0129,Human Resources,Closed,1.2,Unsolicited bulk email reported
+INC0000586,2026-06-22,spam,Low,email_to_soc,LAPTOP-0393,Procurement,Closed,3.5,Unsolicited bulk email reported
+INC0000600,2026-06-22,spam,Low,service_portal,LAPTOP-0374,Sales,Closed,1.9,Unsolicited bulk email reported
+INC0000603,2026-06-22,spam,Low,service_portal,LAPTOP-0244,Logistics,Closed,1.9,Unsolicited bulk email reported
+INC0000626,2026-06-23,spam,Low,email_to_soc,LAPTOP-0435,Operations,Closed,0.9,Unsolicited bulk email reported
+INC0000644,2026-06-23,phishing,Low,service_portal,LAPTOP-0428,Finance,Closed,4.2,Suspicious email with link or attachment reported
+INC0000662,2026-06-23,ddos,Medium,soc_monitoring,LAPTOP-0449,Human Resources,Closed,38.2,Traffic spike affecting public service
+INC0000593,2026-06-24,spam,Low,email_to_soc,LAPTOP-0401,Finance,Closed,3.2,Unsolicited bulk email reported
+INC0000608,2026-06-24,spam,Low,email_to_soc,LAPTOP-0455,Field Services,Closed,5.8,Unsolicited bulk email reported
+INC0000564,2026-06-25,spam,Low,service_portal,LAPTOP-0345,Human Resources,Closed,5.6,Unsolicited bulk email reported
+INC0000567,2026-06-25,spam,Low,service_portal,LAPTOP-0465,Sales,Closed,0.9,Unsolicited bulk email reported
+INC0000570,2026-06-25,spam,Low,email_to_soc,LAPTOP-0481,Engineering,Closed,1.0,Unsolicited bulk email reported
+INC0000611,2026-06-25,spam,Low,service_portal,LAPTOP-0269,Procurement,Closed,6.0,Unsolicited bulk email reported
+INC0000618,2026-06-25,spam,Low,email_to_soc,LAPTOP-0272,IT Infrastructure,Closed,2.8,Unsolicited bulk email reported
+INC0000630,2026-06-25,spam,Low,email_to_soc,LAPTOP-0442,Field Services,Closed,3.4,Unsolicited bulk email reported
+INC0000651,2026-06-25,phishing,Low,phone,LAPTOP-0307,Procurement,Closed,0.6,Suspicious email with link or attachment reported
+INC0000661,2026-06-25,data_leak,High,service_portal,LAPTOP-0339,Operations,Closed,1.8,Possible exposure of internal data
+INC0000665,2026-06-25,policy_violation,Low,service_portal,LAPTOP-0335,Field Services,Closed,2.6,Unapproved software or acceptable use breach
+INC0000577,2026-06-26,spam,Low,service_portal,LAPTOP-0190,IT Infrastructure,Closed,5.0,Unsolicited bulk email reported
+INC0000584,2026-06-26,spam,Low,email_to_soc,LAPTOP-0424,Procurement,Closed,4.3,Unsolicited bulk email reported
+INC0000595,2026-06-26,spam,Low,service_portal,LAPTOP-0321,Procurement,Closed,4.5,Unsolicited bulk email reported
+INC0000604,2026-06-26,spam,Low,service_portal,LAPTOP-0277,IT Infrastructure,Closed,3.5,Unsolicited bulk email reported
+INC0000631,2026-06-26,spam,Low,service_portal,LAPTOP-0317,Human Resources,Closed,1.7,Unsolicited bulk email reported
+INC0000669,2026-06-26,policy_violation,Medium,service_portal,LAPTOP-0102,Field Services,Closed,16.6,Unapproved software or acceptable use breach
+INC0000581,2026-06-27,spam,Low,email_to_soc,LAPTOP-0443,IT Infrastructure,Closed,4.9,Unsolicited bulk email reported
+INC0000622,2026-06-27,spam,Low,service_portal,LAPTOP-0173,Procurement,Closed,4.7,Unsolicited bulk email reported
+INC0000571,2026-06-28,spam,Low,email_to_soc,LAPTOP-0147,Sales,Closed,1.8,Unsolicited bulk email reported
+INC0000658,2026-06-28,malware,Medium,edr_alert,LAPTOP-0224,Human Resources,Closed,28.8,EDR malware detection on endpoint
+INC0000667,2026-06-28,policy_violation,Low,edr_alert,LAPTOP-0477,IT Infrastructure,Closed,6.0,Unapproved software or acceptable use breach
+INC0000568,2026-06-29,spam,Low,email_to_soc,LAPTOP-0194,Human Resources,Closed,2.9,Unsolicited bulk email reported
+INC0000573,2026-06-29,spam,Low,email_to_soc,LAPTOP-0168,Operations,Closed,5.0,Unsolicited bulk email reported
+INC0000606,2026-06-29,spam,Low,service_portal,LAPTOP-0219,Operations,Closed,0.7,Unsolicited bulk email reported
+INC0000609,2026-06-29,spam,Low,email_to_soc,LAPTOP-0413,Human Resources,Closed,4.5,Unsolicited bulk email reported
+INC0000633,2026-06-29,spam,Low,service_portal,LAPTOP-0167,Field Services,Closed,1.5,Unsolicited bulk email reported
+INC0000638,2026-06-29,phishing,Low,service_portal,LAPTOP-0180,Finance,Closed,3.0,Suspicious email with link or attachment reported
+INC0000640,2026-06-29,phishing,Medium,service_portal,LAPTOP-0155,Human Resources,Closed,5.1,Suspicious email with link or attachment reported
+INC0000653,2026-06-30,phishing,Medium,service_portal,LAPTOP-0273,Human Resources,Closed,43.3,Suspicious email with link or attachment reported
+INC0000695,2026-07-01,spam,Low,email_to_soc,LAPTOP-0395,Sales,Closed,5.4,Unsolicited bulk email reported
+INC0000702,2026-07-01,spam,Low,service_portal,LAPTOP-0477,Engineering,Closed,3.5,Unsolicited bulk email reported
+INC0000725,2026-07-01,spam,Low,service_portal,LAPTOP-0273,Operations,Closed,4.3,Unsolicited bulk email reported
+INC0000751,2026-07-01,phishing,Low,service_portal,LAPTOP-0490,IT Infrastructure,Closed,2.6,Suspicious email with link or attachment reported
+INC0000773,2026-07-01,credential_stuffing,Medium,phone,LAPTOP-0303,Logistics,Closed,14.2,High volume of failed logins on customer portal
+INC0000783,2026-07-01,policy_violation,Medium,edr_alert,LAPTOP-0463,Engineering,Closed,9.8,Unapproved software or acceptable use breach
+INC0000785,2026-07-01,policy_violation,Low,service_portal,LAPTOP-0266,Logistics,Closed,5.2,Unapproved software or acceptable use breach
+INC0000697,2026-07-02,spam,Low,email_to_soc,LAPTOP-0219,Sales,Closed,1.5,Unsolicited bulk email reported
+INC0000705,2026-07-02,spam,Low,service_portal,LAPTOP-0135,Operations,Closed,1.8,Unsolicited bulk email reported
+INC0000750,2026-07-02,phishing,Low,phone,LAPTOP-0200,Logistics,Closed,3.1,Suspicious email with link or attachment reported
+INC0000719,2026-07-03,spam,Low,email_to_soc,LAPTOP-0369,Sales,Closed,0.8,Unsolicited bulk email reported
+INC0000747,2026-07-03,phishing,Low,service_portal,LAPTOP-0301,Engineering,Closed,3.7,Suspicious email with link or attachment reported
+INC0000764,2026-07-03,phishing,Low,phone,LAPTOP-0246,Finance,Closed,5.3,Suspicious email with link or attachment reported
+INC0000770,2026-07-03,malware,Low,edr_alert,LAPTOP-0251,Sales,Closed,5.4,EDR malware detection on endpoint
+INC0000701,2026-07-04,spam,Low,email_to_soc,LAPTOP-0192,Field Services,Closed,3.1,Unsolicited bulk email reported
+INC0000728,2026-07-04,spam,Low,email_to_soc,LAPTOP-0273,Sales,Closed,4.5,Unsolicited bulk email reported
+INC0000748,2026-07-04,phishing,Low,service_portal,LAPTOP-0329,Operations,Closed,3.8,Suspicious email with link or attachment reported
+INC0000767,2026-07-04,malware,Medium,edr_alert,LAPTOP-0483,Logistics,Closed,12.4,EDR malware detection on endpoint
+INC0000775,2026-07-04,ddos,Medium,soc_monitoring,LAPTOP-0239,Field Services,Closed,45.3,Traffic spike affecting public service
+INC0000700,2026-07-05,spam,Low,email_to_soc,LAPTOP-0185,Sales,Closed,3.0,Unsolicited bulk email reported
+INC0000724,2026-07-05,spam,Low,email_to_soc,LAPTOP-0406,Procurement,Closed,2.0,Unsolicited bulk email reported
+INC0000746,2026-07-05,phishing,Low,phone,LAPTOP-0153,Logistics,Closed,0.5,Suspicious email with link or attachment reported
+INC0000759,2026-07-05,phishing,Low,phone,LAPTOP-0431,Operations,Closed,2.3,Suspicious email with link or attachment reported
+INC0000766,2026-07-05,phishing,Low,phone,LAPTOP-0161,Finance,Closed,1.9,Suspicious email with link or attachment reported
+INC0000698,2026-07-06,spam,Low,service_portal,LAPTOP-0406,Finance,Closed,5.5,Unsolicited bulk email reported
+INC0000708,2026-07-06,spam,Low,email_to_soc,LAPTOP-0303,Sales,Closed,1.9,Unsolicited bulk email reported
+INC0000734,2026-07-06,spam,Low,service_portal,LAPTOP-0363,Human Resources,Closed,1.4,Unsolicited bulk email reported
+INC0000782,2026-07-06,policy_violation,Low,service_portal,LAPTOP-0258,Logistics,Closed,4.6,Unapproved software or acceptable use breach
+INC0000689,2026-07-07,spam,Low,email_to_soc,LAPTOP-0153,Finance,Closed,4.1,Unsolicited bulk email reported
+INC0000696,2026-07-07,spam,Low,email_to_soc,LAPTOP-0342,Field Services,Closed,0.7,Unsolicited bulk email reported
+INC0000721,2026-07-07,spam,Low,service_portal,LAPTOP-0310,Engineering,Closed,0.6,Unsolicited bulk email reported
+INC0000729,2026-07-07,spam,Low,service_portal,LAPTOP-0262,Operations,Closed,3.5,Unsolicited bulk email reported
+INC0000760,2026-07-07,phishing,Low,service_portal,LAPTOP-0236,Operations,Closed,3.0,Suspicious email with link or attachment reported
+INC0000677,2026-07-08,spam,Low,email_to_soc,LAPTOP-0198,Sales,Closed,4.3,Unsolicited bulk email reported
+INC0000710,2026-07-08,spam,Low,email_to_soc,LAPTOP-0303,Sales,Closed,1.2,Unsolicited bulk email reported
+INC0000749,2026-07-08,phishing,Low,email_to_soc,LAPTOP-0445,Engineering,Closed,4.4,Suspicious email with link or attachment reported
+INC0000758,2026-07-08,phishing,High,service_portal,LAPTOP-0141,Sales,Closed,32.1,Suspicious email with link or attachment reported
+INC0000771,2026-07-08,malware,Medium,edr_alert,LAPTOP-0426,IT Infrastructure,Closed,4.6,EDR malware detection on endpoint
+INC0000709,2026-07-09,spam,Low,service_portal,LAPTOP-0424,Logistics,Closed,4.0,Unsolicited bulk email reported
+INC0000717,2026-07-09,spam,Low,email_to_soc,LAPTOP-0268,Engineering,Closed,6.0,Unsolicited bulk email reported
+INC0000723,2026-07-09,spam,Low,email_to_soc,LAPTOP-0174,Human Resources,Closed,2.8,Unsolicited bulk email reported
+INC0000736,2026-07-09,spam,Low,service_portal,LAPTOP-0261,IT Infrastructure,Closed,1.1,Unsolicited bulk email reported
+INC0000740,2026-07-09,spam,Low,service_portal,LAPTOP-0499,Field Services,Closed,3.9,Unsolicited bulk email reported
+INC0000676,2026-07-10,spam,Low,service_portal,LAPTOP-0347,Human Resources,Closed,5.7,Unsolicited bulk email reported
+INC0000742,2026-07-11,spam,Low,email_to_soc,LAPTOP-0474,Procurement,Closed,5.8,Unsolicited bulk email reported
+INC0000754,2026-07-11,phishing,Medium,email_to_soc,LAPTOP-0358,Finance,Closed,10.6,Suspicious email with link or attachment reported
+INC0000757,2026-07-11,phishing,Low,service_portal,LAPTOP-0448,Engineering,Closed,0.7,Suspicious email with link or attachment reported
+INC0000699,2026-07-12,spam,Low,email_to_soc,LAPTOP-0228,Sales,Closed,3.3,Unsolicited bulk email reported
+INC0000706,2026-07-12,spam,Low,service_portal,LAPTOP-0205,Operations,Closed,3.1,Unsolicited bulk email reported
+INC0000774,2026-07-12,data_leak,Medium,service_portal,LAPTOP-0426,Procurement,Closed,5.5,Possible exposure of internal data
+INC0000694,2026-07-13,spam,Low,email_to_soc,LAPTOP-0485,Engineering,Closed,1.1,Unsolicited bulk email reported
+INC0000737,2026-07-13,spam,Low,service_portal,LAPTOP-0101,IT Infrastructure,Closed,5.1,Unsolicited bulk email reported
+INC0000718,2026-07-14,spam,Low,service_portal,LAPTOP-0133,Engineering,Closed,2.2,Unsolicited bulk email reported
+INC0000739,2026-07-14,spam,Low,email_to_soc,LAPTOP-0488,Engineering,Closed,2.4,Unsolicited bulk email reported
+INC0000762,2026-07-14,phishing,Low,service_portal,LAPTOP-0281,Finance,Closed,4.8,Suspicious email with link or attachment reported
+INC0000685,2026-07-15,spam,Low,service_portal,LAPTOP-0458,Logistics,Closed,2.6,Unsolicited bulk email reported
+INC0000731,2026-07-15,spam,Low,email_to_soc,LAPTOP-0236,Operations,Closed,4.1,Unsolicited bulk email reported
+INC0000690,2026-07-16,spam,Low,service_portal,LAPTOP-0304,Sales,Closed,3.4,Unsolicited bulk email reported
+INC0000692,2026-07-16,spam,Low,service_portal,LAPTOP-0255,Field Services,Closed,1.7,Unsolicited bulk email reported
+INC0000735,2026-07-16,spam,Low,email_to_soc,LAPTOP-0392,Field Services,Closed,2.4,Unsolicited bulk email reported
+INC0000679,2026-07-17,spam,Low,service_portal,LAPTOP-0381,Engineering,Closed,2.6,Unsolicited bulk email reported
+INC0000715,2026-07-17,spam,Low,email_to_soc,LAPTOP-0434,Operations,Closed,2.8,Unsolicited bulk email reported
+INC0000722,2026-07-17,spam,Low,service_portal,LAPTOP-0391,Finance,Closed,3.4,Unsolicited bulk email reported
+INC0000720,2026-07-18,spam,Low,service_portal,LAPTOP-0395,Engineering,Closed,1.7,Unsolicited bulk email reported
+INC0000755,2026-07-18,phishing,Low,phone,LAPTOP-0171,Procurement,Closed,2.0,Suspicious email with link or attachment reported
+INC0000779,2026-07-18,policy_violation,Low,service_portal,LAPTOP-0327,Logistics,Closed,4.1,Unapproved software or acceptable use breach
+INC0000780,2026-07-18,policy_violation,Low,service_portal,LAPTOP-0356,IT Infrastructure,Closed,0.6,Unapproved software or acceptable use breach
+INC0000781,2026-07-18,policy_violation,Low,edr_alert,LAPTOP-0351,Sales,Closed,5.7,Unapproved software or acceptable use breach
+INC0000789,2026-07-18,unauthorized_access,High,soc_monitoring,LAPTOP-0316,Procurement,Closed,13.7,Suspicious remote access sign-in (VPN)
+INC0000687,2026-07-19,spam,Low,email_to_soc,LAPTOP-0359,Engineering,Closed,3.1,Unsolicited bulk email reported
+INC0000769,2026-07-19,malware,Medium,edr_alert,LAPTOP-0483,IT Infrastructure,Closed,30.6,EDR malware detection on endpoint
+INC0000772,2026-07-19,credential_stuffing,High,phone,LAPTOP-0119,Sales,Closed,25.4,High volume of failed logins on customer portal
+INC0000682,2026-07-20,spam,Low,email_to_soc,LAPTOP-0113,IT Infrastructure,Closed,4.6,Unsolicited bulk email reported
+INC0000683,2026-07-20,spam,Low,email_to_soc,LAPTOP-0427,Finance,Closed,5.8,Unsolicited bulk email reported
+INC0000684,2026-07-20,spam,Low,service_portal,LAPTOP-0451,IT Infrastructure,Closed,3.6,Unsolicited bulk email reported
+INC0000688,2026-07-20,spam,Low,email_to_soc,LAPTOP-0341,Operations,Closed,4.9,Unsolicited bulk email reported
+INC0000691,2026-07-20,spam,Low,email_to_soc,LAPTOP-0454,Logistics,Closed,4.3,Unsolicited bulk email reported
+INC0000768,2026-07-20,malware,Medium,edr_alert,LAPTOP-0137,Procurement,Closed,44.8,EDR malware detection on endpoint
+INC0000776,2026-07-20,policy_violation,Low,edr_alert,LAPTOP-0246,Human Resources,Closed,2.1,Unapproved software or acceptable use breach
+INC0000680,2026-07-21,spam,Low,service_portal,LAPTOP-0324,Sales,Closed,2.4,Unsolicited bulk email reported
+INC0000703,2026-07-21,spam,Low,email_to_soc,LAPTOP-0315,Operations,Closed,1.9,Unsolicited bulk email reported
+INC0000704,2026-07-21,spam,Low,service_portal,LAPTOP-0212,Logistics,Closed,2.4,Unsolicited bulk email reported
+INC0000756,2026-07-21,phishing,Low,service_portal,LAPTOP-0109,Logistics,Closed,1.4,Suspicious email with link or attachment reported
+INC0000787,2026-07-21,policy_violation,Low,edr_alert,LAPTOP-0312,Sales,Closed,4.5,Unapproved software or acceptable use breach
+INC0000744,2026-07-22,phishing,Medium,service_portal,LAPTOP-0201,Field Services,Closed,30.5,Suspicious email with link or attachment reported
+INC0000786,2026-07-22,policy_violation,Low,service_portal,LAPTOP-0466,Human Resources,Closed,1.3,Unapproved software or acceptable use breach
+INC0000761,2026-07-23,phishing,Low,email_to_soc,LAPTOP-0436,Sales,Closed,5.8,Suspicious email with link or attachment reported
+INC0000681,2026-07-24,spam,Low,email_to_soc,LAPTOP-0100,Engineering,Closed,2.4,Unsolicited bulk email reported
+INC0000693,2026-07-24,spam,Low,service_portal,LAPTOP-0169,Operations,Closed,5.9,Unsolicited bulk email reported
+INC0000711,2026-07-25,spam,Low,service_portal,LAPTOP-0266,Procurement,Closed,1.3,Unsolicited bulk email reported
+INC0000730,2026-07-25,spam,Low,email_to_soc,LAPTOP-0137,Finance,Closed,5.0,Unsolicited bulk email reported
+INC0000765,2026-07-25,phishing,Low,email_to_soc,LAPTOP-0451,Procurement,Closed,0.6,Suspicious email with link or attachment reported
+INC0000732,2026-07-26,spam,Low,service_portal,LAPTOP-0230,Operations,Closed,5.4,Unsolicited bulk email reported
+INC0000738,2026-07-26,spam,Low,email_to_soc,LAPTOP-0475,Human Resources,Closed,0.8,Unsolicited bulk email reported
+INC0000733,2026-07-27,spam,Low,service_portal,LAPTOP-0423,Procurement,Closed,5.5,Unsolicited bulk email reported
+INC0000745,2026-07-27,phishing,Medium,email_to_soc,LAPTOP-0409,Human Resources,Closed,3.5,Suspicious email with link or attachment reported
+INC0000714,2026-07-29,spam,Low,service_portal,LAPTOP-0433,Field Services,Closed,3.7,Unsolicited bulk email reported
+INC0000716,2026-07-29,spam,Low,service_portal,LAPTOP-0465,IT Infrastructure,Closed,1.7,Unsolicited bulk email reported
+INC0000743,2026-07-29,spam,Low,service_portal,LAPTOP-0126,Operations,Closed,2.1,Unsolicited bulk email reported
+INC0000752,2026-07-29,phishing,Medium,phone,LAPTOP-0464,Sales,Closed,43.8,Suspicious email with link or attachment reported
+INC0000753,2026-07-29,phishing,Low,service_portal,LAPTOP-0307,Sales,Closed,5.2,Suspicious email with link or attachment reported
+INC0000763,2026-07-29,phishing,Low,service_portal,LAPTOP-0127,Logistics,Closed,3.9,Suspicious email with link or attachment reported
+INC0000777,2026-07-29,policy_violation,Low,service_portal,LAPTOP-0163,Field Services,Closed,0.7,Unapproved software or acceptable use breach
+INC0000788,2026-07-29,unauthorized_access,High,soc_monitoring,LAPTOP-0442,Field Services,Closed,10.1,Suspicious remote access sign-in (VPN)
+INC0000712,2026-07-30,spam,Low,email_to_soc,LAPTOP-0472,Operations,Closed,4.2,Unsolicited bulk email reported
+INC0000741,2026-07-30,spam,Low,email_to_soc,LAPTOP-0253,IT Infrastructure,Closed,4.6,Unsolicited bulk email reported
+INC0000778,2026-07-30,policy_violation,Low,edr_alert,LAPTOP-0197,IT Infrastructure,Closed,1.6,Unapproved software or acceptable use breach
+INC0000784,2026-07-30,policy_violation,Low,edr_alert,LAPTOP-0131,Finance,Closed,1.0,Unapproved software or acceptable use breach
+INC0000678,2026-07-31,spam,Low,service_portal,LAPTOP-0499,Engineering,Closed,5.5,Unsolicited bulk email reported
+INC0000686,2026-07-31,spam,Low,service_portal,LAPTOP-0358,Logistics,Closed,2.4,Unsolicited bulk email reported
+INC0000707,2026-07-31,spam,Low,email_to_soc,LAPTOP-0433,IT Infrastructure,Closed,0.9,Unsolicited bulk email reported
+INC0000713,2026-07-31,spam,Low,email_to_soc,LAPTOP-0455,Operations,Closed,4.9,Unsolicited bulk email reported
+INC0000726,2026-07-31,spam,Low,email_to_soc,LAPTOP-0159,Logistics,Closed,2.9,Unsolicited bulk email reported
+INC0000727,2026-07-31,spam,Low,email_to_soc,LAPTOP-0134,Procurement,Closed,3.5,Unsolicited bulk email reported
+INC0000842,2026-08-01,spam,Low,service_portal,LAPTOP-0137,Engineering,Closed,5.1,Unsolicited bulk email reported
+INC0000900,2026-08-01,policy_violation,Medium,edr_alert,LAPTOP-0465,Engineering,Closed,11.2,Unapproved software or acceptable use breach
+INC0000864,2026-08-02,phishing,Low,email_to_soc,LAPTOP-0294,Field Services,Closed,0.5,Suspicious email with link or attachment reported
+INC0000866,2026-08-02,phishing,Low,service_portal,LAPTOP-0379,Logistics,Closed,2.9,Suspicious email with link or attachment reported
+INC0000819,2026-08-03,spam,Low,service_portal,LAPTOP-0273,Finance,Closed,5.4,Unsolicited bulk email reported
+INC0000886,2026-08-03,malware,Medium,edr_alert,LAPTOP-0370,Logistics,Closed,27.5,EDR malware detection on endpoint
+INC0000837,2026-08-04,spam,Low,service_portal,LAPTOP-0172,Procurement,Closed,5.8,Unsolicited bulk email reported
+INC0000849,2026-08-04,spam,Low,email_to_soc,LAPTOP-0451,Procurement,Closed,5.4,Unsolicited bulk email reported
+INC0000888,2026-08-04,malware,Medium,edr_alert,LAPTOP-0311,Finance,Closed,43.7,EDR malware detection on endpoint
+INC0000797,2026-08-05,spam,Low,email_to_soc,LAPTOP-0193,Sales,Closed,5.2,Unsolicited bulk email reported
+INC0000806,2026-08-05,spam,Low,service_portal,LAPTOP-0364,Engineering,Closed,3.9,Unsolicited bulk email reported
+INC0000818,2026-08-05,spam,Low,service_portal,LAPTOP-0229,Field Services,Closed,1.7,Unsolicited bulk email reported
+INC0000821,2026-08-05,spam,Low,email_to_soc,LAPTOP-0208,Operations,Closed,4.1,Unsolicited bulk email reported
+INC0000824,2026-08-05,spam,Low,email_to_soc,LAPTOP-0481,Human Resources,Closed,5.1,Unsolicited bulk email reported
+INC0000827,2026-08-05,spam,Low,service_portal,LAPTOP-0267,Sales,Closed,3.4,Unsolicited bulk email reported
+INC0000852,2026-08-05,spam,Low,service_portal,LAPTOP-0128,Finance,Closed,2.8,Unsolicited bulk email reported
+INC0000872,2026-08-05,phishing,Medium,phone,LAPTOP-0380,Sales,Closed,6.8,Suspicious email with link or attachment reported
+INC0000889,2026-08-05,credential_stuffing,High,phone,LAPTOP-0272,Logistics,Closed,47.7,High volume of failed logins on customer portal
+INC0000839,2026-08-06,spam,Low,email_to_soc,LAPTOP-0300,Engineering,Closed,2.3,Unsolicited bulk email reported
+INC0000846,2026-08-06,spam,Low,service_portal,LAPTOP-0462,Logistics,Closed,0.8,Unsolicited bulk email reported
+INC0000856,2026-08-06,spam,Low,service_portal,LAPTOP-0341,Engineering,Closed,4.1,Unsolicited bulk email reported
+INC0000857,2026-08-06,spam,Low,service_portal,LAPTOP-0135,Sales,Closed,4.1,Unsolicited bulk email reported
+INC0000860,2026-08-06,spam,Low,service_portal,LAPTOP-0441,Procurement,Closed,2.7,Unsolicited bulk email reported
+INC0000870,2026-08-06,phishing,Medium,email_to_soc,LAPTOP-0384,Logistics,Closed,29.2,Suspicious email with link or attachment reported
+INC0000893,2026-08-06,policy_violation,Low,service_portal,LAPTOP-0360,Procurement,Closed,1.8,Unapproved software or acceptable use breach
+INC0000845,2026-08-07,spam,Low,email_to_soc,LAPTOP-0382,Finance,Closed,1.6,Unsolicited bulk email reported
+INC0000865,2026-08-07,phishing,Medium,email_to_soc,LAPTOP-0276,Field Services,Closed,6.0,Suspicious email with link or attachment reported
+INC0000833,2026-08-08,spam,Low,email_to_soc,LAPTOP-0447,Logistics,Closed,5.2,Unsolicited bulk email reported
+INC0000876,2026-08-08,phishing,Low,phone,LAPTOP-0458,Human Resources,Closed,5.6,Suspicious email with link or attachment reported
+INC0000851,2026-08-10,spam,Low,service_portal,LAPTOP-0380,Operations,Closed,5.8,Unsolicited bulk email reported
+INC0000882,2026-08-10,phishing,Low,phone,LAPTOP-0340,Engineering,Closed,3.1,Suspicious email with link or attachment reported
+INC0000791,2026-08-11,spam,Low,email_to_soc,LAPTOP-0400,Operations,Closed,0.6,Unsolicited bulk email reported
+INC0000830,2026-08-11,spam,Low,email_to_soc,LAPTOP-0440,Operations,Closed,4.5,Unsolicited bulk email reported
+INC0000844,2026-08-11,spam,Low,email_to_soc,LAPTOP-0158,Operations,Closed,5.8,Unsolicited bulk email reported
+INC0000881,2026-08-11,phishing,Low,phone,LAPTOP-0465,Operations,Closed,1.0,Suspicious email with link or attachment reported
+INC0000903,2026-08-11,unauthorized_access,High,soc_monitoring,LAPTOP-0277,IT Infrastructure,Closed,7.6,Suspicious remote access sign-in (VPN)
+INC0000795,2026-08-12,spam,Low,service_portal,LAPTOP-0300,Human Resources,Closed,1.3,Unsolicited bulk email reported
+INC0000823,2026-08-12,spam,Low,email_to_soc,LAPTOP-0433,Finance,Closed,5.4,Unsolicited bulk email reported
+INC0000825,2026-08-12,spam,Low,email_to_soc,LAPTOP-0189,Logistics,Closed,5.6,Unsolicited bulk email reported
+INC0000843,2026-08-12,spam,Low,service_portal,LAPTOP-0134,IT Infrastructure,Closed,2.7,Unsolicited bulk email reported
+INC0000892,2026-08-12,ddos,Medium,soc_monitoring,LAPTOP-0495,Field Services,Closed,43.8,Traffic spike affecting public service
+INC0000802,2026-08-13,spam,Low,email_to_soc,LAPTOP-0136,Engineering,Closed,2.2,Unsolicited bulk email reported
+INC0000838,2026-08-13,spam,Low,email_to_soc,LAPTOP-0132,Human Resources,Closed,0.6,Unsolicited bulk email reported
+INC0000885,2026-08-13,malware,Low,edr_alert,LAPTOP-0309,Human Resources,Closed,2.5,EDR malware detection on endpoint
+INC0000887,2026-08-13,malware,Low,edr_alert,LAPTOP-0456,IT Infrastructure,Closed,2.9,EDR malware detection on endpoint
+INC0000904,2026-08-13,unauthorized_access,High,soc_monitoring,LAPTOP-0420,Finance,Closed,42.0,Suspicious remote access sign-in (VPN)
+INC0000853,2026-08-14,spam,Low,service_portal,LAPTOP-0290,Finance,Closed,4.0,Unsolicited bulk email reported
+INC0000890,2026-08-14,credential_stuffing,Medium,soc_monitoring,LAPTOP-0395,Sales,Closed,32.2,High volume of failed logins on customer portal
+INC0000810,2026-08-15,spam,Low,service_portal,LAPTOP-0176,Human Resources,Closed,4.9,Unsolicited bulk email reported
+INC0000812,2026-08-15,spam,Low,service_portal,LAPTOP-0179,Procurement,Closed,2.3,Unsolicited bulk email reported
+INC0000895,2026-08-15,policy_violation,Low,service_portal,LAPTOP-0322,Engineering,Closed,3.0,Unapproved software or acceptable use breach
+INC0000796,2026-08-16,spam,Low,service_portal,LAPTOP-0401,Operations,Closed,1.6,Unsolicited bulk email reported
+INC0000884,2026-08-16,malware,Medium,edr_alert,LAPTOP-0244,Field Services,Closed,10.4,EDR malware detection on endpoint
+INC0000813,2026-08-17,spam,Low,service_portal,LAPTOP-0346,Engineering,Closed,1.5,Unsolicited bulk email reported
+INC0000822,2026-08-17,spam,Low,service_portal,LAPTOP-0427,Field Services,Closed,2.0,Unsolicited bulk email reported
+INC0000828,2026-08-17,spam,Low,service_portal,LAPTOP-0262,Engineering,Closed,2.7,Unsolicited bulk email reported
+INC0000831,2026-08-17,spam,Low,email_to_soc,LAPTOP-0384,Sales,Closed,1.4,Unsolicited bulk email reported
+INC0000840,2026-08-17,spam,Low,service_portal,LAPTOP-0237,Finance,Closed,3.9,Unsolicited bulk email reported
+INC0000859,2026-08-17,spam,Low,service_portal,LAPTOP-0405,Sales,Closed,2.9,Unsolicited bulk email reported
+INC0000862,2026-08-17,spam,Low,email_to_soc,LAPTOP-0224,Sales,Closed,2.3,Unsolicited bulk email reported
+INC0000793,2026-08-18,spam,Low,service_portal,LAPTOP-0455,Procurement,Closed,3.5,Unsolicited bulk email reported
+INC0000811,2026-08-18,spam,Low,service_portal,LAPTOP-0160,Finance,Closed,0.8,Unsolicited bulk email reported
+INC0000850,2026-08-18,spam,Low,email_to_soc,LAPTOP-0209,Field Services,Closed,4.6,Unsolicited bulk email reported
+INC0000792,2026-08-19,spam,Low,service_portal,LAPTOP-0475,Sales,Closed,2.0,Unsolicited bulk email reported
+INC0000848,2026-08-19,spam,Low,email_to_soc,LAPTOP-0493,Finance,Closed,3.0,Unsolicited bulk email reported
+INC0000878,2026-08-19,phishing,Medium,service_portal,LAPTOP-0350,Logistics,Closed,18.1,Suspicious email with link or attachment reported
+INC0000902,2026-08-19,policy_violation,Low,edr_alert,LAPTOP-0451,Field Services,Closed,5.0,Unapproved software or acceptable use breach
+INC0000804,2026-08-20,spam,Low,email_to_soc,LAPTOP-0119,Engineering,Closed,5.9,Unsolicited bulk email reported
+INC0000814,2026-08-20,spam,Low,service_portal,LAPTOP-0378,Operations,Closed,2.2,Unsolicited bulk email reported
+INC0000869,2026-08-20,phishing,Low,phone,LAPTOP-0186,Logistics,Closed,3.1,Suspicious email with link or attachment reported
+INC0000871,2026-08-20,phishing,Low,email_to_soc,LAPTOP-0476,Procurement,Closed,1.7,Suspicious email with link or attachment reported
+INC0000875,2026-08-20,phishing,Medium,phone,LAPTOP-0411,Finance,Closed,21.1,Suspicious email with link or attachment reported
+INC0000829,2026-08-21,spam,Low,email_to_soc,LAPTOP-0423,Logistics,Closed,1.2,Unsolicited bulk email reported
+INC0000841,2026-08-21,spam,Low,email_to_soc,LAPTOP-0216,Human Resources,Closed,3.0,Unsolicited bulk email reported
+INC0000897,2026-08-21,policy_violation,Low,service_portal,LAPTOP-0453,Finance,Closed,2.8,Unapproved software or acceptable use breach
+INC0000835,2026-08-22,spam,Low,service_portal,LAPTOP-0446,Field Services,Closed,3.8,Unsolicited bulk email reported
+INC0000873,2026-08-22,phishing,Medium,email_to_soc,LAPTOP-0279,Logistics,Closed,44.8,Suspicious email with link or attachment reported
+INC0000879,2026-08-22,phishing,Low,email_to_soc,LAPTOP-0255,Field Services,Closed,4.2,Suspicious email with link or attachment reported
+INC0000898,2026-08-22,policy_violation,Low,edr_alert,LAPTOP-0423,Operations,Closed,5.3,Unapproved software or acceptable use breach
+INC0000805,2026-08-23,spam,Low,service_portal,LAPTOP-0491,Field Services,Closed,1.9,Unsolicited bulk email reported
+INC0000874,2026-08-23,phishing,Medium,phone,LAPTOP-0104,Engineering,Closed,42.0,Suspicious email with link or attachment reported
+INC0000815,2026-08-24,spam,Low,email_to_soc,LAPTOP-0424,Sales,Closed,3.2,Unsolicited bulk email reported
+INC0000817,2026-08-24,spam,Low,service_portal,LAPTOP-0261,Field Services,Closed,1.9,Unsolicited bulk email reported
+INC0000867,2026-08-24,phishing,Medium,service_portal,LAPTOP-0195,Logistics,Closed,11.3,Suspicious email with link or attachment reported
+INC0000790,2026-08-25,spam,Low,service_portal,LAPTOP-0246,Logistics,Closed,1.7,Unsolicited bulk email reported
+INC0000798,2026-08-25,spam,Low,service_portal,LAPTOP-0483,Procurement,Closed,4.8,Unsolicited bulk email reported
+INC0000803,2026-08-25,spam,Low,email_to_soc,LAPTOP-0262,Field Services,Closed,5.3,Unsolicited bulk email reported
+INC0000847,2026-08-25,spam,Low,service_portal,LAPTOP-0418,IT Infrastructure,Closed,3.7,Unsolicited bulk email reported
+INC0000883,2026-08-25,phishing,Low,email_to_soc,LAPTOP-0116,Human Resources,Closed,1.9,Suspicious email with link or attachment reported
+INC0000894,2026-08-25,policy_violation,Low,service_portal,LAPTOP-0278,Finance,Closed,3.5,Unapproved software or acceptable use breach
+INC0000799,2026-08-26,spam,Low,email_to_soc,LAPTOP-0395,IT Infrastructure,Closed,5.7,Unsolicited bulk email reported
+INC0000807,2026-08-26,spam,Low,service_portal,LAPTOP-0401,Finance,Closed,5.9,Unsolicited bulk email reported
+INC0000832,2026-08-26,spam,Low,service_portal,LAPTOP-0494,Field Services,Closed,4.1,Unsolicited bulk email reported
+INC0000836,2026-08-26,spam,Low,service_portal,LAPTOP-0348,Sales,Closed,2.6,Unsolicited bulk email reported
+INC0000905,2026-08-26,unauthorized_access,High,soc_monitoring,LAPTOP-0407,Finance,Closed,46.2,Suspicious remote access sign-in (VPN)
+INC0000826,2026-08-27,spam,Low,email_to_soc,LAPTOP-0486,Sales,Closed,1.2,Unsolicited bulk email reported
+INC0000834,2026-08-27,spam,Low,service_portal,LAPTOP-0215,Operations,Closed,2.3,Unsolicited bulk email reported
+INC0000858,2026-08-27,spam,Low,email_to_soc,LAPTOP-0438,Sales,Closed,0.7,Unsolicited bulk email reported
+INC0000901,2026-08-27,policy_violation,Medium,edr_alert,LAPTOP-0206,Human Resources,Closed,20.7,Unapproved software or acceptable use breach
+INC0000809,2026-08-28,spam,Low,service_portal,LAPTOP-0380,Procurement,Closed,4.6,Unsolicited bulk email reported
+INC0000816,2026-08-28,spam,Low,email_to_soc,LAPTOP-0369,Operations,Closed,5.4,Unsolicited bulk email reported
+INC0000820,2026-08-28,spam,Low,service_portal,LAPTOP-0228,Engineering,Closed,0.7,Unsolicited bulk email reported
+INC0000877,2026-08-28,phishing,Medium,service_portal,LAPTOP-0303,Operations,Closed,2.0,Suspicious email with link or attachment reported
+INC0000794,2026-08-29,spam,Low,email_to_soc,LAPTOP-0216,Engineering,Closed,4.0,Unsolicited bulk email reported
+INC0000808,2026-08-29,spam,Low,email_to_soc,LAPTOP-0396,Finance,Closed,4.9,Unsolicited bulk email reported
+INC0000855,2026-08-29,spam,Low,service_portal,LAPTOP-0110,Operations,Closed,3.9,Unsolicited bulk email reported
+INC0000880,2026-08-29,phishing,Low,phone,LAPTOP-0245,Procurement,Closed,5.9,Suspicious email with link or attachment reported
+INC0000861,2026-08-30,spam,Low,email_to_soc,LAPTOP-0387,Field Services,Closed,1.0,Unsolicited bulk email reported
+INC0000800,2026-08-31,spam,Low,email_to_soc,LAPTOP-0399,Sales,Closed,4.4,Unsolicited bulk email reported
+INC0000801,2026-08-31,spam,Low,service_portal,LAPTOP-0168,Human Resources,Closed,4.8,Unsolicited bulk email reported
+INC0000854,2026-08-31,spam,Low,service_portal,LAPTOP-0491,Operations,Closed,5.0,Unsolicited bulk email reported
+INC0000863,2026-08-31,phishing,Low,email_to_soc,LAPTOP-0310,Finance,Closed,2.8,Suspicious email with link or attachment reported
+INC0000868,2026-08-31,phishing,Medium,phone,LAPTOP-0341,Field Services,Closed,9.8,Suspicious email with link or attachment reported
+INC0000891,2026-08-31,data_leak,Medium,service_portal,LAPTOP-0284,Field Services,Closed,13.8,Possible exposure of internal data
+INC0000896,2026-08-31,policy_violation,Low,edr_alert,LAPTOP-0293,Procurement,Closed,5.0,Unapproved software or acceptable use breach
+INC0000899,2026-08-31,policy_violation,Low,edr_alert,LAPTOP-0423,Operations,Closed,2.9,Unapproved software or acceptable use breach
+INC0000909,2026-09-01,spam,Low,service_portal,LAPTOP-0470,Sales,Closed,1.1,Unsolicited bulk email reported
+INC0000914,2026-09-01,spam,Low,service_portal,LAPTOP-0433,Procurement,Closed,3.6,Unsolicited bulk email reported
+INC0000917,2026-09-01,spam,Low,email_to_soc,LAPTOP-0449,Human Resources,Closed,3.9,Unsolicited bulk email reported
+INC0000952,2026-09-01,spam,Low,email_to_soc,LAPTOP-0133,Procurement,Closed,3.9,Unsolicited bulk email reported
+INC0000989,2026-09-01,phishing,Low,service_portal,LAPTOP-0426,Operations,Closed,3.1,Suspicious email with link or attachment reported
+INC0000920,2026-09-02,spam,Low,email_to_soc,LAPTOP-0477,Procurement,Closed,4.4,Unsolicited bulk email reported
+INC0000944,2026-09-02,spam,Low,email_to_soc,LAPTOP-0235,Sales,Closed,4.6,Unsolicited bulk email reported
+INC0000961,2026-09-02,spam,Low,service_portal,LAPTOP-0457,Procurement,Closed,4.9,Unsolicited bulk email reported
+INC0000974,2026-09-02,spam,Low,email_to_soc,LAPTOP-0326,Logistics,Closed,1.4,Unsolicited bulk email reported
+INC0000990,2026-09-03,phishing,Low,email_to_soc,LAPTOP-0294,Logistics,Closed,4.5,Suspicious email with link or attachment reported
+INC0000994,2026-09-03,phishing,Low,service_portal,LAPTOP-0486,Procurement,Closed,2.1,Suspicious email with link or attachment reported
+INC0001009,2026-09-03,policy_violation,Low,service_portal,LAPTOP-0354,IT Infrastructure,Closed,2.6,Unapproved software or acceptable use breach
+INC0000912,2026-09-04,spam,Low,service_portal,LAPTOP-0143,Engineering,Closed,2.2,Unsolicited bulk email reported
+INC0000923,2026-09-04,spam,Low,service_portal,LAPTOP-0101,Human Resources,Closed,4.4,Unsolicited bulk email reported
+INC0000943,2026-09-04,spam,Low,service_portal,LAPTOP-0152,Finance,Closed,5.5,Unsolicited bulk email reported
+INC0000965,2026-09-04,spam,Low,email_to_soc,LAPTOP-0368,Operations,Closed,4.3,Unsolicited bulk email reported
+INC0000928,2026-09-05,spam,Low,email_to_soc,LAPTOP-0283,Human Resources,Closed,2.8,Unsolicited bulk email reported
+INC0000935,2026-09-05,spam,Low,email_to_soc,LAPTOP-0116,Operations,Closed,3.6,Unsolicited bulk email reported
+INC0000957,2026-09-05,spam,Low,email_to_soc,LAPTOP-0170,Field Services,Closed,1.8,Unsolicited bulk email reported
+INC0000908,2026-09-06,spam,Low,email_to_soc,LAPTOP-0325,Logistics,Closed,2.2,Unsolicited bulk email reported
+INC0000925,2026-09-06,spam,Low,service_portal,LAPTOP-0365,Operations,Closed,3.6,Unsolicited bulk email reported
+INC0000942,2026-09-06,spam,Low,service_portal,LAPTOP-0182,Operations,Closed,3.2,Unsolicited bulk email reported
+INC0000972,2026-09-06,spam,Low,service_portal,LAPTOP-0406,IT Infrastructure,Closed,0.6,Unsolicited bulk email reported
+INC0000987,2026-09-06,phishing,High,email_to_soc,LAPTOP-0437,Engineering,Closed,24.4,Suspicious email with link or attachment reported
+INC0000992,2026-09-06,phishing,Medium,email_to_soc,LAPTOP-0370,Logistics,Closed,18.0,Suspicious email with link or attachment reported
+INC0001007,2026-09-06,policy_violation,Low,service_portal,LAPTOP-0120,Logistics,Closed,3.9,Unapproved software or acceptable use breach
+INC0000915,2026-09-07,spam,Low,email_to_soc,LAPTOP-0184,Logistics,Closed,1.8,Unsolicited bulk email reported
+INC0000918,2026-09-07,spam,Low,service_portal,LAPTOP-0215,Finance,Closed,5.8,Unsolicited bulk email reported
+INC0000956,2026-09-07,spam,Low,service_portal,LAPTOP-0467,Finance,Closed,6.0,Unsolicited bulk email reported
+INC0001013,2026-09-07,policy_violation,Medium,edr_alert,LAPTOP-0367,Finance,Closed,40.5,Unapproved software or acceptable use breach
+INC0001019,2026-09-07,unauthorized_access,Medium,soc_monitoring,LAPTOP-0377,Engineering,Closed,16.8,Suspicious remote access sign-in (VPN)
+INC0000931,2026-09-08,spam,Low,service_portal,LAPTOP-0330,Field Services,Closed,0.9,Unsolicited bulk email reported
+INC0000993,2026-09-08,phishing,Low,service_portal,LAPTOP-0454,Sales,Closed,4.5,Suspicious email with link or attachment reported
+INC0000999,2026-09-08,malware,Medium,edr_alert,LAPTOP-0464,Finance,Closed,1.7,EDR malware detection on endpoint
+INC0000937,2026-09-09,spam,Low,service_portal,LAPTOP-0200,Engineering,Closed,0.8,Unsolicited bulk email reported
+INC0000938,2026-09-09,spam,Low,email_to_soc,LAPTOP-0391,Procurement,Closed,5.1,Unsolicited bulk email reported
+INC0000969,2026-09-09,spam,Low,email_to_soc,LAPTOP-0287,Human Resources,Closed,5.8,Unsolicited bulk email reported
+INC0000976,2026-09-09,phishing,High,phone,LAPTOP-0470,IT Infrastructure,Closed,8.9,Suspicious email with link or attachment reported
+INC0000981,2026-09-09,phishing,Low,phone,LAPTOP-0401,IT Infrastructure,Closed,2.6,Suspicious email with link or attachment reported
+INC0001011,2026-09-09,policy_violation,Low,service_portal,LAPTOP-0243,IT Infrastructure,Closed,3.8,Unapproved software or acceptable use breach
+INC0000906,2026-09-10,spam,Low,email_to_soc,LAPTOP-0140,Field Services,Closed,4.7,Unsolicited bulk email reported
+INC0000951,2026-09-10,spam,Low,email_to_soc,LAPTOP-0340,Sales,Closed,0.8,Unsolicited bulk email reported
+INC0000963,2026-09-10,spam,Low,email_to_soc,LAPTOP-0411,Field Services,Closed,3.4,Unsolicited bulk email reported
+INC0000968,2026-09-10,spam,Low,email_to_soc,LAPTOP-0444,Finance,Closed,1.9,Unsolicited bulk email reported
+INC0000977,2026-09-11,phishing,Medium,phone,LAPTOP-0176,Finance,Closed,45.4,Suspicious email with link or attachment reported
+INC0000939,2026-09-12,spam,Low,service_portal,LAPTOP-0128,Field Services,Closed,4.1,Unsolicited bulk email reported
+INC0001015,2026-09-12,policy_violation,Medium,edr_alert,LAPTOP-0430,Sales,Closed,40.7,Unapproved software or acceptable use breach
+INC0000973,2026-09-13,spam,Low,email_to_soc,LAPTOP-0118,Sales,Closed,5.8,Unsolicited bulk email reported
+INC0001014,2026-09-13,policy_violation,Medium,service_portal,LAPTOP-0270,Sales,Closed,39.5,Unapproved software or acceptable use breach
+INC0000924,2026-09-14,spam,Low,email_to_soc,LAPTOP-0138,Human Resources,Closed,4.2,Unsolicited bulk email reported
+INC0000929,2026-09-14,spam,Low,service_portal,LAPTOP-0152,Field Services,Closed,4.9,Unsolicited bulk email reported
+INC0000955,2026-09-14,spam,Low,service_portal,LAPTOP-0381,Procurement,Closed,2.4,Unsolicited bulk email reported
+INC0000988,2026-09-14,phishing,Medium,email_to_soc,LAPTOP-0245,Finance,Closed,20.3,Suspicious email with link or attachment reported
+INC0001000,2026-09-14,malware,Medium,edr_alert,LAPTOP-0124,IT Infrastructure,Closed,43.5,EDR malware detection on endpoint
+INC0001017,2026-09-14,unauthorized_access,High,soc_monitoring,LAPTOP-0217,Engineering,Closed,28.4,Suspicious remote access sign-in (VPN)
+INC0000930,2026-09-15,spam,Low,email_to_soc,LAPTOP-0224,Logistics,Closed,2.0,Unsolicited bulk email reported
+INC0000950,2026-09-15,spam,Low,email_to_soc,LAPTOP-0467,Logistics,Closed,3.7,Unsolicited bulk email reported
+INC0000953,2026-09-15,spam,Low,email_to_soc,LAPTOP-0123,Operations,Closed,5.5,Unsolicited bulk email reported
+INC0000991,2026-09-15,phishing,Medium,email_to_soc,LAPTOP-0462,Logistics,Closed,43.4,Suspicious email with link or attachment reported
+INC0000926,2026-09-16,spam,Low,service_portal,LAPTOP-0357,Logistics,Closed,4.6,Unsolicited bulk email reported
+INC0000946,2026-09-16,spam,Low,email_to_soc,LAPTOP-0222,Engineering,Closed,4.5,Unsolicited bulk email reported
+INC0000971,2026-09-16,spam,Low,service_portal,LAPTOP-0365,Logistics,Closed,0.5,Unsolicited bulk email reported
+INC0000997,2026-09-16,malware,Low,edr_alert,LAPTOP-0250,Engineering,Closed,3.4,EDR malware detection on endpoint
+INC0001008,2026-09-16,policy_violation,Low,service_portal,LAPTOP-0273,IT Infrastructure,Closed,1.1,Unapproved software or acceptable use breach
+INC0001020,2026-09-16,unauthorized_access,Medium,soc_monitoring,LAPTOP-0293,Field Services,Closed,47.2,Suspicious remote access sign-in (VPN)
+INC0000927,2026-09-17,spam,Low,service_portal,LAPTOP-0255,Finance,Closed,5.8,Unsolicited bulk email reported
+INC0000959,2026-09-17,spam,Low,email_to_soc,LAPTOP-0476,Human Resources,Closed,0.7,Unsolicited bulk email reported
+INC0001010,2026-09-17,policy_violation,Low,service_portal,LAPTOP-0454,Sales,Closed,1.7,Unapproved software or acceptable use breach
+INC0000932,2026-09-18,spam,Low,service_portal,LAPTOP-0449,Operations,Closed,3.0,Unsolicited bulk email reported
+INC0000995,2026-09-18,phishing,Low,email_to_soc,LAPTOP-0496,Procurement,Closed,1.5,Suspicious email with link or attachment reported
+INC0001003,2026-09-18,credential_stuffing,High,phone,LAPTOP-0287,Human Resources,Closed,47.0,High volume of failed logins on customer portal
+INC0001012,2026-09-18,policy_violation,Low,service_portal,LAPTOP-0175,Operations,Closed,2.8,Unapproved software or acceptable use breach
+INC0000922,2026-09-19,spam,Low,service_portal,LAPTOP-0485,Field Services,Closed,2.4,Unsolicited bulk email reported
+INC0001001,2026-09-19,malware,Low,edr_alert,LAPTOP-0303,Finance,Closed,2.5,EDR malware detection on endpoint
+INC0001005,2026-09-19,ddos,Medium,soc_monitoring,LAPTOP-0184,IT Infrastructure,Closed,13.2,Traffic spike affecting public service
+INC0000911,2026-09-20,spam,Low,email_to_soc,LAPTOP-0372,IT Infrastructure,Closed,3.6,Unsolicited bulk email reported
+INC0000975,2026-09-20,phishing,Low,service_portal,LAPTOP-0217,IT Infrastructure,Closed,1.1,Suspicious email with link or attachment reported
+INC0000983,2026-09-20,phishing,Low,phone,LAPTOP-0497,Field Services,Closed,2.4,Suspicious email with link or attachment reported
+INC0000921,2026-09-21,spam,Low,service_portal,LAPTOP-0213,Human Resources,Closed,0.8,Unsolicited bulk email reported
+INC0000966,2026-09-21,spam,Low,service_portal,LAPTOP-0294,Engineering,Closed,1.5,Unsolicited bulk email reported
+INC0000910,2026-09-22,spam,Low,email_to_soc,LAPTOP-0334,Engineering,Closed,0.6,Unsolicited bulk email reported
+INC0000916,2026-09-22,spam,Low,service_portal,LAPTOP-0380,Operations,Closed,3.7,Unsolicited bulk email reported
+INC0000945,2026-09-22,spam,Low,service_portal,LAPTOP-0230,Logistics,Closed,3.2,Unsolicited bulk email reported
+INC0000982,2026-09-22,phishing,Low,phone,LAPTOP-0372,Engineering,Closed,3.8,Suspicious email with link or attachment reported
+INC0000949,2026-09-23,spam,Low,service_portal,LAPTOP-0339,Finance,Closed,1.9,Unsolicited bulk email reported
+INC0000954,2026-09-23,spam,Low,email_to_soc,LAPTOP-0386,IT Infrastructure,Closed,1.2,Unsolicited bulk email reported
+INC0000960,2026-09-23,spam,Low,email_to_soc,LAPTOP-0348,Procurement,Closed,0.5,Unsolicited bulk email reported
+INC0000979,2026-09-23,phishing,Low,phone,LAPTOP-0401,Sales,Closed,2.4,Suspicious email with link or attachment reported
+INC0000986,2026-09-23,phishing,Low,phone,LAPTOP-0210,Finance,Closed,1.9,Suspicious email with link or attachment reported
+INC0001004,2026-09-23,data_leak,High,service_portal,LAPTOP-0265,Operations,Closed,12.3,Possible exposure of internal data
+INC0000907,2026-09-24,spam,Low,email_to_soc,LAPTOP-0260,Human Resources,Closed,3.2,Unsolicited bulk email reported
+INC0000962,2026-09-24,spam,Low,service_portal,LAPTOP-0448,Sales,Closed,2.8,Unsolicited bulk email reported
+INC0000941,2026-09-25,spam,Low,email_to_soc,LAPTOP-0169,Human Resources,Closed,4.1,Unsolicited bulk email reported
+INC0000964,2026-09-25,spam,Low,service_portal,LAPTOP-0179,Engineering,Closed,5.3,Unsolicited bulk email reported
+INC0000978,2026-09-25,phishing,Low,email_to_soc,LAPTOP-0281,Logistics,Closed,3.7,Suspicious email with link or attachment reported
+INC0000998,2026-09-25,malware,Low,edr_alert,LAPTOP-0354,Sales,Closed,4.9,EDR malware detection on endpoint
+INC0000940,2026-09-26,spam,Low,service_portal,LAPTOP-0217,Procurement,Closed,4.1,Unsolicited bulk email reported
+INC0000980,2026-09-26,phishing,Low,email_to_soc,LAPTOP-0107,Procurement,Closed,1.0,Suspicious email with link or attachment reported
+INC0000913,2026-09-27,spam,Low,service_portal,LAPTOP-0279,Sales,Closed,3.0,Unsolicited bulk email reported
+INC0000947,2026-09-27,spam,Low,service_portal,LAPTOP-0327,Procurement,Closed,4.6,Unsolicited bulk email reported
+INC0000958,2026-09-27,spam,Low,service_portal,LAPTOP-0199,Sales,Closed,4.6,Unsolicited bulk email reported
+INC0000984,2026-09-27,phishing,Medium,service_portal,LAPTOP-0163,Field Services,Closed,3.2,Suspicious email with link or attachment reported
+INC0001002,2026-09-27,credential_stuffing,High,phone,LAPTOP-0319,Procurement,Closed,21.1,High volume of failed logins on customer portal
+INC0001016,2026-09-27,policy_violation,Low,service_portal,LAPTOP-0385,Field Services,Closed,4.0,Unapproved software or acceptable use breach
+INC0001018,2026-09-27,unauthorized_access,Medium,soc_monitoring,LAPTOP-0356,Engineering,Closed,21.9,Suspicious remote access sign-in (VPN)
+INC0000919,2026-09-28,spam,Low,email_to_soc,LAPTOP-0478,Operations,Closed,3.1,Unsolicited bulk email reported
+INC0000933,2026-09-28,spam,Low,email_to_soc,LAPTOP-0183,Finance,Closed,5.1,Unsolicited bulk email reported
+INC0000934,2026-09-28,spam,Low,email_to_soc,LAPTOP-0306,Human Resources,Closed,1.4,Unsolicited bulk email reported
+INC0000967,2026-09-28,spam,Low,service_portal,LAPTOP-0313,Finance,Closed,1.3,Unsolicited bulk email reported
+INC0000996,2026-09-28,phishing,Low,service_portal,LAPTOP-0293,Finance,Closed,4.8,Suspicious email with link or attachment reported
+INC0001006,2026-09-28,policy_violation,Medium,edr_alert,LAPTOP-0223,IT Infrastructure,Closed,10.9,Unapproved software or acceptable use breach
+INC0000936,2026-09-29,spam,Low,service_portal,LAPTOP-0158,Field Services,Closed,3.4,Unsolicited bulk email reported
+INC0000948,2026-09-29,spam,Low,email_to_soc,LAPTOP-0215,Engineering,Closed,1.6,Unsolicited bulk email reported
+INC0000970,2026-09-30,spam,Low,email_to_soc,LAPTOP-0295,Engineering,Closed,1.5,Unsolicited bulk email reported
+INC0000985,2026-09-30,phishing,Low,service_portal,LAPTOP-0454,Field Services,Closed,4.6,Suspicious email with link or attachment reported
+INC0001021,2026-10-01,spam,Low,email_to_soc,LAPTOP-0255,Field Services,Closed,3.4,Unsolicited bulk email reported
+INC0001065,2026-10-01,spam,Low,email_to_soc,LAPTOP-0365,Engineering,Closed,3.3,Unsolicited bulk email reported
+INC0001067,2026-10-01,spam,Low,service_portal,LAPTOP-0276,Operations,Closed,3.3,Unsolicited bulk email reported
+INC0001075,2026-10-01,spam,Low,email_to_soc,LAPTOP-0117,Sales,Closed,1.2,Unsolicited bulk email reported
+INC0001082,2026-10-01,spam,Low,email_to_soc,LAPTOP-0415,Procurement,Closed,5.0,Unsolicited bulk email reported
+INC0001100,2026-10-01,phishing,Low,phone,LAPTOP-0150,Human Resources,Closed,2.1,Suspicious email with link or attachment reported
+INC0001052,2026-10-02,spam,Low,email_to_soc,LAPTOP-0403,Human Resources,Closed,3.2,Unsolicited bulk email reported
+INC0001101,2026-10-02,phishing,Medium,service_portal,LAPTOP-0378,Engineering,Closed,46.4,Suspicious email with link or attachment reported
+INC0001106,2026-10-02,phishing,Low,phone,LAPTOP-0126,Sales,Closed,4.9,Suspicious email with link or attachment reported
+INC0001054,2026-10-03,spam,Low,email_to_soc,LAPTOP-0167,Sales,Closed,1.0,Unsolicited bulk email reported
+INC0001059,2026-10-03,spam,Low,service_portal,LAPTOP-0469,Logistics,Closed,5.8,Unsolicited bulk email reported
+INC0001098,2026-10-03,phishing,Low,service_portal,LAPTOP-0330,IT Infrastructure,Closed,3.5,Suspicious email with link or attachment reported
+INC0001112,2026-10-03,malware,High,edr_alert,LAPTOP-0378,Engineering,Closed,28.0,EDR malware detection on endpoint
+INC0001031,2026-10-04,spam,Low,service_portal,LAPTOP-0190,Logistics,Closed,4.2,Unsolicited bulk email reported
+INC0001048,2026-10-04,spam,Low,service_portal,LAPTOP-0100,Logistics,Closed,4.3,Unsolicited bulk email reported
+INC0001050,2026-10-04,spam,Low,email_to_soc,LAPTOP-0245,Field Services,Closed,3.8,Unsolicited bulk email reported
+INC0001061,2026-10-04,spam,Low,service_portal,LAPTOP-0309,Sales,Closed,3.2,Unsolicited bulk email reported
+INC0001062,2026-10-04,spam,Low,email_to_soc,LAPTOP-0391,Field Services,Closed,2.9,Unsolicited bulk email reported
+INC0001114,2026-10-04,malware,High,edr_alert,LAPTOP-0364,Human Resources,Closed,34.5,EDR malware detection on endpoint
+INC0001127,2026-10-04,policy_violation,Low,edr_alert,LAPTOP-0283,Procurement,Closed,4.9,Unapproved software or acceptable use breach
+INC0001047,2026-10-05,spam,Low,email_to_soc,LAPTOP-0301,Sales,Closed,3.7,Unsolicited bulk email reported
+INC0001087,2026-10-05,spam,Low,service_portal,LAPTOP-0244,IT Infrastructure,Closed,1.4,Unsolicited bulk email reported
+INC0001110,2026-10-05,phishing,Medium,service_portal,LAPTOP-0347,Sales,Closed,37.6,Suspicious email with link or attachment reported
+INC0001122,2026-10-05,policy_violation,Low,edr_alert,LAPTOP-0420,IT Infrastructure,Closed,2.8,Unapproved software or acceptable use breach
+INC0001030,2026-10-06,spam,Low,service_portal,LAPTOP-0233,Human Resources,Closed,3.9,Unsolicited bulk email reported
+INC0001070,2026-10-06,spam,Low,email_to_soc,LAPTOP-0380,Engineering,Closed,1.3,Unsolicited bulk email reported
+INC0001081,2026-10-06,spam,Low,service_portal,LAPTOP-0474,Logistics,Closed,3.4,Unsolicited bulk email reported
+INC0001036,2026-10-07,spam,Low,service_portal,LAPTOP-0419,IT Infrastructure,Closed,5.5,Unsolicited bulk email reported
+INC0001073,2026-10-07,spam,Low,email_to_soc,LAPTOP-0365,Procurement,Closed,4.7,Unsolicited bulk email reported
+INC0001091,2026-10-07,phishing,Medium,service_portal,LAPTOP-0136,Sales,Closed,11.3,Suspicious email with link or attachment reported
+INC0001120,2026-10-07,ddos,Medium,soc_monitoring,LAPTOP-0430,IT Infrastructure,Closed,3.8,Traffic spike affecting public service
+INC0001135,2026-10-07,unauthorized_access,Medium,soc_monitoring,LAPTOP-0376,IT Infrastructure,Closed,41.7,Suspicious remote access sign-in (VPN)
+INC0001131,2026-10-08,unauthorized_access,High,soc_monitoring,LAPTOP-0122,Finance,Closed,0.8,Suspicious remote access sign-in (VPN)
+INC0001026,2026-10-09,spam,Low,service_portal,LAPTOP-0161,Procurement,Closed,5.7,Unsolicited bulk email reported
+INC0001056,2026-10-09,spam,Low,email_to_soc,LAPTOP-0120,Procurement,Closed,4.8,Unsolicited bulk email reported
+INC0001088,2026-10-09,spam,Low,service_portal,LAPTOP-0210,Finance,Closed,4.1,Unsolicited bulk email reported
+INC0001094,2026-10-09,phishing,High,phone,LAPTOP-0227,Field Services,Closed,34.3,Suspicious email with link or attachment reported
+INC0001096,2026-10-09,phishing,Low,service_portal,LAPTOP-0234,Human Resources,Closed,4.1,Suspicious email with link or attachment reported
+INC0001126,2026-10-09,policy_violation,Low,service_portal,LAPTOP-0486,Engineering,Closed,1.2,Unapproved software or acceptable use breach
+INC0001077,2026-10-10,spam,Low,service_portal,LAPTOP-0398,Logistics,Closed,4.3,Unsolicited bulk email reported
+INC0001124,2026-10-10,policy_violation,Medium,edr_alert,LAPTOP-0176,Finance,Closed,34.3,Unapproved software or acceptable use breach
+INC0001028,2026-10-11,spam,Low,email_to_soc,LAPTOP-0463,Logistics,Closed,2.3,Unsolicited bulk email reported
+INC0001042,2026-10-11,spam,Low,email_to_soc,LAPTOP-0322,IT Infrastructure,Closed,2.7,Unsolicited bulk email reported
+INC0001064,2026-10-11,spam,Low,email_to_soc,LAPTOP-0143,Field Services,Closed,2.6,Unsolicited bulk email reported
+INC0001037,2026-10-12,spam,Low,service_portal,LAPTOP-0118,Operations,Closed,1.7,Unsolicited bulk email reported
+INC0001130,2026-10-12,unauthorized_access,High,soc_monitoring,LAPTOP-0301,Logistics,Closed,45.1,Suspicious remote access sign-in (VPN)
+INC0001133,2026-10-12,unauthorized_access,High,soc_monitoring,LAPTOP-0251,Logistics,Closed,21.9,Suspicious remote access sign-in (VPN)
+INC0001034,2026-10-13,spam,Low,email_to_soc,LAPTOP-0175,Operations,Closed,3.0,Unsolicited bulk email reported
+INC0001066,2026-10-13,spam,Low,service_portal,LAPTOP-0329,Operations,Closed,2.1,Unsolicited bulk email reported
+INC0001072,2026-10-13,spam,Low,service_portal,LAPTOP-0388,Field Services,Closed,4.8,Unsolicited bulk email reported
+INC0001074,2026-10-13,spam,Low,email_to_soc,LAPTOP-0119,IT Infrastructure,Closed,4.5,Unsolicited bulk email reported
+INC0001113,2026-10-13,malware,High,edr_alert,LAPTOP-0274,Operations,Closed,46.1,EDR malware detection on endpoint
+INC0001132,2026-10-13,unauthorized_access,High,soc_monitoring,LAPTOP-0115,Logistics,Closed,16.0,Suspicious remote access sign-in (VPN)
+INC0001060,2026-10-14,spam,Low,service_portal,LAPTOP-0296,Human Resources,Closed,3.2,Unsolicited bulk email reported
+INC0001109,2026-10-14,phishing,Low,email_to_soc,LAPTOP-0451,Logistics,Closed,2.3,Suspicious email with link or attachment reported
+INC0001043,2026-10-15,spam,Low,email_to_soc,LAPTOP-0195,Procurement,Closed,2.0,Unsolicited bulk email reported
+INC0001092,2026-10-15,phishing,Low,email_to_soc,LAPTOP-0176,Sales,Closed,5.5,Suspicious email with link or attachment reported
+INC0001134,2026-10-15,unauthorized_access,High,soc_monitoring,LAPTOP-0186,Human Resources,Closed,35.4,Suspicious remote access sign-in (VPN)
+INC0001022,2026-10-17,spam,Low,service_portal,LAPTOP-0198,Field Services,Closed,3.0,Unsolicited bulk email reported
+INC0001033,2026-10-17,spam,Low,service_portal,LAPTOP-0205,Operations,Closed,1.3,Unsolicited bulk email reported
+INC0001044,2026-10-17,spam,Low,email_to_soc,LAPTOP-0435,Procurement,Closed,1.8,Unsolicited bulk email reported
+INC0001080,2026-10-17,spam,Low,email_to_soc,LAPTOP-0177,Operations,Closed,4.6,Unsolicited bulk email reported
+INC0001085,2026-10-17,spam,Low,service_portal,LAPTOP-0278,Human Resources,Closed,3.9,Unsolicited bulk email reported
+INC0001104,2026-10-17,phishing,Low,email_to_soc,LAPTOP-0326,IT Infrastructure,Closed,3.0,Suspicious email with link or attachment reported
+INC0001108,2026-10-17,phishing,Medium,service_portal,LAPTOP-0121,Human Resources,Closed,43.5,Suspicious email with link or attachment reported
+INC0001103,2026-10-18,phishing,Low,service_portal,LAPTOP-0386,IT Infrastructure,Closed,2.1,Suspicious email with link or attachment reported
+INC0001123,2026-10-18,policy_violation,Low,edr_alert,LAPTOP-0466,IT Infrastructure,Closed,1.0,Unapproved software or acceptable use breach
+INC0001078,2026-10-19,spam,Low,email_to_soc,LAPTOP-0376,Human Resources,Closed,4.3,Unsolicited bulk email reported
+INC0001023,2026-10-20,spam,Low,email_to_soc,LAPTOP-0165,Procurement,Closed,3.6,Unsolicited bulk email reported
+INC0001040,2026-10-20,spam,Low,service_portal,LAPTOP-0279,Procurement,Closed,0.6,Unsolicited bulk email reported
+INC0001049,2026-10-20,spam,Low,email_to_soc,LAPTOP-0174,Finance,Closed,3.4,Unsolicited bulk email reported
+INC0001058,2026-10-20,spam,Low,email_to_soc,LAPTOP-0184,Human Resources,Closed,1.1,Unsolicited bulk email reported
+INC0001071,2026-10-20,spam,Low,service_portal,LAPTOP-0274,Operations,Closed,1.1,Unsolicited bulk email reported
+INC0001099,2026-10-21,phishing,Low,service_portal,LAPTOP-0365,Field Services,Closed,3.1,Suspicious email with link or attachment reported
+INC0001111,2026-10-21,malware,High,edr_alert,LAPTOP-0104,Procurement,Closed,41.0,EDR malware detection on endpoint
+INC0001115,2026-10-21,malware,Medium,edr_alert,LAPTOP-0338,Engineering,Closed,32.2,EDR malware detection on endpoint
+INC0001035,2026-10-22,spam,Low,email_to_soc,LAPTOP-0278,Logistics,Closed,3.4,Unsolicited bulk email reported
+INC0001083,2026-10-22,spam,Low,email_to_soc,LAPTOP-0237,Procurement,Closed,2.5,Unsolicited bulk email reported
+INC0001102,2026-10-22,phishing,Low,phone,LAPTOP-0420,Operations,Closed,4.3,Suspicious email with link or attachment reported
+INC0001055,2026-10-23,spam,Low,service_portal,LAPTOP-0468,Logistics,Closed,3.1,Unsolicited bulk email reported
+INC0001068,2026-10-23,spam,Low,service_portal,LAPTOP-0315,IT Infrastructure,Closed,1.0,Unsolicited bulk email reported
+INC0001069,2026-10-23,spam,Low,email_to_soc,LAPTOP-0122,Finance,Closed,4.0,Unsolicited bulk email reported
+INC0001097,2026-10-23,phishing,Low,phone,LAPTOP-0192,Field Services,Closed,4.4,Suspicious email with link or attachment reported
+INC0001129,2026-10-23,policy_violation,Low,service_portal,LAPTOP-0217,Logistics,Closed,3.0,Unapproved software or acceptable use breach
+INC0001045,2026-10-24,spam,Low,email_to_soc,LAPTOP-0217,Logistics,Closed,5.2,Unsolicited bulk email reported
+INC0001051,2026-10-24,spam,Low,service_portal,LAPTOP-0207,Engineering,Closed,5.6,Unsolicited bulk email reported
+INC0001084,2026-10-24,spam,Low,email_to_soc,LAPTOP-0324,Operations,Closed,1.9,Unsolicited bulk email reported
+INC0001095,2026-10-24,phishing,Low,service_portal,LAPTOP-0271,Logistics,Closed,4.6,Suspicious email with link or attachment reported
+INC0001118,2026-10-24,credential_stuffing,Medium,phone,LAPTOP-0151,Engineering,Closed,3.5,High volume of failed logins on customer portal
+INC0001024,2026-10-25,spam,Low,service_portal,LAPTOP-0336,Engineering,Closed,5.6,Unsolicited bulk email reported
+INC0001057,2026-10-25,spam,Low,service_portal,LAPTOP-0115,Human Resources,Closed,1.0,Unsolicited bulk email reported
+INC0001079,2026-10-25,spam,Low,service_portal,LAPTOP-0472,Human Resources,Closed,0.5,Unsolicited bulk email reported
+INC0001093,2026-10-25,phishing,Medium,service_portal,LAPTOP-0241,Operations,Closed,38.4,Suspicious email with link or attachment reported
+INC0001119,2026-10-25,data_leak,Medium,service_portal,LAPTOP-0478,Operations,Closed,44.4,Possible exposure of internal data
+INC0001032,2026-10-26,spam,Low,email_to_soc,LAPTOP-0165,Procurement,Closed,2.1,Unsolicited bulk email reported
+INC0001063,2026-10-26,spam,Low,email_to_soc,LAPTOP-0308,Field Services,Closed,1.4,Unsolicited bulk email reported
+INC0001121,2026-10-26,policy_violation,Low,edr_alert,LAPTOP-0191,Operations,Closed,2.4,Unapproved software or acceptable use breach
+INC0001128,2026-10-26,policy_violation,Low,edr_alert,LAPTOP-0132,Procurement,Closed,1.2,Unapproved software or acceptable use breach
+INC0001029,2026-10-27,spam,Low,service_portal,LAPTOP-0451,Finance,Closed,0.8,Unsolicited bulk email reported
+INC0001038,2026-10-27,spam,Low,email_to_soc,LAPTOP-0222,Field Services,Closed,2.6,Unsolicited bulk email reported
+INC0001041,2026-10-27,spam,Low,service_portal,LAPTOP-0276,Human Resources,Closed,5.8,Unsolicited bulk email reported
+INC0001076,2026-10-27,spam,Low,email_to_soc,LAPTOP-0267,Engineering,Closed,4.1,Unsolicited bulk email reported
+INC0001086,2026-10-27,spam,Low,email_to_soc,LAPTOP-0226,Procurement,Closed,0.7,Unsolicited bulk email reported
+INC0001117,2026-10-27,credential_stuffing,Medium,soc_monitoring,LAPTOP-0356,Human Resources,Closed,35.2,High volume of failed logins on customer portal
+INC0001046,2026-10-28,spam,Low,service_portal,LAPTOP-0321,Finance,Closed,3.0,Unsolicited bulk email reported
+INC0001125,2026-10-28,policy_violation,Low,service_portal,LAPTOP-0171,Procurement,Closed,2.6,Unapproved software or acceptable use breach
+INC0001105,2026-10-29,phishing,Low,service_portal,LAPTOP-0308,Human Resources,Closed,1.6,Suspicious email with link or attachment reported
+INC0001107,2026-10-29,phishing,Low,phone,LAPTOP-0252,Logistics,Closed,2.2,Suspicious email with link or attachment reported
+INC0001025,2026-10-31,spam,Low,service_portal,LAPTOP-0471,Procurement,Closed,4.5,Unsolicited bulk email reported
+INC0001027,2026-10-31,spam,Low,service_portal,LAPTOP-0180,Human Resources,Closed,2.5,Unsolicited bulk email reported
+INC0001039,2026-10-31,spam,Low,email_to_soc,LAPTOP-0464,Field Services,Closed,5.9,Unsolicited bulk email reported
+INC0001053,2026-10-31,spam,Low,email_to_soc,LAPTOP-0276,Logistics,Closed,1.8,Unsolicited bulk email reported
+INC0001089,2026-10-31,spam,Low,email_to_soc,LAPTOP-0419,Procurement,Closed,2.3,Unsolicited bulk email reported
+INC0001090,2026-10-31,spam,Low,email_to_soc,LAPTOP-0166,Field Services,Closed,3.2,Unsolicited bulk email reported
+INC0001116,2026-10-31,malware,Low,edr_alert,LAPTOP-0402,Logistics,Closed,5.0,EDR malware detection on endpoint
+INC0001148,2026-11-01,spam,Low,email_to_soc,LAPTOP-0448,Logistics,Closed,2.7,Unsolicited bulk email reported
+INC0001184,2026-11-01,spam,Low,service_portal,LAPTOP-0142,Procurement,Closed,5.7,Unsolicited bulk email reported
+INC0001316,2026-11-01,unauthorized_access,Medium,soc_monitoring,LAPTOP-0396,Sales,Closed,19.4,Suspicious remote access sign-in (VPN)
+INC0001179,2026-11-02,spam,Low,report_phish_button,LAPTOP-0138,Field Services,Closed,1.4,Unsolicited bulk email reported
+INC0001212,2026-11-02,spam,Low,service_portal,LAPTOP-0157,Operations,Closed,1.2,Unsolicited bulk email reported
+INC0001221,2026-11-02,spam,Low,service_portal,LAPTOP-0327,Operations,Closed,2.5,Unsolicited bulk email reported
+INC0001258,2026-11-02,phishing,Low,report_phish_button,LAPTOP-0444,IT Infrastructure,Closed,5.0,Suspicious email with link or attachment reported
+INC0001138,2026-11-03,spam,Low,report_phish_button,LAPTOP-0205,Logistics,Closed,1.0,Unsolicited bulk email reported
+INC0001161,2026-11-03,spam,Low,report_phish_button,LAPTOP-0212,Engineering,Closed,3.8,Unsolicited bulk email reported
+INC0001168,2026-11-03,spam,Low,report_phish_button,LAPTOP-0305,Logistics,Closed,2.7,Unsolicited bulk email reported
+INC0001177,2026-11-03,spam,Low,report_phish_button,LAPTOP-0382,Sales,Closed,3.7,Unsolicited bulk email reported
+INC0001271,2026-11-03,phishing,Low,report_phish_button,LAPTOP-0172,IT Infrastructure,Closed,5.9,Suspicious email with link or attachment reported
+INC0001280,2026-11-03,malware,Medium,edr_alert,LAPTOP-0420,Logistics,Closed,45.1,EDR malware detection on endpoint
+INC0001296,2026-11-03,credential_stuffing,High,phone,LAPTOP-0250,IT Infrastructure,Closed,15.4,High volume of failed logins on customer portal
+INC0001315,2026-11-03,unauthorized_access,Medium,soc_monitoring,LAPTOP-0101,Procurement,Closed,24.3,Suspicious remote access sign-in (VPN)
+INC0001160,2026-11-04,spam,Low,email_to_soc,LAPTOP-0393,IT Infrastructure,Closed,3.1,Unsolicited bulk email reported
+INC0001169,2026-11-04,spam,Low,email_to_soc,LAPTOP-0100,Logistics,Closed,5.9,Unsolicited bulk email reported
+INC0001203,2026-11-04,spam,Low,report_phish_button,LAPTOP-0177,Field Services,Closed,5.5,Unsolicited bulk email reported
+INC0001231,2026-11-04,spam,Low,report_phish_button,LAPTOP-0482,Engineering,Closed,5.1,Unsolicited bulk email reported
+INC0001260,2026-11-04,phishing,Medium,phone,LAPTOP-0329,Human Resources,Closed,11.3,Suspicious email with link or attachment reported
+INC0001281,2026-11-04,malware,Medium,edr_alert,LAPTOP-0420,Operations,Closed,12.7,EDR malware detection on endpoint
+INC0001297,2026-11-04,data_leak,High,service_portal,LAPTOP-0229,Finance,Closed,17.9,Possible exposure of internal data
+INC0001173,2026-11-05,spam,Low,service_portal,LAPTOP-0340,Human Resources,Closed,4.2,Unsolicited bulk email reported
+INC0001182,2026-11-05,spam,Low,report_phish_button,LAPTOP-0319,IT Infrastructure,Closed,2.6,Unsolicited bulk email reported
+INC0001186,2026-11-05,spam,Low,report_phish_button,LAPTOP-0209,IT Infrastructure,Closed,3.7,Unsolicited bulk email reported
+INC0001195,2026-11-05,spam,Low,report_phish_button,LAPTOP-0308,Engineering,Closed,1.5,Unsolicited bulk email reported
+INC0001199,2026-11-05,spam,Low,email_to_soc,LAPTOP-0140,Engineering,Closed,1.3,Unsolicited bulk email reported
+INC0001207,2026-11-05,spam,Low,report_phish_button,LAPTOP-0424,Field Services,Closed,3.2,Unsolicited bulk email reported
+INC0001282,2026-11-05,malware,Medium,edr_alert,LAPTOP-0420,Field Services,Closed,47.3,EDR malware detection on endpoint
+INC0001151,2026-11-06,spam,Low,service_portal,LAPTOP-0372,Finance,Closed,3.1,Unsolicited bulk email reported
+INC0001166,2026-11-06,spam,Low,report_phish_button,LAPTOP-0468,Logistics,Closed,5.7,Unsolicited bulk email reported
+INC0001230,2026-11-06,spam,Low,service_portal,LAPTOP-0206,IT Infrastructure,Closed,5.4,Unsolicited bulk email reported
+INC0001262,2026-11-06,phishing,Low,report_phish_button,LAPTOP-0451,Logistics,Closed,1.0,Suspicious email with link or attachment reported
+INC0001283,2026-11-06,malware,Medium,edr_alert,LAPTOP-0420,IT Infrastructure,Closed,12.6,EDR malware detection on endpoint
+INC0001176,2026-11-07,spam,Low,report_phish_button,LAPTOP-0198,Finance,Closed,4.8,Unsolicited bulk email reported
+INC0001198,2026-11-07,spam,Low,service_portal,LAPTOP-0426,Field Services,Closed,4.7,Unsolicited bulk email reported
+INC0001222,2026-11-07,spam,Low,report_phish_button,LAPTOP-0295,IT Infrastructure,Closed,5.1,Unsolicited bulk email reported
+INC0001226,2026-11-07,spam,Low,service_portal,LAPTOP-0455,Sales,Closed,3.4,Unsolicited bulk email reported
+INC0001270,2026-11-07,phishing,Medium,service_portal,LAPTOP-0271,Engineering,Closed,32.8,Suspicious email with link or attachment reported
+INC0001284,2026-11-07,malware,Low,edr_alert,LAPTOP-0420,Engineering,Closed,1.1,EDR malware detection on endpoint
+INC0001300,2026-11-07,policy_violation,Low,service_portal,LAPTOP-0375,Logistics,Closed,3.1,Unapproved software or acceptable use breach
+INC0001137,2026-11-08,spam,Low,report_phish_button,LAPTOP-0240,Operations,Closed,4.9,Unsolicited bulk email reported
+INC0001147,2026-11-08,spam,Low,report_phish_button,LAPTOP-0120,Logistics,Closed,5.7,Unsolicited bulk email reported
+INC0001154,2026-11-08,spam,Low,email_to_soc,LAPTOP-0323,Sales,Closed,5.5,Unsolicited bulk email reported
+INC0001170,2026-11-08,spam,Low,email_to_soc,LAPTOP-0237,Human Resources,Closed,0.7,Unsolicited bulk email reported
+INC0001229,2026-11-08,spam,Low,email_to_soc,LAPTOP-0151,Sales,Closed,5.2,Unsolicited bulk email reported
+INC0001285,2026-11-08,malware,Medium,edr_alert,LAPTOP-0420,Logistics,Closed,40.1,EDR malware detection on endpoint
+INC0001303,2026-11-08,policy_violation,Low,service_portal,LAPTOP-0245,Human Resources,Closed,5.4,Unapproved software or acceptable use breach
+INC0001305,2026-11-08,policy_violation,Low,service_portal,LAPTOP-0184,IT Infrastructure,Closed,3.9,Unapproved software or acceptable use breach
+INC0001311,2026-11-08,unauthorized_access,Medium,soc_monitoring,LAPTOP-0200,Logistics,Closed,7.3,Suspicious remote access sign-in (VPN)
+INC0001206,2026-11-09,spam,Low,service_portal,LAPTOP-0326,Operations,Closed,5.3,Unsolicited bulk email reported
+INC0001233,2026-11-09,spam,Low,service_portal,LAPTOP-0132,Human Resources,Closed,2.1,Unsolicited bulk email reported
+INC0001240,2026-11-09,spam,Low,report_phish_button,LAPTOP-0441,Finance,Closed,1.9,Unsolicited bulk email reported
+INC0001272,2026-11-09,phishing,Low,service_portal,LAPTOP-0257,Procurement,Closed,0.8,Suspicious email with link or attachment reported
+INC0001286,2026-11-09,malware,Medium,edr_alert,LAPTOP-0420,Sales,Closed,34.1,EDR malware detection on endpoint
+INC0001298,2026-11-09,ddos,Medium,soc_monitoring,LAPTOP-0240,Finance,Closed,25.7,Traffic spike affecting public service
+INC0001313,2026-11-09,unauthorized_access,High,soc_monitoring,LAPTOP-0184,Logistics,Closed,28.1,Suspicious remote access sign-in (VPN)
+INC0001196,2026-11-10,spam,Low,service_portal,LAPTOP-0324,Field Services,Closed,1.2,Unsolicited bulk email reported
+INC0001255,2026-11-10,phishing,Medium,report_phish_button,LAPTOP-0315,Field Services,Closed,16.6,Suspicious email with link or attachment reported
+INC0001287,2026-11-10,malware,Medium,edr_alert,LAPTOP-0420,Logistics,Closed,7.2,EDR malware detection on endpoint
+INC0001318,2026-11-10,unauthorized_access,High,soc_monitoring,LAPTOP-0410,Finance,Closed,31.9,Suspicious remote access sign-in (VPN)
+INC0001149,2026-11-11,spam,Low,report_phish_button,LAPTOP-0385,Field Services,Closed,3.6,Unsolicited bulk email reported
+INC0001164,2026-11-11,spam,Low,email_to_soc,LAPTOP-0281,Operations,Closed,4.0,Unsolicited bulk email reported
+INC0001202,2026-11-11,spam,Low,report_phish_button,LAPTOP-0425,IT Infrastructure,Closed,1.7,Unsolicited bulk email reported
+INC0001259,2026-11-11,phishing,Low,service_portal,LAPTOP-0245,Logistics,Closed,5.9,Suspicious email with link or attachment reported
+INC0001274,2026-11-11,phishing,Medium,email_to_soc,LAPTOP-0236,Human Resources,Closed,2.9,Suspicious email with link or attachment reported
+INC0001288,2026-11-11,malware,Medium,edr_alert,LAPTOP-0420,IT Infrastructure,Closed,15.2,EDR malware detection on endpoint
+INC0001146,2026-11-12,spam,Low,service_portal,LAPTOP-0260,Sales,Closed,2.9,Unsolicited bulk email reported
+INC0001191,2026-11-12,spam,Low,service_portal,LAPTOP-0405,IT Infrastructure,Closed,2.2,Unsolicited bulk email reported
+INC0001204,2026-11-12,spam,Low,service_portal,LAPTOP-0302,Field Services,Closed,5.2,Unsolicited bulk email reported
+INC0001209,2026-11-12,spam,Low,email_to_soc,LAPTOP-0274,Logistics,Closed,0.6,Unsolicited bulk email reported
+INC0001213,2026-11-12,spam,Low,report_phish_button,LAPTOP-0403,Sales,Closed,3.5,Unsolicited bulk email reported
+INC0001227,2026-11-12,spam,Low,email_to_soc,LAPTOP-0138,Operations,Closed,5.6,Unsolicited bulk email reported
+INC0001228,2026-11-12,spam,Low,service_portal,LAPTOP-0376,Field Services,Closed,3.6,Unsolicited bulk email reported
+INC0001301,2026-11-12,policy_violation,Low,edr_alert,LAPTOP-0155,Engineering,Closed,2.5,Unapproved software or acceptable use breach
+INC0001314,2026-11-12,unauthorized_access,Medium,soc_monitoring,LAPTOP-0199,Logistics,Closed,29.0,Suspicious remote access sign-in (VPN)
+INC0001317,2026-11-12,unauthorized_access,Medium,soc_monitoring,LAPTOP-0184,Finance,Closed,45.7,Suspicious remote access sign-in (VPN)
+INC0001153,2026-11-13,spam,Low,report_phish_button,LAPTOP-0123,Logistics,Closed,2.3,Unsolicited bulk email reported
+INC0001163,2026-11-13,spam,Low,email_to_soc,LAPTOP-0355,Field Services,Closed,4.4,Unsolicited bulk email reported
+INC0001172,2026-11-13,spam,Low,service_portal,LAPTOP-0224,Sales,Closed,5.7,Unsolicited bulk email reported
+INC0001175,2026-11-13,spam,Low,report_phish_button,LAPTOP-0194,Finance,Closed,1.6,Unsolicited bulk email reported
+INC0001200,2026-11-13,spam,Low,email_to_soc,LAPTOP-0302,Engineering,Closed,1.1,Unsolicited bulk email reported
+INC0001224,2026-11-13,spam,Low,service_portal,LAPTOP-0495,Logistics,Closed,5.6,Unsolicited bulk email reported
+INC0001235,2026-11-13,spam,Low,report_phish_button,LAPTOP-0395,Logistics,Closed,1.7,Unsolicited bulk email reported
+INC0001245,2026-11-13,spam,Low,service_portal,LAPTOP-0450,Human Resources,Closed,5.5,Unsolicited bulk email reported
+INC0001251,2026-11-13,phishing,Low,report_phish_button,LAPTOP-0482,Logistics,Closed,3.6,Suspicious email with link or attachment reported
+INC0001171,2026-11-14,spam,Low,email_to_soc,LAPTOP-0392,Finance,Closed,0.8,Unsolicited bulk email reported
+INC0001183,2026-11-14,spam,Low,email_to_soc,LAPTOP-0433,Engineering,Closed,5.3,Unsolicited bulk email reported
+INC0001189,2026-11-14,spam,Low,email_to_soc,LAPTOP-0119,IT Infrastructure,Closed,2.0,Unsolicited bulk email reported
+INC0001197,2026-11-14,spam,Low,service_portal,LAPTOP-0214,Operations,Closed,5.5,Unsolicited bulk email reported
+INC0001241,2026-11-14,spam,Low,email_to_soc,LAPTOP-0271,Engineering,Closed,1.5,Unsolicited bulk email reported
+INC0001244,2026-11-14,spam,Low,email_to_soc,LAPTOP-0147,Operations,Closed,1.0,Unsolicited bulk email reported
+INC0001264,2026-11-14,phishing,Low,service_portal,LAPTOP-0300,Operations,Closed,3.3,Suspicious email with link or attachment reported
+INC0001290,2026-11-14,malware,Medium,edr_alert,LAPTOP-0356,Field Services,Closed,42.5,EDR malware detection on endpoint
+INC0001310,2026-11-14,unauthorized_access,High,soc_monitoring,LAPTOP-0455,Engineering,Closed,8.7,Suspicious remote access sign-in (VPN)
+INC0001155,2026-11-15,spam,Low,email_to_soc,LAPTOP-0275,Logistics,Closed,1.7,Unsolicited bulk email reported
+INC0001158,2026-11-15,spam,Low,email_to_soc,LAPTOP-0174,Finance,Closed,1.1,Unsolicited bulk email reported
+INC0001185,2026-11-15,spam,Low,email_to_soc,LAPTOP-0180,Engineering,Closed,5.1,Unsolicited bulk email reported
+INC0001217,2026-11-15,spam,Low,service_portal,LAPTOP-0222,IT Infrastructure,Closed,2.7,Unsolicited bulk email reported
+INC0001238,2026-11-15,spam,Low,report_phish_button,LAPTOP-0443,Logistics,Closed,2.2,Unsolicited bulk email reported
+INC0001269,2026-11-15,phishing,Low,phone,LAPTOP-0271,Operations,Closed,3.4,Suspicious email with link or attachment reported
+INC0001292,2026-11-15,malware,Medium,edr_alert,LAPTOP-0202,Logistics,Closed,47.1,EDR malware detection on endpoint
+INC0001136,2026-11-16,spam,Low,report_phish_button,LAPTOP-0440,Sales,Closed,3.3,Unsolicited bulk email reported
+INC0001193,2026-11-16,spam,Low,service_portal,LAPTOP-0306,Sales,Closed,1.3,Unsolicited bulk email reported
+INC0001234,2026-11-16,spam,Low,service_portal,LAPTOP-0478,Field Services,Closed,4.6,Unsolicited bulk email reported
+INC0001247,2026-11-16,spam,Low,email_to_soc,LAPTOP-0496,IT Infrastructure,Closed,5.1,Unsolicited bulk email reported
+INC0001248,2026-11-16,phishing,Low,report_phish_button,LAPTOP-0488,Engineering,Closed,3.4,Suspicious email with link or attachment reported
+INC0001249,2026-11-16,phishing,Low,service_portal,LAPTOP-0191,Procurement,Closed,2.4,Suspicious email with link or attachment reported
+INC0001289,2026-11-16,malware,Low,edr_alert,LAPTOP-0395,Finance,Closed,4.8,EDR malware detection on endpoint
+INC0001299,2026-11-16,policy_violation,Low,service_portal,LAPTOP-0141,Procurement,Closed,4.5,Unapproved software or acceptable use breach
+INC0001144,2026-11-17,spam,Low,email_to_soc,LAPTOP-0237,Human Resources,Closed,3.0,Unsolicited bulk email reported
+INC0001187,2026-11-17,spam,Low,report_phish_button,LAPTOP-0131,Engineering,Closed,3.3,Unsolicited bulk email reported
+INC0001211,2026-11-17,spam,Low,service_portal,LAPTOP-0269,Human Resources,Closed,3.4,Unsolicited bulk email reported
+INC0001236,2026-11-17,spam,Low,report_phish_button,LAPTOP-0473,Finance,Closed,5.2,Unsolicited bulk email reported
+INC0001246,2026-11-17,spam,Low,service_portal,LAPTOP-0388,Procurement,Closed,2.9,Unsolicited bulk email reported
+INC0001140,2026-11-18,spam,Low,report_phish_button,LAPTOP-0358,Field Services,Closed,2.9,Unsolicited bulk email reported
+INC0001143,2026-11-18,spam,Low,email_to_soc,LAPTOP-0135,IT Infrastructure,Closed,4.3,Unsolicited bulk email reported
+INC0001145,2026-11-18,spam,Low,report_phish_button,LAPTOP-0314,Logistics,Closed,1.6,Unsolicited bulk email reported
+INC0001194,2026-11-18,spam,Low,email_to_soc,LAPTOP-0125,Engineering,Closed,1.3,Unsolicited bulk email reported
+INC0001223,2026-11-18,spam,Low,email_to_soc,LAPTOP-0397,Logistics,Closed,1.9,Unsolicited bulk email reported
+INC0001265,2026-11-18,phishing,Low,phone,LAPTOP-0156,Sales,Closed,1.5,Suspicious email with link or attachment reported
+INC0001278,2026-11-18,phishing,Low,email_to_soc,LAPTOP-0145,Sales,Closed,1.8,Suspicious email with link or attachment reported
+INC0001304,2026-11-18,policy_violation,Low,service_portal,LAPTOP-0206,Human Resources,Closed,3.1,Unapproved software or acceptable use breach
+INC0001141,2026-11-19,spam,Low,report_phish_button,LAPTOP-0443,IT Infrastructure,Closed,5.1,Unsolicited bulk email reported
+INC0001142,2026-11-19,spam,Low,report_phish_button,LAPTOP-0375,Engineering,Closed,4.8,Unsolicited bulk email reported
+INC0001205,2026-11-19,spam,Low,service_portal,LAPTOP-0191,Field Services,Closed,2.2,Unsolicited bulk email reported
+INC0001214,2026-11-19,spam,Low,service_portal,LAPTOP-0301,Operations,Closed,1.8,Unsolicited bulk email reported
+INC0001279,2026-11-19,phishing,High,email_to_soc,LAPTOP-0163,Human Resources,Closed,43.4,Suspicious email with link or attachment reported
+INC0001150,2026-11-20,spam,Low,service_portal,LAPTOP-0363,Sales,Closed,3.8,Unsolicited bulk email reported
+INC0001252,2026-11-20,phishing,Low,report_phish_button,LAPTOP-0253,Operations,Closed,5.5,Suspicious email with link or attachment reported
+INC0001268,2026-11-20,phishing,Low,service_portal,LAPTOP-0244,Finance,Closed,3.8,Suspicious email with link or attachment reported
+INC0001308,2026-11-20,policy_violation,Low,edr_alert,LAPTOP-0298,Operations,Closed,3.7,Unapproved software or acceptable use breach
+INC0001139,2026-11-21,spam,Low,email_to_soc,LAPTOP-0123,Sales,Closed,4.1,Unsolicited bulk email reported
+INC0001162,2026-11-21,spam,Low,service_portal,LAPTOP-0260,IT Infrastructure,Closed,3.7,Unsolicited bulk email reported
+INC0001165,2026-11-21,spam,Low,email_to_soc,LAPTOP-0359,Finance,Closed,4.6,Unsolicited bulk email reported
+INC0001219,2026-11-21,spam,Low,service_portal,LAPTOP-0144,Sales,Closed,2.5,Unsolicited bulk email reported
+INC0001237,2026-11-21,spam,Low,report_phish_button,LAPTOP-0126,Logistics,Closed,0.7,Unsolicited bulk email reported
+INC0001294,2026-11-21,malware,Low,edr_alert,LAPTOP-0337,Sales,Closed,3.7,EDR malware detection on endpoint
+INC0001302,2026-11-21,policy_violation,Low,edr_alert,LAPTOP-0456,Engineering,Closed,5.8,Unapproved software or acceptable use breach
+INC0001307,2026-11-21,policy_violation,Low,edr_alert,LAPTOP-0166,Field Services,Closed,4.6,Unapproved software or acceptable use breach
+INC0001156,2026-11-22,spam,Low,report_phish_button,LAPTOP-0439,Field Services,Closed,2.0,Unsolicited bulk email reported
+INC0001178,2026-11-22,spam,Low,report_phish_button,LAPTOP-0450,IT Infrastructure,Closed,3.6,Unsolicited bulk email reported
+INC0001180,2026-11-22,spam,Low,email_to_soc,LAPTOP-0100,Field Services,Closed,5.6,Unsolicited bulk email reported
+INC0001256,2026-11-22,phishing,Low,report_phish_button,LAPTOP-0353,Sales,Closed,2.9,Suspicious email with link or attachment reported
+INC0001309,2026-11-22,ransomware,Critical,soc_monitoring,LAPTOP-0408,Procurement,Closed,44.4,Ransomware encryption activity on servers
+INC0001190,2026-11-23,spam,Low,service_portal,LAPTOP-0376,Field Services,Closed,5.8,Unsolicited bulk email reported
+INC0001210,2026-11-23,spam,Low,service_portal,LAPTOP-0113,Operations,Closed,5.4,Unsolicited bulk email reported
+INC0001257,2026-11-23,phishing,High,report_phish_button,LAPTOP-0309,Finance,Closed,36.8,Suspicious email with link or attachment reported
+INC0001261,2026-11-23,phishing,Low,report_phish_button,LAPTOP-0382,Logistics,Closed,5.9,Suspicious email with link or attachment reported
+INC0001188,2026-11-24,spam,Low,service_portal,LAPTOP-0403,Operations,Closed,4.9,Unsolicited bulk email reported
+INC0001215,2026-11-24,spam,Low,report_phish_button,LAPTOP-0121,Sales,Closed,2.7,Unsolicited bulk email reported
+INC0001174,2026-11-25,spam,Low,service_portal,LAPTOP-0199,Engineering,Closed,4.2,Unsolicited bulk email reported
+INC0001181,2026-11-25,spam,Low,service_portal,LAPTOP-0102,Engineering,Closed,6.0,Unsolicited bulk email reported
+INC0001216,2026-11-25,spam,Low,service_portal,LAPTOP-0437,IT Infrastructure,Closed,4.6,Unsolicited bulk email reported
+INC0001220,2026-11-25,spam,Low,email_to_soc,LAPTOP-0115,Finance,Closed,2.7,Unsolicited bulk email reported
+INC0001242,2026-11-25,spam,Low,email_to_soc,LAPTOP-0483,Logistics,Closed,1.3,Unsolicited bulk email reported
+INC0001253,2026-11-25,phishing,Low,phone,LAPTOP-0278,Logistics,Closed,3.4,Suspicious email with link or attachment reported
+INC0001254,2026-11-25,phishing,Low,report_phish_button,LAPTOP-0390,IT Infrastructure,Closed,1.1,Suspicious email with link or attachment reported
+INC0001267,2026-11-25,phishing,Medium,phone,LAPTOP-0125,Procurement,Closed,23.4,Suspicious email with link or attachment reported
+INC0001157,2026-11-26,spam,Low,email_to_soc,LAPTOP-0486,Sales,Closed,3.4,Unsolicited bulk email reported
+INC0001159,2026-11-26,spam,Low,service_portal,LAPTOP-0240,Procurement,Closed,0.6,Unsolicited bulk email reported
+INC0001192,2026-11-26,spam,Low,report_phish_button,LAPTOP-0436,Field Services,Closed,4.7,Unsolicited bulk email reported
+INC0001225,2026-11-26,spam,Low,email_to_soc,LAPTOP-0159,Finance,Closed,3.3,Unsolicited bulk email reported
+INC0001250,2026-11-26,phishing,Low,email_to_soc,LAPTOP-0417,Human Resources,Closed,4.9,Suspicious email with link or attachment reported
+INC0001275,2026-11-26,phishing,Low,phone,LAPTOP-0219,Procurement,Closed,0.8,Suspicious email with link or attachment reported
+INC0001152,2026-11-27,spam,Low,report_phish_button,LAPTOP-0130,Procurement,Closed,4.6,Unsolicited bulk email reported
+INC0001239,2026-11-27,spam,Low,report_phish_button,LAPTOP-0333,Engineering,Closed,2.8,Unsolicited bulk email reported
+INC0001266,2026-11-27,phishing,Low,phone,LAPTOP-0369,Procurement,Closed,0.6,Suspicious email with link or attachment reported
+INC0001273,2026-11-27,phishing,Low,phone,LAPTOP-0411,Human Resources,Closed,3.6,Suspicious email with link or attachment reported
+INC0001291,2026-11-27,malware,Medium,edr_alert,LAPTOP-0434,Procurement,Closed,10.1,EDR malware detection on endpoint
+INC0001295,2026-11-27,credential_stuffing,Medium,phone,LAPTOP-0386,Sales,Closed,44.4,High volume of failed logins on customer portal
+INC0001312,2026-11-27,unauthorized_access,Medium,soc_monitoring,LAPTOP-0133,Field Services,Closed,32.6,Suspicious remote access sign-in (VPN)
+INC0001167,2026-11-28,spam,Low,service_portal,LAPTOP-0484,Field Services,Closed,4.9,Unsolicited bulk email reported
+INC0001208,2026-11-28,spam,Low,email_to_soc,LAPTOP-0131,Sales,Closed,4.3,Unsolicited bulk email reported
+INC0001232,2026-11-28,spam,Low,email_to_soc,LAPTOP-0485,IT Infrastructure,Closed,5.1,Unsolicited bulk email reported
+INC0001277,2026-11-28,phishing,Low,report_phish_button,LAPTOP-0338,Finance,Closed,4.1,Suspicious email with link or attachment reported
+INC0001218,2026-11-29,spam,Low,report_phish_button,LAPTOP-0415,Operations,Closed,0.6,Unsolicited bulk email reported
+INC0001276,2026-11-29,phishing,Low,report_phish_button,LAPTOP-0482,Engineering,Closed,5.5,Suspicious email with link or attachment reported
+INC0001293,2026-11-29,malware,Medium,edr_alert,LAPTOP-0181,Procurement,Closed,30.9,EDR malware detection on endpoint
+INC0001201,2026-11-30,spam,Low,service_portal,LAPTOP-0124,Field Services,Closed,4.7,Unsolicited bulk email reported
+INC0001243,2026-11-30,spam,Low,report_phish_button,LAPTOP-0250,Field Services,Closed,5.0,Unsolicited bulk email reported
+INC0001263,2026-11-30,phishing,Low,report_phish_button,LAPTOP-0442,Logistics,Closed,4.9,Suspicious email with link or attachment reported
+INC0001306,2026-11-30,policy_violation,Low,edr_alert,LAPTOP-0140,Human Resources,Closed,0.5,Unapproved software or acceptable use breach

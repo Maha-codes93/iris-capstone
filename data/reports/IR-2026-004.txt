@@ -1,0 +1,22 @@
+INCIDENT NOTE - IR-2026-004
+Date: 2026-01-14
+Business unit: Corporate Communications
+Reported via: SOC monitoring alert
+
+Summary:
+The public website was unavailable for 95 minutes because of a volumetric distributed denial of service (DDoS) attack that peaked at about 18 Gbps of UDP traffic. No data was accessed.
+
+Timeline:
+10:40 traffic spike detected; 10:55 website unreachable; 11:30 traffic moved to the scrubbing service; 12:15 service restored.
+
+Affected assets:
+Public website, internet uplink at the main data centre.
+
+Root cause:
+The website was not behind the DDoS scrubbing service because it had been migrated to a new IP range in December.
+
+Actions taken:
+Website placed behind the scrubbing service, monitoring added for the new IP range.
+
+Lessons learned:
+Include DDoS protection in the checklist for every network migration.

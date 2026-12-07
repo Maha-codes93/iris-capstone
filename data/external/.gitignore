@@ -1,0 +1,3 @@
+# Downloaded datasets (AnnoCTR, Kaggle) are not committed: see README, "Real datasets".
+*
+!.gitignore

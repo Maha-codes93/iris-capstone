@@ -1,0 +1,41 @@
+{
+  "case_id": "IR-2026-042",
+  "title": "Post-Incident Review: IR-2026-042",
+  "date": "2026-11-28",
+  "source_file": "IR-2026-042.md",
+  "source_format": "md",
+  "business_unit": "Sales",
+  "reporting_channel": "Report Phish button",
+  "summary": "Six sales staff received an email with an attachment named \"Q4_commission.xlsm\". Five users reported it with the new Report Phish button and nobody opened the attachment. The mail gateway had already quarantined copies for other recipients.",
+  "timeline": [
+    "08:50 Email delivered to 6 mailboxes",
+    "08:58 First report through the Report Phish button",
+    "09:10 SOC purges the email and blocks the sender"
+  ],
+  "affected_assets": [
+    "Six sales mailboxes (no compromise)"
+  ],
+  "root_cause": "An attacker-controlled domain with a valid email authentication record passed initial filtering.",
+  "actions_taken": "Email purged, sender and attachment hash blocked.",
+  "lessons_learned": "The Report Phish button produced fast reports; keep promoting it.",
+  "incident_type": "phishing",
+  "severity": "Low",
+  "techniques": [
+    "T1566.001"
+  ],
+  "mapping_evidence": {
+    "type:phishing": [
+      "email",
+      "report phish"
+    ],
+    "severity": [
+      "no compromise"
+    ],
+    "T1566.001": [
+      "attachment"
+    ]
+  },
+  "related_advisories": [],
+  "flags": [],
+  "status": "indexed"
+}

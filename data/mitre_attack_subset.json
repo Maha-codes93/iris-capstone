@@ -1,0 +1,164 @@
+{
+  "note": "Small offline subset of MITRE ATT&CK Enterprise techniques. IDs and names follow attack.mitre.org; 'keywords' are IRIS mapping hints, not MITRE data.",
+  "techniques": [
+    {
+      "id": "T1566",
+      "name": "Phishing",
+      "tactic": "initial-access",
+      "keywords": [
+        "phishing",
+        "suspicious email"
+      ]
+    },
+    {
+      "id": "T1566.001",
+      "name": "Spearphishing Attachment",
+      "tactic": "initial-access",
+      "keywords": [
+        "attachment"
+      ]
+    },
+    {
+      "id": "T1566.002",
+      "name": "Spearphishing Link",
+      "tactic": "initial-access",
+      "keywords": [
+        "clicked a link",
+        "followed the link",
+        "credential-harvesting link",
+        "fake login page"
+      ]
+    },
+    {
+      "id": "T1204.002",
+      "name": "User Execution: Malicious File",
+      "tactic": "execution",
+      "keywords": [
+        "enabling macros",
+        "enabled macros",
+        "opens the attachment",
+        "downloaded a file",
+        "and ran it"
+      ]
+    },
+    {
+      "id": "T1059.001",
+      "name": "Command and Scripting Interpreter: PowerShell",
+      "tactic": "execution",
+      "keywords": [
+        "powershell"
+      ]
+    },
+    {
+      "id": "T1133",
+      "name": "External Remote Services",
+      "tactic": "initial-access",
+      "keywords": [
+        "vpn"
+      ]
+    },
+    {
+      "id": "T1078",
+      "name": "Valid Accounts",
+      "tactic": "initial-access",
+      "keywords": [
+        "valid contractor account",
+        "with the password of",
+        "stolen credentials",
+        "contractor account",
+        "signed in to the mailbox",
+        "valid account"
+      ]
+    },
+    {
+      "id": "T1110",
+      "name": "Brute Force",
+      "tactic": "credential-access",
+      "keywords": [
+        "brute force",
+        "failed vpn logins"
+      ]
+    },
+    {
+      "id": "T1110.004",
+      "name": "Brute Force: Credential Stuffing",
+      "tactic": "credential-access",
+      "keywords": [
+        "credential stuffing",
+        "breach lists"
+      ]
+    },
+    {
+      "id": "T1486",
+      "name": "Data Encrypted for Impact",
+      "tactic": "impact",
+      "keywords": [
+        "ransomware",
+        "ransom note",
+        "encrypted files",
+        "files encrypted"
+      ]
+    },
+    {
+      "id": "T1190",
+      "name": "Exploit Public-Facing Application",
+      "tactic": "initial-access",
+      "keywords": [
+        "exploited a known vulnerability",
+        "exploited a vulnerability",
+        "exploit attempts"
+      ]
+    },
+    {
+      "id": "T1021.001",
+      "name": "Remote Services: Remote Desktop Protocol",
+      "tactic": "lateral-movement",
+      "keywords": [
+        "remote desktop"
+      ]
+    },
+    {
+      "id": "T1114.003",
+      "name": "Email Collection: Email Forwarding Rule",
+      "tactic": "collection",
+      "keywords": [
+        "forwarding rule"
+      ]
+    },
+    {
+      "id": "T1219",
+      "name": "Remote Access Software",
+      "tactic": "command-and-control",
+      "keywords": [
+        "remote access software",
+        "anydesk"
+      ]
+    },
+    {
+      "id": "T1091",
+      "name": "Replication Through Removable Media",
+      "tactic": "lateral-movement",
+      "keywords": [
+        "usb drive",
+        "removable media"
+      ]
+    },
+    {
+      "id": "T1498",
+      "name": "Network Denial of Service",
+      "tactic": "impact",
+      "keywords": [
+        "denial of service",
+        "ddos"
+      ]
+    },
+    {
+      "id": "T1053.005",
+      "name": "Scheduled Task/Job: Scheduled Task",
+      "tactic": "persistence",
+      "keywords": [
+        "scheduled task"
+      ]
+    }
+  ]
+}

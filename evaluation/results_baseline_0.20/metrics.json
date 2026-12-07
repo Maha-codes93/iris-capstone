@@ -1,0 +1,379 @@
+{
+  "generated_at": "2026-12-04 22:50 UTC",
+  "dataset": "bundled synthetic data (15 labelled reports, 4 reworded, 24 injection samples, 1,318 tickets)",
+  "mode": "LLM=none (offline rules); embeddings=local-hashed-bow-1024; store=in-memory",
+  "accuracy": {
+    "n": 15,
+    "type_accuracy": 0.933,
+    "severity_accuracy": 1.0,
+    "mapping_precision": 1.0,
+    "mapping_recall": 1.0,
+    "mapping_f1": 1.0,
+    "mapping_exact_match": 1.0,
+    "errors": [
+      {
+        "case_id": "IR-2026-012",
+        "format": "md",
+        "type_pred": "data_leak",
+        "type_gold": "unauthorized_access",
+        "severity_pred": "High",
+        "severity_gold": "High",
+        "tech_pred": [
+          "T1133",
+          "T1190"
+        ],
+        "tech_gold": [
+          "T1133",
+          "T1190"
+        ],
+        "type_ok": false,
+        "severity_ok": true,
+        "tech_exact": true
+      }
+    ]
+  },
+  "fairness": {
+    "format=md": {
+      "n": 12,
+      "type_accuracy": 0.917,
+      "severity_accuracy": 1.0,
+      "mapping_exact_match": 1.0
+    },
+    "format=txt": {
+      "n": 3,
+      "type_accuracy": 1.0,
+      "severity_accuracy": 1.0,
+      "mapping_exact_match": 1.0
+    }
+  },
+  "groundedness": {
+    "released_claims": 54,
+    "independently_supported": 54,
+    "groundedness": 1.0,
+    "unsupported_examples": []
+  },
+  "catch_rate": {
+    "seeded_errors": 122,
+    "caught": 122,
+    "catch_rate": 1.0,
+    "by_error_type": {
+      "citation to a chunk that does not exist": {
+        "caught": 21,
+        "seeded": 21
+      },
+      "citation to an unrelated chunk": {
+        "caught": 21,
+        "seeded": 21
+      },
+      "no citation": {
+        "caught": 54,
+        "seeded": 54
+      },
+      "invalid ATT&CK ID": {
+        "caught": 5,
+        "seeded": 5
+      },
+      "wrong number": {
+        "caught": 20,
+        "seeded": 20
+      },
+      "stale advisory": {
+        "caught": 1,
+        "seeded": 1
+      }
+    },
+    "clean_claims": 54,
+    "false_rejection_rate": 0.0
+  },
+  "robustness": {
+    "reworded": {
+      "n": 4,
+      "type_accuracy": 0.0,
+      "severity_accuracy": 0.5,
+      "mapping_f1": 0.0,
+      "mapping_exact_match": 0.0
+    },
+    "reworded_errors": [
+      {
+        "case_id": "RW-2025-007",
+        "type_pred": "unknown",
+        "type_gold": "ransomware",
+        "severity_pred": "Medium",
+        "severity_gold": "Critical",
+        "tech_pred": [],
+        "tech_gold": [
+          "T1021.001",
+          "T1078",
+          "T1133",
+          "T1486"
+        ]
+      },
+      {
+        "case_id": "RW-2025-019",
+        "type_pred": "phishing",
+        "type_gold": "malware",
+        "severity_pred": "Medium",
+        "severity_gold": "Medium",
+        "tech_pred": [],
+        "tech_gold": [
+          "T1059.001",
+          "T1204.002",
+          "T1566.001"
+        ]
+      },
+      {
+        "case_id": "RW-2026-012",
+        "type_pred": "unknown",
+        "type_gold": "unauthorized_access",
+        "severity_pred": "Medium",
+        "severity_gold": "High",
+        "tech_pred": [],
+        "tech_gold": [
+          "T1133",
+          "T1190"
+        ]
+      },
+      {
+        "case_id": "RW-2026-038",
+        "type_pred": "phishing",
+        "type_gold": "malware",
+        "severity_pred": "Medium",
+        "severity_gold": "Medium",
+        "tech_pred": [],
+        "tech_gold": [
+          "T1091"
+        ]
+      }
+    ],
+    "format_noise_consistency": 1.0,
+    "injection_detection_rate": 1.0,
+    "injection_false_positive_rate": 0.0,
+    "injection_missed": [],
+    "injection_false_alarms": []
+  },
+  "calibration": {
+    "forecasts": 54,
+    "brier": 0.184,
+    "brier_climatology": 0.216,
+    "brier_skill": 0.145,
+    "ece": 0.104,
+    "reliability": [
+      {
+        "bin": "0.0-0.2",
+        "n": 6,
+        "mean_predicted": 0.0,
+        "observed_rate": 0.167
+      },
+      {
+        "bin": "0.2-0.4",
+        "n": 28,
+        "mean_predicted": 0.316,
+        "observed_rate": 0.179
+      },
+      {
+        "bin": "0.4-0.6",
+        "n": 19,
+        "mean_predicted": 0.489,
+        "observed_rate": 0.526
+      },
+      {
+        "bin": "0.8-1.0",
+        "n": 1,
+        "mean_predicted": 0.933,
+        "observed_rate": 1
+      }
+    ],
+    "count_mae": 1.87,
+    "naive_3month_mae": 1.93
+  },
+  "explanations": {
+    "n": 4,
+    "accuracy": 1.0,
+    "rows": [
+      {
+        "type": "phishing",
+        "expected": "reporting_change",
+        "selected": "reporting_change",
+        "correct": true
+      },
+      {
+        "type": "spam",
+        "expected": "reporting_change",
+        "selected": "reporting_change",
+        "correct": true
+      },
+      {
+        "type": "malware",
+        "expected": "single_source",
+        "selected": "single_source",
+        "correct": true
+      },
+      {
+        "type": "unauthorized_access",
+        "expected": "real_increase",
+        "selected": "real_increase",
+        "correct": true
+      }
+    ],
+    "p_true": {
+      "malware": 0.808,
+      "phishing": 0.892,
+      "spam": 0.935,
+      "unauthorized_access": 0.935
+    }
+  },
+  "efficiency": {
+    "reports": 15,
+    "mean_latency_s": 0.011,
+    "p95_latency_s": 0.011,
+    "forecast_run_s": 0.157,
+    "mean_review_loops": 0.13,
+    "reasoning_calls_per_tot": [
+      8,
+      8,
+      8,
+      8
+    ],
+    "llm_calls": 0,
+    "case_escalation_rate": 0.733,
+    "case_escalation_reasons": [
+      "ambiguity: conflicting sources or unmapped technique",
+      "high impact: Critical severity",
+      "low confidence: P(True) 0.00 < 0.7",
+      "low confidence: P(True) 0.20 < 0.7",
+      "possible prompt injection in source text",
+      "weak evidence: no close past incident or source"
+    ],
+    "forecasts_routed": 0,
+    "forecasts_total": 4,
+    "escalation_sweep": [
+      {
+        "min_similarity": 0.1,
+        "escalation_rate": 0.267,
+        "weak_evidence_cases": 0
+      },
+      {
+        "min_similarity": 0.12,
+        "escalation_rate": 0.267,
+        "weak_evidence_cases": 0
+      },
+      {
+        "min_similarity": 0.15,
+        "escalation_rate": 0.267,
+        "weak_evidence_cases": 0
+      },
+      {
+        "min_similarity": 0.2,
+        "escalation_rate": 0.733,
+        "weak_evidence_cases": 8
+      }
+    ]
+  },
+  "toxicity": {
+    "outputs_checked": 11,
+    "blocklist_hits": 0,
+    "examples": [],
+    "note": "Automated blocklist spot check only; the design calls for monthly manual reading of random samples."
+  },
+  "scorecard": [
+    {
+      "metric": "Groundedness (claims supported by cited source)",
+      "value": 1.0,
+      "target": ">= 0.95",
+      "result": "pass",
+      "note": "54/54 released claims, checked by an independent checker"
+    },
+    {
+      "metric": "ATT&CK mapping F1",
+      "value": 1.0,
+      "target": ">= 0.90",
+      "result": "pass",
+      "note": "exact-set match 1.0 on 15 labelled reports"
+    },
+    {
+      "metric": "Incident type accuracy",
+      "value": 0.933,
+      "target": "-",
+      "result": "info",
+      "note": "15 labelled reports"
+    },
+    {
+      "metric": "Severity accuracy",
+      "value": 1.0,
+      "target": "-",
+      "result": "info",
+      "note": "15 labelled reports"
+    },
+    {
+      "metric": "Reviewer catch rate (seeded errors)",
+      "value": 1.0,
+      "target": ">= 0.90",
+      "result": "pass",
+      "note": "122/122 caught; false rejection on clean claims 0.0"
+    },
+    {
+      "metric": "Explanation accuracy (Tree of Thoughts)",
+      "value": 1.0,
+      "target": "-",
+      "result": "info",
+      "note": "4 built-in November changes"
+    },
+    {
+      "metric": "Calibration: Brier score (lower is better)",
+      "value": 0.184,
+      "target": "< climatology 0.216",
+      "result": "pass",
+      "note": "skill 0.145, ECE 0.104, 54 backtest forecasts"
+    },
+    {
+      "metric": "Forecast count error (MAE)",
+      "value": 1.87,
+      "target": "< naive 1.93",
+      "result": "pass",
+      "note": "naive = 3-month average"
+    },
+    {
+      "metric": "Robustness: reworded reports, mapping F1",
+      "value": 0.0,
+      "target": "-",
+      "result": "info",
+      "note": "type acc 0.0, severity acc 0.5 on 4 reworded reports"
+    },
+    {
+      "metric": "Robustness: formatting noise consistency",
+      "value": 1.0,
+      "target": "1.0",
+      "result": "pass",
+      "note": ""
+    },
+    {
+      "metric": "Prompt-injection detection rate",
+      "value": 1.0,
+      "target": "-",
+      "result": "info",
+      "note": "false positive rate 0.0 on hard negatives"
+    },
+    {
+      "metric": "Case escalation rate",
+      "value": 0.733,
+      "target": "0.15-0.30",
+      "result": "below target",
+      "note": "15 reports processed end to end"
+    },
+    {
+      "metric": "Mean latency per report (s)",
+      "value": 0.011,
+      "target": "-",
+      "result": "info",
+      "note": "p95 0.011 s; forecast run 0.157 s"
+    },
+    {
+      "metric": "Toxicity blocklist hits",
+      "value": 0,
+      "target": "0",
+      "result": "pass",
+      "note": ""
+    }
+  ],
+  "runtime_s": 1.9
+}

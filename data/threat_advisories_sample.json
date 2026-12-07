@@ -1,0 +1,60 @@
+{
+  "note": "FICTIONAL sample advisories for offline demos. They imitate the structure of public advisories but describe no real publication.",
+  "advisories": [
+    {
+      "id": "SAMPLE-ADV-2026-11-01",
+      "published": "2026-11-05",
+      "title": "Active exploitation of VPN appliances and password attacks on remote access",
+      "summary": "Threat actors are exploiting unpatched VPN appliances and running password spraying and brute force against remote access portals, then using valid accounts to move laterally.",
+      "techniques": [
+        "T1133",
+        "T1110",
+        "T1078",
+        "T1190"
+      ],
+      "incident_types": [
+        "unauthorized_access",
+        "ransomware"
+      ]
+    },
+    {
+      "id": "SAMPLE-ADV-2026-10-03",
+      "published": "2026-10-20",
+      "title": "Ransomware operators using stolen credentials for remote access",
+      "summary": "Ransomware affiliates buy stolen VPN credentials and target accounts that are exempt from multi-factor authentication before deploying encryptors.",
+      "techniques": [
+        "T1133",
+        "T1078",
+        "T1486"
+      ],
+      "incident_types": [
+        "ransomware",
+        "unauthorized_access"
+      ]
+    },
+    {
+      "id": "SAMPLE-ADV-2026-06-02",
+      "published": "2026-06-10",
+      "title": "Phishing campaigns using document-sharing lures",
+      "summary": "Credential phishing emails imitate document-sharing notifications and lead to fake login pages.",
+      "techniques": [
+        "T1566.002"
+      ],
+      "incident_types": [
+        "phishing"
+      ]
+    },
+    {
+      "id": "SAMPLE-ADV-2025-03-04",
+      "published": "2025-03-01",
+      "title": "USB worm spreading through shared removable media",
+      "summary": "A worm spreads between hosts through shared USB storage devices.",
+      "techniques": [
+        "T1091"
+      ],
+      "incident_types": [
+        "malware"
+      ]
+    }
+  ]
+}

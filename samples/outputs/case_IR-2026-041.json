@@ -1,0 +1,69 @@
+{
+  "case_id": "IR-2026-041",
+  "title": "Post-Incident Review: IR-2026-041",
+  "date": "2026-11-26",
+  "source_file": "IR-2026-041.md",
+  "source_format": "md",
+  "business_unit": "Operations (branch office)",
+  "reporting_channel": "SOC monitoring alert",
+  "summary": "An attacker logged in to the VPN with stolen credentials belonging to a member of the legacy contractor group. Within six hours the attacker used remote desktop to reach three branch servers and ran ransomware that encrypted files on all three. Backups were intact and the servers were restored after 20 hours.",
+  "timeline": [
+    "Nov 25 21:30 VPN login with a contractor account from a hosting provider",
+    "Nov 25 22:15 Remote desktop sessions to three branch servers",
+    "Nov 26 03:40 Files encrypted and ransom note left",
+    "Nov 26 04:05 SOC isolates the branch network"
+  ],
+  "affected_assets": [
+    "Three branch file servers One contractor VPN account"
+  ],
+  "root_cause": "The MFA exception for the legacy contractor group on the VPN was still in place, so a stolen password was enough to get in.",
+  "actions_taken": "Branch network isolated, servers restored from backup, contractor account disabled, all contractor passwords reset.",
+  "lessons_learned": "Remove every MFA exception on remote access and review contractor accounts monthly.",
+  "incident_type": "ransomware",
+  "severity": "Critical",
+  "techniques": [
+    "T1021.001",
+    "T1078",
+    "T1133",
+    "T1486"
+  ],
+  "mapping_evidence": {
+    "type:ransomware": [
+      "ransomware",
+      "ransom note",
+      "encrypted files",
+      "files encrypted"
+    ],
+    "type:unauthorized_access": [
+      "vpn",
+      "logged in"
+    ],
+    "severity": [
+      "ransom note"
+    ],
+    "T1133": [
+      "vpn"
+    ],
+    "T1078": [
+      "stolen credentials",
+      "contractor account"
+    ],
+    "T1486": [
+      "ransomware",
+      "ransom note",
+      "encrypted files",
+      "files encrypted"
+    ],
+    "T1021.001": [
+      "remote desktop"
+    ]
+  },
+  "related_advisories": [
+    "SAMPLE-ADV-2026-11-01",
+    "SAMPLE-ADV-2026-10-03"
+  ],
+  "flags": [],
+  "status": "indexed",
+  "engine": "rules",
+  "severity_reason": ""
+}

@@ -1,0 +1,22 @@
+INCIDENT NOTE - IR-2025-033
+Date: 2025-08-21
+Business unit: Customer Services
+Reported via: customer complaint (phone)
+
+Summary:
+Over one weekend the customer portal received around 180,000 login attempts from rotating IP addresses using username and password pairs from public breach lists (credential stuffing). 312 customer accounts were logged into successfully and some loyalty points were redeemed.
+
+Timeline:
+Sat 01:00 login attempts start; Sun 16:30 customer calls about missing points; Sun 18:00 SOC confirms automated logins; Sun 19:15 rate limiting and CAPTCHA enabled.
+
+Affected assets:
+Customer portal, 312 customer accounts.
+
+Root cause:
+The portal had no rate limiting and no bot detection on the login page, and customers reused passwords.
+
+Actions taken:
+Forced password reset for affected customers, restored loyalty points, enabled rate limiting, CAPTCHA and breached-password checks.
+
+Lessons learned:
+Monitor failed-login volumes on customer-facing portals and offer customers MFA.
