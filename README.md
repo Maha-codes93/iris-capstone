@@ -1,29 +1,16 @@
 # IRIS: Incident Report Intelligence System
 
-**A multi-agent system that turns security incident reports into structured, searchable cases, finds recurring root causes, explains why incident volumes change, forecasts the next 30 days and drafts reports, with a SOC analyst approving everything before it is released.**
+**A multi-agent system that turns security incident reports into structured, searchable cases, finds recurring root causes, explains why incident volumes change, forecasts the next 30 days and drafts reports, with a SOC analyst approving every report and brief before it is released.**
 
 Capstone project for an agentic AI programme. Three **CrewAI** agents powered by **GPT-4o**, a **LangChain** Tree-of-Thoughts controller, **ChromaDB** retrieval with OpenAI embeddings, live sources through an **MCP** server, and a **FastAPI + React** web app where the analyst asks in plain English, watches the agents work live, and gets **GPT-4o's cited read** of the situation. GPT-4o is reached with an **OpenAI or OpenRouter** API key.
+
+IRIS works **autonomously within guardrails**: its agents plan, call tools, reason, check each other's work and route cases by risk without step-by-step direction. Low-risk cases are approved automatically; post-incident reviews and executive briefs always need an analyst's approval.
 
 ![Ask IRIS](docs/screenshots/app/01_ask.png)
 
 ![GPT-4o's read with the live agent trace](docs/screenshots/app/03_my_read.png)
 
 *Screenshots were taken with the local test server (simulated GPT-4o answers, marked "(simulated)"); run `python scripts/take_screenshots.py` with your key to retake them with real GPT-4o output.*
-
----
-
-## Contents
-1. [The problem](#1-the-problem)
-2. [Goal and scope](#2-goal-and-scope)
-3. [Architecture](#3-architecture)
-4. [Quick start](#4-quick-start)
-5. [Using the system](#5-using-the-system)
-6. [Repository structure](#6-repository-structure)
-7. [Evaluation](#7-evaluation)
-8. [Safety, reliability and human oversight](#8-safety-reliability-and-human-oversight)
-9. [How the design evolved](#9-how-the-design-evolved)
-10. [Limitations and future work](#10-limitations-and-future-work)
-11. [Real datasets and settings](#11-real-datasets-and-settings)
 
 ---
 
@@ -38,18 +25,7 @@ Two failure modes make a plain "ask an LLM" approach unsafe here:
 
 **Intended users:** SOC engineers and analysts (primary); the CISO receives the approved monthly brief.
 
-## 2. Goal and scope
-
-| In scope | Out of scope |
-|---|---|
-| Read incident reports and build structured cases | Real-time detection or blocking |
-| Map cases to MITRE ATT&CK (official list) and check recent advisories | Changing tickets or security controls (all sources are read-only) |
-| Find similar past incidents and recurring root causes (RAG) | Sending anything outside the analyst workflow |
-| Explain monthly changes in incident volume and forecast 30 days | Production deployment and authentication |
-| Draft post-incident reviews and an executive brief, every line cited | |
-| Route outputs to an analyst who approves, edits or rejects them | |
-
-## 3. Architecture
+## 2. Architecture
 
 | Design document | Implementation | Code |
 |---|---|---|
@@ -65,45 +41,9 @@ Two failure modes make a plain "ask an LLM" approach unsafe here:
 | Human in the loop, logging and tracing | Review queue, override log, audit log, approved lessons back into ChromaDB | `iris/memory.py`, `iris/tracing.py` |
 | Analyst interface | Intent router, Lookup agent, GPT-4o "IRIS analysis" from a frozen evidence bundle (fail-closed guardrails), live trace over Server-Sent Events | `iris/assistant.py`, `api/`, `frontend/` |
 
-```mermaid
-flowchart LR
-    Q[Analyst request<br/>report or question] --> RT{{"Intent router<br/>(code, then GPT-4o)"}}
-    RT -- report --> I
-    RT -- forecast question --> F
-    RT -- lookup question --> L["<b>Lookup agent</b><br/>retrieve, then GPT-4o<br/>answers with sources"]
-    R[New incident report] --> I
-    subgraph Crew["CrewAI crew (GPT-4o)"]
-      I["<b>Ingestion agent</b><br/>injection screen, GPT-4o extraction,<br/>ATT&CK with evidence quotes"]
-      F["<b>Forecaster agent</b><br/>LangChain retriever (RAG)<br/>LangChain ToT controller"]
-      V["<b>Reviewer agent</b><br/>check citations, recompute numbers,<br/>draft, route"]
-    end
-    MCP[["IRIS MCP server<br/>ServiceDesk, ATT&CK, threat feeds"]]
-    VS[(ChromaDB<br/>incidents, playbooks, techniques,<br/>tickets, analyst notes, ToT nodes)]
-    I -- case --> VS
-    I -- case --> F
-    VS --> F
-    MCP --> I & F
-    F -- claims --> V
-    V -. rejected claims .-> I & F
-    V -- drafts --> A((SOC analyst))
-    A -- approved lessons --> VS
-    A -. rejection reason .-> V
-    A -- approved brief --> C((CISO))
-    V -- evidence bundle --> MR["<b>IRIS analysis</b> (GPT-4o, no tools)<br/>every point cited, checked;<br/>withheld if unsupported"]
-    MR --> A
-```
-
 **Two-layer design:** *code gathers* (tools, MCP, ChromaDB, recomputed numbers, frozen into an evidence bundle) and *GPT-4o reasons* (extraction, explanations, P(True), the read, narratives). Guardrails in code check GPT-4o's output before anything is shown, and **fail closed**: a point whose source or numbers are not in the evidence is removed, and an unsupported verdict is withheld rather than shown partially.
 
-Full detail (Tree-of-Thoughts scoring, severity rubric, routing rules, engine selection): **[docs/architecture.md](docs/architecture.md)**.
-
-### Example: why did malware triple?
-
-![Tree of Thoughts](docs/screenshots/app/09_reasoning_tree.png)
-
-Malware tickets went from an average of 5.3 to 15. GPT-4o proposes four explanations, the LangChain controller keeps two (beam width 2), Python tools test them through MCP and find that 9 of the 15 tickets came from one laptop (LAPTOP-0420), which incident IR-2026-038 documents. The Reviewer fact-checks the claims, GPT-4o rates the winner (P(True)), and the forecast is about 7 next month instead of an extrapolated spike.
-
-## 4. Quick start
+## 3. Quick start
 
 **Requirements:** Python **3.10-3.13** (CrewAI does not support 3.14 yet), Git, and an **OpenRouter API key** for GPT-4o (an OpenAI key works too). Node.js is *not* needed to run IRIS: the built React app is in `frontend/dist/` (Node 18+ only if you change the UI).
 
@@ -140,7 +80,7 @@ IRIS reads `.env` automatically. **The web app requires GPT-4o**: without a key 
 |---|---|
 | **Start the web app** | `python -m api` then open <http://localhost:8000> |
 | Change the UI (optional) | `cd frontend && npm install && npm run dev` (dev server on :5173), `npm run build` to update `frontend/dist` |
-| Run the tests (38) | `python -m pytest -q` |
+| Run the tests (39) | `python -m pytest -q` |
 | Evaluate the rules engine | `python -m evaluation.evaluate --mode rules` |
 | Evaluate the GPT-4o engine | `python -m evaluation.evaluate --mode gpt4o` |
 | Add the AnnoCTR benchmark | `python scripts/fetch_annoctr.py` |
@@ -150,7 +90,7 @@ IRIS reads `.env` automatically. **The web app requires GPT-4o**: without a key 
 
 The first start builds the knowledge base in `runtime/`: with GPT-4o it embeds about 2,100 chunks and extracts the 12 historical reports (roughly one minute); later starts reuse it. **Cost:** GPT-4o is billed per token. A report through the full CrewAI flow uses roughly 10 GPT-4o calls; a full GPT-4o evaluation makes a few hundred calls, which should cost a few US dollars. Check your OpenRouter (or OpenAI) usage page after the first run, and set `OPENAI_MODEL=openai/gpt-4o-mini` in `.env` to cut the cost while demonstrating the same behaviour.
 
-## 5. Using the system
+## 4. Using the system
 
 A step-by-step user and testing guide (Word) is in **[docs/IRIS_User_Guide.docx](docs/IRIS_User_Guide.docx)**. In short:
 
@@ -168,7 +108,7 @@ A step-by-step user and testing guide (Word) is in **[docs/IRIS_User_Guide.docx]
 
 Example outputs are in [`samples/outputs/`](samples/outputs) (generated with the rules engine by `python -m iris.cli cycle --save`; run the same command with your key to produce GPT-4o versions).
 
-## 6. Repository structure
+## 5. Repository structure
 
 ```text
 iris-capstone/
@@ -197,11 +137,11 @@ iris-capstone/
 ├── samples/                    new reports to try; example outputs (current and earlier versions)
 ├── evaluation/                 harness; results/ (rules), results_gpt4o/ (after your run), earlier baselines
 ├── notebooks/IRIS_walkthrough.ipynb
-├── tests/                      38 tests, incl. API tests and a local fake GPT-4o server (tests/fake_openai/)
+├── tests/                      39 tests, incl. API tests and a local fake GPT-4o server (tests/fake_openai/)
 └── docs/                       architecture, design evolution, user guide, screenshots
 ```
 
-## 7. Evaluation
+## 6. Evaluation
 
 `python -m evaluation.evaluate --mode rules|gpt4o` recomputes everything. Rules-mode report: [evaluation/results/evaluation_report.md](evaluation/results/evaluation_report.md).
 
@@ -224,7 +164,7 @@ iris-capstone/
 
 **How to read the rules results honestly:** the keyword rules were written with the synthetic reports in view, so 1.00 on those is optimistic. On real reports (AnnoCTR) the rules find only 13 % of the techniques an expert labelled, because they know 17 techniques. That is the measured case for GPT-4o. The escalation threshold was tuned once after a baseline run (73 % → 27 %); earlier results are kept in `evaluation/results_baseline_0.20/` and `evaluation/results_rules_v1/`.
 
-## 8. Safety, reliability and human oversight
+## 7. Safety, reliability and human oversight
 
 | Risk (design document) | Control |
 |---|---|
@@ -236,36 +176,20 @@ iris-capstone/
 | Overconfidence | Commit only at score ≥ 0.75 with a 0.10 lead; P(True) < 0.70 goes to the analyst; near-ties go to the analyst |
 | Tool misuse | Each CrewAI agent only gets the tools its role needs; all MCP tools are read-only |
 | Model outage | A failed step falls back to the rules engine, is counted, and the web app shows a red "degraded" banner for that run; CrewAI steps that did not run are performed by the orchestrator |
-| Too much autonomy | Every post-incident review and executive brief needs analyst approval; risk-based routing for cases |
+| Too much autonomy | Bounded autonomy: cases are routed by risk (low-risk approved automatically; critical severity, weak evidence, P(True) < 0.70 or ties go to the analyst); every post-incident review and executive brief needs analyst approval |
 | Rejected drafts going nowhere | Automatic feedback loop: a rejected post-incident review is sent back to the Reviewer with the analyst's reason, redrafted (same guardrails: no new numbers), requeued for approval, and the reason is stored as a lesson in ChromaDB for future runs |
 | Silent errors | Audit log of every step, tool call and guardrail decision; override log with reasons |
 
-## 9. How the design evolved
+## 8. Data sources and settings
 
-Stage 1 ran on rules only, to get a testable baseline. Stage 2 implemented the design document's stack (GPT-4o, CrewAI, LangChain, OpenAI embeddings, MCP). Stage 3 replaced the Streamlit pages with a FastAPI + React app that makes GPT-4o's work visible: plain-English requests, a live trace and a cited "IRIS analysis", and made GPT-4o (through OpenRouter, or the OpenAI API) a requirement of the app. Evaluation drove two changes along the way: an over-escalating threshold and a citation bug. Details: **[docs/design_evolution.md](docs/design_evolution.md)**.
-
-## 10. Limitations and future work
-
-**Limitations**
-* **GPT-4o results must be produced by running the evaluation with a key.** The GPT-4o path is tested end to end against a local fake GPT-4o server (`tests/fake_openai/`), which checks the wiring and guardrails, not GPT-4o's quality. The "IRIS analysis" card has no automated quality benchmark yet; its guardrails check support, not usefulness.
-* **The bundled data is synthetic and small**; AnnoCTR adds real reports for ATT&CK mapping only.
-* **The four Tree-of-Thoughts explanation types are fixed**; GPT-4o words and rates them but cannot add a fifth type.
-* **No user accounts.** The analyst name is typed in; a real deployment needs authentication and role-based access.
-
-**Future work**
-* Compare GPT-4o with GPT-4o-mini (set `OPENAI_MODEL=openai/gpt-4o-mini` in `.env`) using the same harness.
-* A follow-up chat that answers questions about a saved run from its evidence bundle.
-* Restrict "similar incident" retrieval to the same incident type so weak evidence means "nothing like this before".
-* An advisory-mode switch that sends every output to the analyst during the first weeks of use.
-* Score past forecasts against real outcomes automatically each month.
-
-## 11. Real datasets and settings
-
-| Dataset (design document) | How to use it |
-|---|---|
-| **AnnoCTR** (real threat reports, expert ATT&CK labels; CC BY-SA 4.0) | `python scripts/fetch_annoctr.py` downloads it into `data/external/`; the evaluation then reports mapping accuracy on it |
-| **Kaggle: ServiceNow incident event log** | Download `incident_event_log.csv`, run `python scripts/load_kaggle_servicenow.py <file>`, then set `IRIS_TICKETS_FILE` and `IRIS_AS_OF` as it prints |
-| **Kaggle: Global Cybersecurity Threats 2015-2024** | Run `python scripts/load_kaggle_global_threats.py <file>`; the Knowledge base page then shows it as global context |
+| Source | Status | How to use it |
+|---|---|---|
+| **Synthetic incidents, playbooks, tickets** | Used | Bundled in `data/`; the retrieval corpus and forecast base |
+| **MITRE ATT&CK Enterprise v20.1** | Used | Bundled; every technique ID is validated against it |
+| **AnnoCTR** (real threat reports, expert ATT&CK labels; CC BY-SA 4.0) | Used for evaluation | `python scripts/fetch_annoctr.py` downloads it into `data/external/`; the evaluation then reports mapping accuracy on it |
+| **CISA Known Exploited Vulnerabilities** | Used, live | Add `IRIS_LIVE_FEEDS=1` to `.env` and restart. Check it at <http://localhost:8000/api/status>: `"Threat feed"` should say `live CISA KEV`. If the download fails, IRIS keeps the bundled offline copy. The feed lists software flaws rather than attack techniques, so entries are tagged T1190 and match few incident types; advisories count only if published in the 90 days before `IRIS_AS_OF` |
+| **Kaggle: Global Cybersecurity Threats 2015-2024** | Planned, not used | The data looked artificially uniform, it is global and yearly rather than one organisation's month, and only 3 of its 6 attack types match IRIS. A summariser is in `scripts/load_kaggle_global_threats.py`, but IRIS does not read its output |
+| **Kaggle: ServiceNow incident event log** | Planned, not used | Its categories are generic IT labels (such as "Category 26"), not security incident types. The converter `scripts/load_kaggle_servicenow.py` still works: it writes a ticket file you can point to with `IRIS_TICKETS_FILE` and `IRIS_AS_OF` |
 
 All settings are in [`.env.example`](.env.example). Your own post-incident reviews go in `data/reports/` with the headings *Summary, Timeline, Affected assets, Root cause, Actions taken, Lessons learned* (with GPT-4o, free-form reports also work). After changing data, run `python -m iris.cli reset` (with IRIS stopped) to rebuild the knowledge base on the next start.
 
